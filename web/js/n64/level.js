@@ -1161,90 +1161,85 @@ export function compileLevel(scene, { detail = detailFor(0), texBudget = 2.5e6, 
   for (const L of P.lakes.slice(0, 1)) { const c = lakeCentre(L); ones.push({ x: c[0] + 150, z: c[1], y: groundY(c[0] + 150, c[1]) + 60 }); }
   for (const o of ones.slice(0, 3)) objects.push({ type: OBJ.ONE_UP, x: o.x, y: o.y, z: o.z, yaw: 0, param: 0 });
 
-  // Compatibility mode: avoid the stock red-coin pickup path until the engine
-  // patch has been rebuilt and tested. Keep the second star as an exploration reward.
+  // World Adventure: keep the shipped engine compatible by avoiding the red
+  // coin behavior reported to crash. Six ordinary stars + the 100-coin star.
   if (detail.redCoinQuest !== true) {
     for (const ob of objects) {
       if (ob.type === OBJ.RED_COIN) { ob.type = OBJ.COIN; ob.param = 0; }
       else if (ob.type === OBJ.RED_COIN_STAR) { ob.type = OBJ.STAR; }
     }
   }
-
-  // World Adventure: additional ground exploration stars and coin caches.
-  // Uses existing blob object IDs, so the shipped base patch can run these.
   if (coins && detail.adventure !== false) {
-    const sites = [];
-    const step = Math.max(300, Math.ceil(Math.max(hx, hz) / 24));
-    for (let x = -hx + step; x <= hx - step; x += step) {
-      for (let z = -hz + step; z <= hz - step; z += step) {
-        if (Math.hypot(x - spx, z - spz) < 700) continue;
-        if (inAnyBuilding(x, z, 250) || P.lakes.some(L => L.mask(x, z))) continue;
-        const y = groundY(x, z);
-        if (![x,y,z].every(v => Number.isFinite(v) && Math.abs(v) < 32000)) continue;
-        const offsets = [[150,0],[-150,0],[0,150],[0,-150]];
-        if (offsets.some(([dx,dz]) => inAnyBuilding(x+dx,z+dz,100) ||
-            P.lakes.some(L => L.mask(x+dx,z+dz)) ||
-            Math.abs(groundY(x+dx,z+dz)-y)>90)) continue;
-        sites.push({x,y,z});
-      }
-    }
-    // Flood-fill a conservative ground grid from the nearest safe spawn cell.
+    const step = Math.max(180, Math.ceil(Math.max(hx,hz)/24));
+    const cells = new Map();
     const key = (x,z) => x + ',' + z;
-    const cells = new Map(sites.map(s => [key(s.x,s.z),s]));
-    const near = sites.slice().sort((a,b)=>Math.hypot(a.x-spx,a.z-spz)-Math.hypot(b.x-spx,b.z-spz))[0];
-    const connected = [];
-    const clear = (a,b) => {
-      const n = Math.max(1, Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/75));
-      let prev = a.y;
+    const safe = (x,z) => Math.abs(x)<=hx-180 && Math.abs(z)<=hz-180 &&
+      !inAnyBuilding(x,z,150) && !P.lakes.some(L=>L.mask(x,z));
+    const sample = (x,z) => {
+      if (!safe(x,z)) return null;
+      const y=groundY(x,z);
+      if (!Number.isFinite(y)||Math.abs(y)>31000) return null;
+      for(const [dx,dz] of [[100,0],[-100,0],[0,100],[0,-100]]){
+        if(!safe(x+dx,z+dz)||Math.abs(groundY(x+dx,z+dz)-y)>75) return null;
+      }
+      return {x,y,z};
+    };
+    const clear=(a,b)=>{
+      const n=Math.max(1,Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/60));
+      let prev=a.y;
       for(let i=0;i<=n;i++){
-        const x=a.x+(b.x-a.x)*i/n, z=a.z+(b.z-a.z)*i/n, y=groundY(x,z);
-        if(inAnyBuilding(x,z,120)||P.lakes.some(L=>L.mask(x,z))||Math.abs(y-prev)>55) return false;
+        const x=a.x+(b.x-a.x)*i/n,z=a.z+(b.z-a.z)*i/n;
+        if(!safe(x,z)) return false;
+        const y=groundY(x,z);
+        if(!Number.isFinite(y)||Math.abs(y-prev)>45) return false;
         prev=y;
       }
       return true;
     };
-    if (near && Math.hypot(near.x-spx,near.z-spz)<step*3+700 && clear(spawn,near)) {
-      const queue=[near], seen=new Set([key(near.x,near.z)]);
-      for(let i=0;i<queue.length;i++){
-        const a=queue[i]; connected.push(a);
-        for(const [dx,dz] of [[step,0],[-step,0],[0,step],[0,-step]]){
-          const k=key(a.x+dx,a.z+dz), b=cells.get(k);
-          if(b&&!seen.has(k)&&clear(a,b)){seen.add(k);queue.push(b);}
-        }
+    // Grid anchored at Mario's spawn, so the search cannot jump across a wall
+    // just to reach the nearest grid point.
+    for(let x=spx-Math.ceil((spx+hx)/step)*step;x<=hx;x+=step){
+      for(let z=spz-Math.ceil((spz+hz)/step)*step;z<=hz;z+=step){
+        const p=sample(x,z); if(p) cells.set(key(x,z),p);
       }
     }
-    const chosen = objects.filter(o=>o.type===OBJ.STAR||o.type===OBJ.RED_COIN_STAR);
+    const seeds=[...cells.values()].filter(p=>Math.hypot(p.x-spx,p.z-spz)<=step*2&&clear(spawn,p));
+    const connected=seeds.slice(),seen=new Set(seeds.map(p=>key(p.x,p.z)));
+    for(let i=0;i<connected.length;i++){
+      const p=connected[i];
+      for(const [dx,dz] of [[step,0],[-step,0],[0,step],[0,-step]]){
+        const k=key(p.x+dx,p.z+dz), q=cells.get(k);
+        if(q&&!seen.has(k)&&clear(p,q)){seen.add(k);connected.push(q);}
+      }
+    }
+    const chosen=objects.filter(o=>o.type===OBJ.STAR||o.type===OBJ.RED_COIN_STAR);
     for(let index=2;index<6;index++){
-      const score = s => Math.min(Math.hypot(s.x-spx,s.z-spz), ...chosen.map(o=>Math.hypot(s.x-o.x,s.z-o.z)));
+      const score=p=>Math.min(Math.hypot(p.x-spx,p.z-spz),...chosen.map(o=>Math.hypot(p.x-o.x,p.z-o.z)));
       connected.sort((a,b)=>score(b)-score(a));
-      const site=connected.find(s=>score(s)>=600);
-      if(!site||objects.length>=190) break;
+      const site=connected.find(p=>score(p)>=Math.min(600,step*2));
+      if(!site||objects.length>=175) break;
       const star={type:OBJ.STAR,x:site.x,y:site.y+120,z:site.z,yaw:0,param:index};
-      objects.push(star); chosen.push(star);
+      objects.push(star);chosen.push(star);
     }
-    // Experimental: only enable after rebuilding the engine with enemy support.
-    if (detail.adventureEnemies === true) {
-      const enemySites = [];
-      const ordered = connected.slice().sort((a,b) =>
-        Math.hypot(a.x-spx,a.z-spz)-Math.hypot(b.x-spx,b.z-spz));
-      for (const site of ordered) {
-        if (enemySites.length >= 12 || objects.length >= 170) break;
-        if (Math.hypot(site.x-spx,site.z-spz)<1200) continue;
-        if (objects.some(o=>Math.hypot(o.x-site.x,o.z-site.z)<400)) continue;
-        if (enemySites.some(o=>Math.hypot(o.x-site.x,o.z-site.z)<1000)) continue;
-        const ob={type:enemySites.length%3===2?9:8,x:site.x,y:site.y+50,z:site.z,yaw:0,param:0};
-        enemySites.push(ob); objects.push(ob);
+    // Provide 100 coins in reachable caches alone, not counting potentially
+    // inaccessible original rooftop or road coins. Spread them near the spawn.
+    const ordered=connected.slice().sort((a,b)=>Math.hypot(a.x-spx,a.z-spz)-Math.hypot(b.x-spx,b.z-spz));
+    let cacheValue=0;
+    for(const p of ordered){
+      if(cacheValue>=105||objects.length>=190) break;
+      if(Math.hypot(p.x-spx,p.z-spz)<250||objects.some(o=>Math.hypot(o.x-p.x,o.z-p.z)<150)) continue;
+      objects.push({type:OBJ.BLUE_COIN,x:p.x,y:p.y+50,z:p.z,yaw:0,param:0});cacheValue+=5;
+    }
+    if(detail.adventureEnemies===true){
+      let count=0;
+      for(const p of ordered){
+        if(count>=12||objects.length>=190) break;
+        if(Math.hypot(p.x-spx,p.z-spz)<1200||objects.some(o=>Math.hypot(o.x-p.x,o.z-p.z)<400)) continue;
+        objects.push({type:count%3===2?9:8,x:p.x,y:p.y+50,z:p.z,yaw:0,param:0});count++;
       }
-      log('World Adventure: '+enemySites.length+' experimental enemies');
     }
-    // Add blue-coin caches on connected terrain to support the vanilla 100-coin objective.
-    let value=objects.reduce((n,o)=>n+(o.type===OBJ.COIN?1:o.type===OBJ.RED_COIN?2:o.type===OBJ.BLUE_COIN?5:0),0);
-    for(const s of connected){
-      if(value>=115||objects.length>=190) break;
-      if(objects.some(o=>Math.hypot(o.x-s.x,o.z-s.z)<200)) continue;
-      objects.push({type:OBJ.BLUE_COIN,x:s.x,y:s.y+50,z:s.z,yaw:0,param:0}); value+=5;
-    }
-    log('World Adventure: '+chosen.length+' star sites; '+value+' placed coin value (reachability heuristic)');
+    log('World Adventure: '+chosen.length+' star sites; '+cacheValue+' reachable cache coin value (heuristic)');
+    if(chosen.length<6||cacheValue<100) log('warning: small or obstructed map; choose a larger open area for the full adventure.');
   }
 
   if (!coins) for (let i = objects.length - 1; i >= 0; i--) if (objects[i].type !== OBJ.CAR) objects.splice(i, 1);
