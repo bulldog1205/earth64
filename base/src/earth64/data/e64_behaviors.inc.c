@@ -41,3 +41,13 @@ const BehaviorScript bhvE64BlueCoin[] = {
         CALL_NATIVE(bhv_e64_blue_coin_loop),
     END_LOOP(),
 };
+
+const BehaviorScript bhvE64QuestRedCoin[] = {
+    BEGIN(OBJ_LIST_LEVEL),
+    BILLBOARD(),
+    OR_INT(oFlags, (OBJ_FLAG_COMPUTE_DIST_TO_MARIO | OBJ_FLAG_UPDATE_GFX_POS_AND_ANGLE)),
+    CALL_NATIVE(bhv_e64_quest_red_coin_init),
+    BEGIN_LOOP(),
+        CALL_NATIVE(bhv_e64_quest_red_coin_loop),
+    END_LOOP(),
+};
