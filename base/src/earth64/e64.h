@@ -270,6 +270,9 @@ extern const BehaviorScript bhvE64Border[];
 void bhv_e64_border_loop(void);
 extern const BehaviorScript bhvE64Car[];
 extern const BehaviorScript bhvE64BlueCoin[];
+extern const BehaviorScript bhvE64QuestRedCoin[];
+void bhv_e64_quest_red_coin_init(void);
+void bhv_e64_quest_red_coin_loop(void);
 
 #define MODEL_E64_CAR  0x16   // (a level-geometry model id: the map level loads nothing else there)
 
