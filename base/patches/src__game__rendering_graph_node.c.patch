@@ -1,0 +1,13 @@
+diff --git a/src/game/rendering_graph_node.c b/src/game/rendering_graph_node.c
+index 2343068..3504f59 100644
+--- a/src/game/rendering_graph_node.c
++++ b/src/game/rendering_graph_node.c
+@@ -788,7 +788,7 @@ static s32 obj_is_in_view(struct GraphNodeObject *node, Mat4 matrix) {
+     //  makes PU travel safe when the camera is locked on the main map.
+     //  If Mario were rendered with a depth over 65536 it would cause overflow
+     //  when converting the transformation matrix to a fixed point matrix.
+-    if (matrix[3][2] < -20000.0f - cullingRadius) {
++    if (matrix[3][2] < -30000.0f - cullingRadius) { // (Earth 64: the camera's far plane)
+         return FALSE;
+     }
+ 

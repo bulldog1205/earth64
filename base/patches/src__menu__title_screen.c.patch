@@ -1,0 +1,13 @@
+diff --git a/src/menu/title_screen.c b/src/menu/title_screen.c
+index 071714f..5016459 100644
+--- a/src/menu/title_screen.c
++++ b/src/menu/title_screen.c
+@@ -48,7 +48,7 @@ static s16 sPlayMarioGameOver = TRUE;
+ s32 run_level_id_or_demo(s32 level) {
+     gCurrDemoInput = NULL;
+ 
+-    if (level == LEVEL_NONE) {
++    if (level == LEVEL_NONE && FALSE) { // Earth 64: no demos (they would play vanilla levels)
+         if (!gPlayer1Controller->buttonDown && !gPlayer1Controller->stickMag) {
+             // start the demo. 800 frames has passed while
+             // player is idle on PRESS START screen.

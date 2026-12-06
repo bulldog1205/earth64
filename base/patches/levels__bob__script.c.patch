@@ -1,0 +1,20 @@
+diff --git a/levels/bob/script.c b/levels/bob/script.c
+index 2575812..044a254 100644
+--- a/levels/bob/script.c
++++ b/levels/bob/script.c
+@@ -15,6 +15,7 @@
+ 
+ #include "make_const_nonconst.h"
+ #include "levels/bob/header.h"
++#include "earth64/e64.h"
+ 
+ static const LevelScript script_func_local_1[] = {
+     OBJECT(/*model*/ MODEL_BOB_CHAIN_CHOMP_GATE,  /*pos*/  1456,   768,   446, /*angle*/ 0, 326, 0,  /*bhvParam*/ 0, /*bhv*/ bhvChainChompGate),
+@@ -54,6 +55,7 @@ static const LevelScript script_func_local_3[] = {
+ };
+ 
+ const LevelScript level_bob_entry[] = {
++    JUMP(e64_level_entry), // Earth 64: the map level (src/earth64/e64_level.c) in this slot
+     INIT_LEVEL(),
+     LOAD_MIO0        (/*seg*/ 0x07, _bob_segment_7SegmentRomStart, _bob_segment_7SegmentRomEnd),
+     LOAD_MIO0_TEXTURE(/*seg*/ 0x09, _generic_mio0SegmentRomStart, _generic_mio0SegmentRomEnd),

@@ -1,0 +1,25 @@
+diff --git a/levels/menu/script.c b/levels/menu/script.c
+index 14b18e9..64c8369 100644
+--- a/levels/menu/script.c
++++ b/levels/menu/script.c
+@@ -17,9 +17,11 @@
+ 
+ #include "make_const_nonconst.h"
+ #include "levels/menu/header.h"
++#include "earth64/e64.h"
+ 
+ const LevelScript level_main_menu_entry_1[] = {
+     INIT_LEVEL(),
++    CALL(/*arg*/ 0, /*func*/ e64_boot), // Earth 64: the map's name for the menus
+     FIXED_LOAD(/*loadAddr*/ _goddardSegmentStart, /*romStart*/ _goddardSegmentRomStart, /*romEnd*/ _goddardSegmentRomEnd),
+     LOAD_MIO0(/*seg*/ 0x07, _menu_segment_7SegmentRomStart, _menu_segment_7SegmentRomEnd),
+     LOAD_RAW (/*seg*/ 0x13, _behaviorSegmentRomStart, _behaviorSegmentRomEnd),
+@@ -53,7 +55,7 @@ const LevelScript level_main_menu_entry_1[] = {
+     SLEEP(/*frames*/ 16),
+     CLEAR_LEVEL(),
+     SLEEP_BEFORE_EXIT(/*frames*/ 1),
+-    SET_REG(/*value*/ LEVEL_CASTLE_GROUNDS),
++    SET_REG(/*value*/ LEVEL_BOB), // Earth 64: straight into the map
+     EXIT_AND_EXECUTE(/*seg*/ 0x15, _scriptsSegmentRomStart, _scriptsSegmentRomEnd, level_main_scripts_entry),
+ };
+ 

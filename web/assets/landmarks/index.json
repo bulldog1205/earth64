@@ -1,0 +1,3785 @@
+{
+ "format": 1,
+ "landmarks": [
+  {
+   "id": "abraj_al_bait",
+   "name": "Abraj Al-Bait (Makkah Clock Tower)",
+   "version": "8cd58ce9eb",
+   "file": "abraj_al_bait.e64lm",
+   "bytes": 22768,
+   "lat": 21.418804,
+   "lon": 39.82549,
+   "bbox": {
+    "south": 21.417213,
+    "north": 21.420395,
+    "west": 39.823792,
+    "east": 39.827188
+   },
+   "tris": {
+    "near": 1334,
+    "mid": 672,
+    "far": 468
+   },
+   "collision": 92,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "Mecca",
+   "country": "SA",
+   "heightM": 601,
+   "fits1to1": false
+  },
+  {
+   "id": "abu_simbel",
+   "name": "Abu Simbel",
+   "version": "d2b9eef068",
+   "file": "abu_simbel.e64lm",
+   "bytes": 32768,
+   "lat": 22.33694,
+   "lon": 31.62556,
+   "bbox": {
+    "south": 22.336074,
+    "north": 22.337806,
+    "west": 31.62463,
+    "east": 31.62649
+   },
+   "tris": {
+    "near": 1386,
+    "mid": 903,
+    "far": 756
+   },
+   "collision": 50,
+   "tier": 2,
+   "category": "temple",
+   "city": "Abu Simbel",
+   "country": "EG",
+   "heightM": 30,
+   "fits1to1": true
+  },
+  {
+   "id": "angel_of_independence",
+   "name": "Angel of Independence",
+   "version": "22ef3558a9",
+   "file": "angel_of_independence.e64lm",
+   "bytes": 19610,
+   "lat": 19.427002,
+   "lon": -99.167668,
+   "bbox": {
+    "south": 19.426739,
+    "north": 19.427265,
+    "west": -99.167945,
+    "east": -99.167391
+   },
+   "tris": {
+    "near": 962,
+    "mid": 628,
+    "far": 304
+   },
+   "collision": 78,
+   "tier": 3,
+   "category": "monument",
+   "city": "Mexico City",
+   "country": "MX",
+   "heightM": 45,
+   "fits1to1": true
+  },
+  {
+   "id": "angkor_wat",
+   "name": "Angkor Wat",
+   "version": "d255cfd1cf",
+   "file": "angkor_wat.e64lm",
+   "bytes": 94878,
+   "lat": 13.412448,
+   "lon": 103.866935,
+   "bbox": {
+    "south": 13.410975,
+    "north": 13.413921,
+    "west": 103.865431,
+    "east": 103.868439
+   },
+   "tris": {
+    "near": 4450,
+    "mid": 1916,
+    "far": 804
+   },
+   "collision": 206,
+   "tier": 1,
+   "category": "temple",
+   "city": "Siem Reap",
+   "country": "KH",
+   "heightM": 65,
+   "fits1to1": false
+  },
+  {
+   "id": "arc_de_triomphe",
+   "name": "Arc de Triomphe",
+   "version": "ee7f408266",
+   "file": "arc_de_triomphe.e64lm",
+   "bytes": 66132,
+   "lat": 48.87378,
+   "lon": 2.29504,
+   "bbox": {
+    "south": 48.873473,
+    "north": 48.874087,
+    "west": 2.294577,
+    "east": 2.295503
+   },
+   "tris": {
+    "near": 3798,
+    "mid": 1348,
+    "far": 272
+   },
+   "collision": 124,
+   "tier": 1,
+   "category": "monument",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 50,
+   "fits1to1": true
+  },
+  {
+   "id": "atomium",
+   "name": "Atomium",
+   "version": "916a310d5e",
+   "file": "atomium.e64lm",
+   "bytes": 43040,
+   "lat": 50.89495,
+   "lon": 4.34151,
+   "bbox": {
+    "south": 50.894316,
+    "north": 50.895584,
+    "west": 4.340512,
+    "east": 4.342508
+   },
+   "tris": {
+    "near": 1930,
+    "mid": 1130,
+    "far": 540
+   },
+   "collision": 214,
+   "tier": 2,
+   "category": "monument",
+   "city": "Brussels",
+   "country": "BE",
+   "heightM": 102,
+   "fits1to1": true
+  },
+  {
+   "id": "azadi_tower",
+   "name": "Azadi Tower",
+   "version": "cf0e98ff94",
+   "file": "azadi_tower.e64lm",
+   "bytes": 7511,
+   "lat": 35.699738,
+   "lon": 51.338061,
+   "bbox": {
+    "south": 35.699316,
+    "north": 35.70016,
+    "west": 51.337545,
+    "east": 51.338577
+   },
+   "tris": {
+    "near": 196,
+    "mid": 98,
+    "far": 72
+   },
+   "collision": 40,
+   "tier": 3,
+   "category": "monument",
+   "city": "Tehran",
+   "country": "IR",
+   "heightM": 45,
+   "fits1to1": true
+  },
+  {
+   "id": "bank_of_china_tower",
+   "name": "Bank of China Tower",
+   "version": "fd900f047c",
+   "file": "bank_of_china_tower.e64lm",
+   "bytes": 8011,
+   "lat": 22.279268,
+   "lon": 114.161569,
+   "bbox": {
+    "south": 22.278781,
+    "north": 22.279755,
+    "west": 114.161047,
+    "east": 114.162091
+   },
+   "tris": {
+    "near": 394,
+    "mid": 285,
+    "far": 54
+   },
+   "collision": 20,
+   "tier": 3,
+   "category": "skyscraper",
+   "city": "Hong Kong (Central)",
+   "country": "HK",
+   "heightM": 367.4,
+   "fits1to1": false
+  },
+  {
+   "id": "belem_tower",
+   "name": "Belém Tower",
+   "version": "4931d0082e",
+   "file": "belem_tower.e64lm",
+   "bytes": 27807,
+   "lat": 38.691601,
+   "lon": -9.215925,
+   "bbox": {
+    "south": 38.691335,
+    "north": 38.691867,
+    "west": -9.216263,
+    "east": -9.215587
+   },
+   "tris": {
+    "near": 1186,
+    "mid": 996,
+    "far": 344
+   },
+   "collision": 26,
+   "tier": 2,
+   "category": "fortress",
+   "city": "Lisbon",
+   "country": "PT",
+   "heightM": 30,
+   "fits1to1": true
+  },
+  {
+   "id": "berlin_tv_tower",
+   "name": "Berlin TV Tower",
+   "version": "db2d56da6f",
+   "file": "berlin_tv_tower.e64lm",
+   "bytes": 22234,
+   "lat": 52.52082,
+   "lon": 13.409422,
+   "bbox": {
+    "south": 52.520392,
+    "north": 52.521248,
+    "west": 13.408723,
+    "east": 13.410121
+   },
+   "tris": {
+    "near": 912,
+    "mid": 676,
+    "far": 184
+   },
+   "collision": 34,
+   "tier": 2,
+   "category": "tower",
+   "city": "Berlin",
+   "country": "DE",
+   "heightM": 368,
+   "fits1to1": false
+  },
+  {
+   "id": "big_ben",
+   "name": "Big Ben (Elizabeth Tower)",
+   "version": "942c5ae09f",
+   "file": "big_ben.e64lm",
+   "bytes": 30041,
+   "lat": 51.500701,
+   "lon": -0.124573,
+   "bbox": {
+    "south": 51.500552,
+    "north": 51.50085,
+    "west": -0.12481,
+    "east": -0.124336
+   },
+   "tris": {
+    "near": 1392,
+    "mid": 784,
+    "far": 216
+   },
+   "collision": 62,
+   "tier": 1,
+   "category": "tower",
+   "city": "London",
+   "country": "GB",
+   "heightM": 96,
+   "fits1to1": true
+  },
+  {
+   "id": "birds_nest",
+   "name": "Beijing National Stadium (Bird's Nest)",
+   "version": "7fe4b24301",
+   "file": "birds_nest.e64lm",
+   "bytes": 56014,
+   "lat": 39.991413,
+   "lon": 116.390285,
+   "bbox": {
+    "south": 39.989294,
+    "north": 39.993532,
+    "west": 116.387539,
+    "east": 116.393031
+   },
+   "tris": {
+    "near": 2026,
+    "mid": 1184,
+    "far": 302
+   },
+   "collision": 70,
+   "tier": 2,
+   "category": "stadium",
+   "city": "Beijing",
+   "country": "CN",
+   "heightM": 69,
+   "fits1to1": false
+  },
+  {
+   "id": "blue_mosque",
+   "name": "Sultan Ahmed Mosque",
+   "version": "7697935bda",
+   "file": "blue_mosque.e64lm",
+   "bytes": 92050,
+   "lat": 41.005408,
+   "lon": 28.976652,
+   "bbox": {
+    "south": 41.004736,
+    "north": 41.00608,
+    "west": 28.975768,
+    "east": 28.977536
+   },
+   "tris": {
+    "near": 4516,
+    "mid": 2427,
+    "far": 893
+   },
+   "collision": 154,
+   "tier": 1,
+   "category": "mosque",
+   "city": "Istanbul",
+   "country": "TR",
+   "heightM": 64,
+   "fits1to1": true
+  },
+  {
+   "id": "borobudur",
+   "name": "Borobudur",
+   "version": "0ea7246af6",
+   "file": "borobudur.e64lm",
+   "bytes": 75131,
+   "lat": -7.607952,
+   "lon": 110.203824,
+   "bbox": {
+    "south": -7.608816,
+    "north": -7.607088,
+    "west": 110.202958,
+    "east": 110.20469
+   },
+   "tris": {
+    "near": 4064,
+    "mid": 1168,
+    "far": 672
+   },
+   "collision": 350,
+   "tier": 2,
+   "category": "temple",
+   "city": "Magelang",
+   "country": "ID",
+   "heightM": 35,
+   "fits1to1": true
+  },
+  {
+   "id": "brandenburg_gate",
+   "name": "Brandenburg Gate",
+   "version": "3e98287bb1",
+   "file": "brandenburg_gate.e64lm",
+   "bytes": 80569,
+   "lat": 52.516275,
+   "lon": 13.377702,
+   "bbox": {
+    "south": 52.515864,
+    "north": 52.516686,
+    "west": 13.377032,
+    "east": 13.378372
+   },
+   "tris": {
+    "near": 3808,
+    "mid": 1742,
+    "far": 850
+   },
+   "collision": 768,
+   "tier": 1,
+   "category": "gate",
+   "city": "Berlin",
+   "country": "DE",
+   "heightM": 26,
+   "fits1to1": true
+  },
+  {
+   "id": "brasilia_cathedral",
+   "name": "Cathedral of Brasilia",
+   "version": "89a45583f7",
+   "file": "brasilia_cathedral.e64lm",
+   "bytes": 44554,
+   "lat": -15.798345,
+   "lon": -47.875547,
+   "bbox": {
+    "south": -15.798971,
+    "north": -15.797719,
+    "west": -47.876193,
+    "east": -47.874901
+   },
+   "tris": {
+    "near": 1580,
+    "mid": 1377,
+    "far": 618
+   },
+   "collision": 46,
+   "tier": 3,
+   "category": "church",
+   "city": "Brasília",
+   "country": "BR",
+   "heightM": 40,
+   "fits1to1": true
+  },
+  {
+   "id": "brooklyn_bridge",
+   "name": "Brooklyn Bridge",
+   "version": "3824ed1425",
+   "file": "brooklyn_bridge.e64lm",
+   "bytes": 71870,
+   "lat": 40.705686,
+   "lon": -73.996345,
+   "bbox": {
+    "south": 40.698761,
+    "north": 40.712611,
+    "west": -74.005416,
+    "east": -73.987274
+   },
+   "tris": {
+    "near": 4744,
+    "mid": 1968,
+    "far": 568
+   },
+   "collision": 378,
+   "tier": 2,
+   "category": "bridge",
+   "city": "New York",
+   "country": "US",
+   "heightM": 84.3,
+   "fits1to1": false
+  },
+  {
+   "id": "bryggen",
+   "name": "Bryggen",
+   "version": "7b5d20a32a",
+   "file": "bryggen.e64lm",
+   "bytes": 13026,
+   "lat": 60.3975,
+   "lon": 5.3233,
+   "bbox": {
+    "south": 60.396612,
+    "north": 60.398388,
+    "west": 5.321515,
+    "east": 5.325085
+   },
+   "tris": {
+    "near": 410,
+    "mid": 362,
+    "far": 206
+   },
+   "collision": 130,
+   "tier": 3,
+   "category": "district",
+   "city": "Bergen",
+   "country": "NO",
+   "heightM": 15,
+   "fits1to1": true
+  },
+  {
+   "id": "buckingham_palace",
+   "name": "Buckingham Palace",
+   "version": "7c8baaed3d",
+   "file": "buckingham_palace.e64lm",
+   "bytes": 14658,
+   "lat": 51.5014,
+   "lon": -0.14189,
+   "bbox": {
+    "south": 51.500458,
+    "north": 51.502342,
+    "west": -0.143393,
+    "east": -0.140387
+   },
+   "tris": {
+    "near": 871,
+    "mid": 481,
+    "far": 163
+   },
+   "collision": 40,
+   "tier": 2,
+   "category": "palace",
+   "city": "London",
+   "country": "GB",
+   "heightM": 24,
+   "fits1to1": true
+  },
+  {
+   "id": "burj_al_arab",
+   "name": "Burj Al Arab",
+   "version": "cbf8b5e93f",
+   "file": "burj_al_arab.e64lm",
+   "bytes": 17367,
+   "lat": 25.141435,
+   "lon": 55.18537,
+   "bbox": {
+    "south": 25.140653,
+    "north": 25.142217,
+    "west": 55.184512,
+    "east": 55.186228
+   },
+   "tris": {
+    "near": 763,
+    "mid": 355,
+    "far": 169
+   },
+   "collision": 38,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "Dubai (Umm Suqeim)",
+   "country": "AE",
+   "heightM": 321,
+   "fits1to1": false
+  },
+  {
+   "id": "burj_khalifa",
+   "name": "Burj Khalifa",
+   "version": "bc1d738976",
+   "file": "burj_khalifa.e64lm",
+   "bytes": 77964,
+   "lat": 25.19722,
+   "lon": 55.274155,
+   "bbox": {
+    "south": 25.196048,
+    "north": 25.198392,
+    "west": 55.272869,
+    "east": 55.275441
+   },
+   "tris": {
+    "near": 3439,
+    "mid": 1676,
+    "far": 592
+   },
+   "collision": 191,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "Dubai",
+   "country": "AE",
+   "heightM": 828,
+   "fits1to1": false
+  },
+  {
+   "id": "cairo_tower",
+   "name": "Cairo Tower",
+   "version": "491e5fbd54",
+   "file": "cairo_tower.e64lm",
+   "bytes": 20961,
+   "lat": 30.04603,
+   "lon": 31.224313,
+   "bbox": {
+    "south": 30.045816,
+    "north": 30.046244,
+    "west": 31.224067,
+    "east": 31.224559
+   },
+   "tris": {
+    "near": 792,
+    "mid": 460,
+    "far": 248
+   },
+   "collision": 44,
+   "tier": 3,
+   "category": "tower",
+   "city": "Cairo",
+   "country": "EG",
+   "heightM": 187,
+   "fits1to1": true
+  },
+  {
+   "id": "canton_tower",
+   "name": "Canton Tower",
+   "version": "bfcf3c5df8",
+   "file": "canton_tower.e64lm",
+   "bytes": 26458,
+   "lat": 23.109011,
+   "lon": 113.319143,
+   "bbox": {
+    "south": 23.108488,
+    "north": 23.109534,
+    "west": 113.318578,
+    "east": 113.319708
+   },
+   "tris": {
+    "near": 1158,
+    "mid": 566,
+    "far": 210
+   },
+   "collision": 98,
+   "tier": 3,
+   "category": "tower",
+   "city": "Guangzhou",
+   "country": "CN",
+   "heightM": 600,
+   "fits1to1": false
+  },
+  {
+   "id": "casa_rosada",
+   "name": "Casa Rosada",
+   "version": "979f1602ba",
+   "file": "casa_rosada.e64lm",
+   "bytes": 16356,
+   "lat": -34.608056,
+   "lon": -58.370278,
+   "bbox": {
+    "south": -34.608825,
+    "north": -34.607287,
+    "west": -58.371206,
+    "east": -58.36935
+   },
+   "tris": {
+    "near": 995,
+    "mid": 614,
+    "far": 137
+   },
+   "collision": 60,
+   "tier": 2,
+   "category": "government",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "heightM": 28,
+   "fits1to1": true
+  },
+  {
+   "id": "castle_of_good_hope",
+   "name": "Castle of Good Hope",
+   "version": "b1abca322e",
+   "file": "castle_of_good_hope.e64lm",
+   "bytes": 15504,
+   "lat": -33.925908,
+   "lon": 18.427725,
+   "bbox": {
+    "south": -33.92753,
+    "north": -33.924286,
+    "west": 18.425784,
+    "east": 18.429666
+   },
+   "tris": {
+    "near": 826,
+    "mid": 528,
+    "far": 145
+   },
+   "collision": 73,
+   "tier": 3,
+   "category": "fortress",
+   "city": "Cape Town",
+   "country": "ZA",
+   "heightM": 12,
+   "fits1to1": true
+  },
+  {
+   "id": "cayan_tower",
+   "name": "Cayan Tower",
+   "version": "9da3a40365",
+   "file": "cayan_tower.e64lm",
+   "bytes": 16251,
+   "lat": 25.086846,
+   "lon": 55.145171,
+   "bbox": {
+    "south": 25.086486,
+    "north": 25.087206,
+    "west": 55.144776,
+    "east": 55.145566
+   },
+   "tris": {
+    "near": 462,
+    "mid": 134,
+    "far": 34
+   },
+   "collision": 46,
+   "tier": 3,
+   "category": "skyscraper",
+   "city": "Dubai Marina",
+   "country": "AE",
+   "heightM": 306.4,
+   "fits1to1": false
+  },
+  {
+   "id": "charles_bridge",
+   "name": "Charles Bridge",
+   "version": "b3419120fd",
+   "file": "charles_bridge.e64lm",
+   "bytes": 74211,
+   "lat": 50.08647,
+   "lon": 14.4114,
+   "bbox": {
+    "south": 50.08406,
+    "north": 50.08888,
+    "west": 14.407671,
+    "east": 14.415129
+   },
+   "tris": {
+    "near": 4718,
+    "mid": 1942,
+    "far": 938
+   },
+   "collision": 44,
+   "tier": 2,
+   "category": "bridge",
+   "city": "Prague",
+   "country": "CZ",
+   "heightM": 47,
+   "fits1to1": false
+  },
+  {
+   "id": "chateau_frontenac",
+   "name": "Chateau Frontenac",
+   "version": "7d830852a3",
+   "file": "chateau_frontenac.e64lm",
+   "bytes": 24680,
+   "lat": 46.81182,
+   "lon": -71.20538,
+   "bbox": {
+    "south": 46.810908,
+    "north": 46.812732,
+    "west": -71.206703,
+    "east": -71.204057
+   },
+   "tris": {
+    "near": 1013,
+    "mid": 614,
+    "far": 346
+   },
+   "collision": 151,
+   "tier": 3,
+   "category": "palace",
+   "city": "Quebec City",
+   "country": "CA",
+   "heightM": 79.9,
+   "fits1to1": true
+  },
+  {
+   "id": "chichen_itza",
+   "name": "Chichen Itza",
+   "version": "3840d96f5e",
+   "file": "chichen_itza.e64lm",
+   "bytes": 41679,
+   "lat": 20.683001,
+   "lon": -88.568639,
+   "bbox": {
+    "south": 20.682492,
+    "north": 20.68351,
+    "west": -88.56918,
+    "east": -88.568098
+   },
+   "tris": {
+    "near": 2138,
+    "mid": 584,
+    "far": 300
+   },
+   "collision": 460,
+   "tier": 1,
+   "category": "pyramid",
+   "city": "Chichén Itzá, Yucatán",
+   "country": "MX",
+   "heightM": 30,
+   "fits1to1": true
+  },
+  {
+   "id": "christ_the_redeemer",
+   "name": "Christ the Redeemer",
+   "version": "f4fdf4c378",
+   "file": "christ_the_redeemer.e64lm",
+   "bytes": 29048,
+   "lat": -22.951915,
+   "lon": -43.210463,
+   "bbox": {
+    "south": -22.9522,
+    "north": -22.95163,
+    "west": -43.21077,
+    "east": -43.210156
+   },
+   "tris": {
+    "near": 1206,
+    "mid": 640,
+    "far": 346
+   },
+   "collision": 44,
+   "tier": 1,
+   "category": "statue",
+   "city": "Rio de Janeiro",
+   "country": "BR",
+   "heightM": 38,
+   "fits1to1": true
+  },
+  {
+   "id": "chrysler_building",
+   "name": "Chrysler Building",
+   "version": "a361f918f4",
+   "file": "chrysler_building.e64lm",
+   "bytes": 77641,
+   "lat": 40.75162,
+   "lon": -73.97551,
+   "bbox": {
+    "south": 40.751047,
+    "north": 40.752193,
+    "west": -73.976261,
+    "east": -73.974759
+   },
+   "tris": {
+    "near": 4042,
+    "mid": 2106,
+    "far": 468
+   },
+   "collision": 312,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "New York",
+   "country": "US",
+   "heightM": 318.9,
+   "fits1to1": false
+  },
+  {
+   "id": "cloud_gate",
+   "name": "Cloud Gate",
+   "version": "13b5f16de8",
+   "file": "cloud_gate.e64lm",
+   "bytes": 11756,
+   "lat": 41.8827,
+   "lon": -87.6233,
+   "bbox": {
+    "south": 41.882372,
+    "north": 41.883028,
+    "west": -87.623737,
+    "east": -87.622863
+   },
+   "tris": {
+    "near": 528,
+    "mid": 188,
+    "far": 122
+   },
+   "collision": 32,
+   "tier": 3,
+   "category": "statue",
+   "city": "Chicago",
+   "country": "US",
+   "heightM": 10,
+   "fits1to1": true
+  },
+  {
+   "id": "cn_tower",
+   "name": "CN Tower",
+   "version": "b2173f89d5",
+   "file": "cn_tower.e64lm",
+   "bytes": 71149,
+   "lat": 43.642588,
+   "lon": -79.387088,
+   "bbox": {
+    "south": 43.642164,
+    "north": 43.643012,
+    "west": -79.38767,
+    "east": -79.386506
+   },
+   "tris": {
+    "near": 3132,
+    "mid": 1800,
+    "far": 706
+   },
+   "collision": 100,
+   "tier": 1,
+   "category": "tower",
+   "city": "Toronto",
+   "country": "CA",
+   "heightM": 553.33,
+   "fits1to1": false
+  },
+  {
+   "id": "cologne_cathedral",
+   "name": "Cologne Cathedral",
+   "version": "983b3f5aed",
+   "file": "cologne_cathedral.e64lm",
+   "bytes": 100932,
+   "lat": 50.941313,
+   "lon": 6.958117,
+   "bbox": {
+    "south": 50.940506,
+    "north": 50.94212,
+    "west": 6.956845,
+    "east": 6.959389
+   },
+   "tris": {
+    "near": 4284,
+    "mid": 2358,
+    "far": 758
+   },
+   "collision": 312,
+   "tier": 1,
+   "category": "church",
+   "city": "Cologne",
+   "country": "DE",
+   "heightM": 157.2,
+   "fits1to1": true
+  },
+  {
+   "id": "colosseum",
+   "name": "Colosseum",
+   "version": "d89663e5e2",
+   "file": "colosseum.e64lm",
+   "bytes": 97005,
+   "lat": 41.890266,
+   "lon": 12.492387,
+   "bbox": {
+    "south": 41.889135,
+    "north": 41.891397,
+    "west": 12.490878,
+    "east": 12.493896
+   },
+   "tris": {
+    "near": 4538,
+    "mid": 1357,
+    "far": 431
+   },
+   "collision": 893,
+   "tier": 1,
+   "category": "ruin",
+   "city": "Rome",
+   "country": "IT",
+   "heightM": 48,
+   "fits1to1": true
+  },
+  {
+   "id": "djenne_mosque",
+   "name": "Great Mosque of Djenne",
+   "version": "f654bd67b9",
+   "file": "djenne_mosque.e64lm",
+   "bytes": 21489,
+   "lat": 13.90528,
+   "lon": -4.55556,
+   "bbox": {
+    "south": 13.904542,
+    "north": 13.906018,
+    "west": -4.556315,
+    "east": -4.554805
+   },
+   "tris": {
+    "near": 3056,
+    "mid": 2476,
+    "far": 678
+   },
+   "collision": 162,
+   "tier": 2,
+   "category": "mosque",
+   "city": "Djenné",
+   "country": "ML",
+   "heightM": 16,
+   "fits1to1": true
+  },
+  {
+   "id": "dome_of_the_rock",
+   "name": "Dome of the Rock",
+   "version": "d61b7f387f",
+   "file": "dome_of_the_rock.e64lm",
+   "bytes": 39696,
+   "lat": 31.778018,
+   "lon": 35.235296,
+   "bbox": {
+    "south": 31.777559,
+    "north": 31.778477,
+    "west": 35.23476,
+    "east": 35.235832
+   },
+   "tris": {
+    "near": 2000,
+    "mid": 630,
+    "far": 318
+   },
+   "collision": 148,
+   "tier": 1,
+   "category": "shrine",
+   "city": "Jerusalem (Old City)",
+   "country": "PS",
+   "heightM": 35.3,
+   "fits1to1": true
+  },
+  {
+   "id": "eiffel_tower",
+   "name": "Eiffel Tower",
+   "version": "7f20ea60d5",
+   "file": "eiffel_tower.e64lm",
+   "bytes": 67689,
+   "lat": 48.85826,
+   "lon": 2.2945,
+   "bbox": {
+    "south": 48.857401,
+    "north": 48.859119,
+    "west": 2.293203,
+    "east": 2.295797
+   },
+   "tris": {
+    "near": 2468,
+    "mid": 1526,
+    "far": 420
+   },
+   "collision": 40,
+   "tier": 1,
+   "category": "tower",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 330,
+   "fits1to1": false
+  },
+  {
+   "id": "empire_state_building",
+   "name": "Empire State Building",
+   "version": "c654a84bae",
+   "file": "empire_state_building.e64lm",
+   "bytes": 67510,
+   "lat": 40.74844,
+   "lon": -73.98566,
+   "bbox": {
+    "south": 40.747745,
+    "north": 40.749135,
+    "west": -73.986572,
+    "east": -73.984748
+   },
+   "tris": {
+    "near": 3525,
+    "mid": 1544,
+    "far": 352
+   },
+   "collision": 294,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "New York",
+   "country": "US",
+   "heightM": 443.2,
+   "fits1to1": false
+  },
+  {
+   "id": "estadio_azteca",
+   "name": "Estadio Azteca",
+   "version": "4eed46f47f",
+   "file": "estadio_azteca.e64lm",
+   "bytes": 58807,
+   "lat": 19.302861,
+   "lon": -99.150528,
+   "bbox": {
+    "south": 19.301067,
+    "north": 19.304655,
+    "west": -99.152416,
+    "east": -99.14864
+   },
+   "tris": {
+    "near": 2870,
+    "mid": 1471,
+    "far": 270
+   },
+   "collision": 438,
+   "tier": 3,
+   "category": "stadium",
+   "city": "Mexico City",
+   "country": "MX",
+   "heightM": 48,
+   "fits1to1": false
+  },
+  {
+   "id": "flatiron_building",
+   "name": "Flatiron Building",
+   "version": "3d2cdaf8c2",
+   "file": "flatiron_building.e64lm",
+   "bytes": 12538,
+   "lat": 40.74111,
+   "lon": -73.98972,
+   "bbox": {
+    "south": 40.74066,
+    "north": 40.74156,
+    "west": -73.99031,
+    "east": -73.98913
+   },
+   "tris": {
+    "near": 485,
+    "mid": 318,
+    "far": 189
+   },
+   "collision": 43,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "New York",
+   "country": "US",
+   "heightM": 87,
+   "fits1to1": true
+  },
+  {
+   "id": "florence_cathedral",
+   "name": "Florence Cathedral",
+   "version": "f94108f0c9",
+   "file": "florence_cathedral.e64lm",
+   "bytes": 58965,
+   "lat": 43.773118,
+   "lon": 11.256952,
+   "bbox": {
+    "south": 43.771447,
+    "north": 43.774789,
+    "west": 11.254654,
+    "east": 11.25925
+   },
+   "tris": {
+    "near": 2271,
+    "mid": 1551,
+    "far": 675
+   },
+   "collision": 245,
+   "tier": 1,
+   "category": "church",
+   "city": "Florence",
+   "country": "IT",
+   "heightM": 114.5,
+   "fits1to1": true
+  },
+  {
+   "id": "fnb_stadium",
+   "name": "FNB Stadium",
+   "version": "c04ca82ee0",
+   "file": "fnb_stadium.e64lm",
+   "bytes": 63894,
+   "lat": -26.234806,
+   "lon": 27.982378,
+   "bbox": {
+    "south": -26.236745,
+    "north": -26.232867,
+    "west": 27.980231,
+    "east": 27.984525
+   },
+   "tris": {
+    "near": 3204,
+    "mid": 1514,
+    "far": 430
+   },
+   "collision": 134,
+   "tier": 3,
+   "category": "stadium",
+   "city": "Johannesburg",
+   "country": "ZA",
+   "heightM": 60,
+   "fits1to1": false
+  },
+  {
+   "id": "forbidden_city",
+   "name": "Forbidden City (Hall of Supreme Harmony)",
+   "version": "fbbc9b53eb",
+   "file": "forbidden_city.e64lm",
+   "bytes": 83254,
+   "lat": 39.91626,
+   "lon": 116.3908,
+   "bbox": {
+    "south": 39.914955,
+    "north": 39.917565,
+    "west": 116.38911,
+    "east": 116.39249
+   },
+   "tris": {
+    "near": 3783,
+    "mid": 1621,
+    "far": 537
+   },
+   "collision": 302,
+   "tier": 1,
+   "category": "palace",
+   "city": "Beijing",
+   "country": "CN",
+   "heightM": 35.05,
+   "fits1to1": false
+  },
+  {
+   "id": "fushimi_inari",
+   "name": "Fushimi Inari-taisha",
+   "version": "b34a0ac0cc",
+   "file": "fushimi_inari.e64lm",
+   "bytes": 46265,
+   "lat": 34.96714,
+   "lon": 135.77267,
+   "bbox": {
+    "south": 34.96602,
+    "north": 34.96826,
+    "west": 135.771313,
+    "east": 135.774027
+   },
+   "tris": {
+    "near": 2052,
+    "mid": 646,
+    "far": 352
+   },
+   "collision": 58,
+   "tier": 2,
+   "category": "shrine",
+   "city": "Kyoto (Fushimi)",
+   "country": "JP",
+   "heightM": 15,
+   "fits1to1": true
+  },
+  {
+   "id": "galata_tower",
+   "name": "Galata Tower",
+   "version": "3aaae7006c",
+   "file": "galata_tower.e64lm",
+   "bytes": 12224,
+   "lat": 41.025634,
+   "lon": 28.974214,
+   "bbox": {
+    "south": 41.025479,
+    "north": 41.025789,
+    "west": 28.97401,
+    "east": 28.974418
+   },
+   "tris": {
+    "near": 308,
+    "mid": 232,
+    "far": 120
+   },
+   "collision": 68,
+   "tier": 3,
+   "category": "tower",
+   "city": "Istanbul",
+   "country": "TR",
+   "heightM": 62.6,
+   "fits1to1": true
+  },
+  {
+   "id": "gateway_arch",
+   "name": "Gateway Arch",
+   "version": "5e9a38352f",
+   "file": "gateway_arch.e64lm",
+   "bytes": 13888,
+   "lat": 38.62461,
+   "lon": -90.18497,
+   "bbox": {
+    "south": 38.62341,
+    "north": 38.62581,
+    "west": -90.186495,
+    "east": -90.183445
+   },
+   "tris": {
+    "near": 482,
+    "mid": 290,
+    "far": 72
+   },
+   "collision": 264,
+   "tier": 2,
+   "category": "monument",
+   "city": "St. Louis",
+   "country": "US",
+   "heightM": 192,
+   "fits1to1": true
+  },
+  {
+   "id": "gateway_of_india",
+   "name": "Gateway of India",
+   "version": "876c3e3fb1",
+   "file": "gateway_of_india.e64lm",
+   "bytes": 66857,
+   "lat": 18.921963,
+   "lon": 72.834561,
+   "bbox": {
+    "south": 18.921667,
+    "north": 18.922259,
+    "west": 72.83425,
+    "east": 72.834872
+   },
+   "tris": {
+    "near": 2884,
+    "mid": 1468,
+    "far": 898
+   },
+   "collision": 164,
+   "tier": 2,
+   "category": "gate",
+   "city": "Mumbai (Colaba)",
+   "country": "IN",
+   "heightM": 26,
+   "fits1to1": true
+  },
+  {
+   "id": "golden_gate_bridge",
+   "name": "Golden Gate Bridge",
+   "version": "83515ea643",
+   "file": "golden_gate_bridge.e64lm",
+   "bytes": 75879,
+   "lat": 37.816765,
+   "lon": -122.477925,
+   "bbox": {
+    "south": 37.806675,
+    "north": 37.826855,
+    "west": -122.490608,
+    "east": -122.465242
+   },
+   "tris": {
+    "near": 6236,
+    "mid": 3192,
+    "far": 620
+   },
+   "collision": 400,
+   "tier": 1,
+   "category": "bridge",
+   "city": "San Francisco",
+   "country": "US",
+   "heightM": 227,
+   "fits1to1": false
+  },
+  {
+   "id": "golden_temple",
+   "name": "Golden Temple (Harmandir Sahib)",
+   "version": "81852a1721",
+   "file": "golden_temple.e64lm",
+   "bytes": 58281,
+   "lat": 31.619957,
+   "lon": 74.876553,
+   "bbox": {
+    "south": 31.619201,
+    "north": 31.620713,
+    "west": 74.875671,
+    "east": 74.877435
+   },
+   "tris": {
+    "near": 3118,
+    "mid": 1790,
+    "far": 484
+   },
+   "collision": 54,
+   "tier": 2,
+   "category": "temple",
+   "city": "Amritsar",
+   "country": "IN",
+   "heightM": 26,
+   "fits1to1": true
+  },
+  {
+   "id": "grand_palace_bangkok",
+   "name": "Grand Palace (Wat Phra Kaew)",
+   "version": "bdc7505d0c",
+   "file": "grand_palace_bangkok.e64lm",
+   "bytes": 98641,
+   "lat": 13.751493,
+   "lon": 100.492687,
+   "bbox": {
+    "south": 13.750607,
+    "north": 13.752379,
+    "west": 100.491781,
+    "east": 100.493593
+   },
+   "tris": {
+    "near": 4470,
+    "mid": 2136,
+    "far": 900
+   },
+   "collision": 198,
+   "tier": 1,
+   "category": "palace",
+   "city": "Bangkok",
+   "country": "TH",
+   "heightM": 40,
+   "fits1to1": false
+  },
+  {
+   "id": "great_sphinx",
+   "name": "Great Sphinx of Giza",
+   "version": "495b77b924",
+   "file": "great_sphinx.e64lm",
+   "bytes": 27964,
+   "lat": 29.97527,
+   "lon": 31.13768,
+   "bbox": {
+    "south": 29.974777,
+    "north": 29.975763,
+    "west": 31.137115,
+    "east": 31.138245
+   },
+   "tris": {
+    "near": 1116,
+    "mid": 651,
+    "far": 184
+   },
+   "collision": 91,
+   "tier": 1,
+   "category": "statue",
+   "city": "Giza",
+   "country": "EG",
+   "heightM": 20.2,
+   "fits1to1": true
+  },
+  {
+   "id": "great_wall_badaling",
+   "name": "Great Wall (Badaling)",
+   "version": "e739c4553b",
+   "file": "great_wall_badaling.e64lm",
+   "bytes": 80380,
+   "lat": 40.354794,
+   "lon": 116.006858,
+   "bbox": {
+    "south": 40.350892,
+    "north": 40.358696,
+    "west": 116.001774,
+    "east": 116.011942
+   },
+   "tris": {
+    "near": 2542,
+    "mid": 1222,
+    "far": 420
+   },
+   "collision": 1470,
+   "tier": 1,
+   "category": "fortress",
+   "city": "Yanqing, Beijing",
+   "country": "CN",
+   "heightM": 7.8,
+   "fits1to1": false
+  },
+  {
+   "id": "great_zimbabwe",
+   "name": "Great Zimbabwe",
+   "version": "115fec0d7d",
+   "file": "great_zimbabwe.e64lm",
+   "bytes": 21132,
+   "lat": -20.272983,
+   "lon": 30.934349,
+   "bbox": {
+    "south": -20.273578,
+    "north": -20.272388,
+    "west": 30.93372,
+    "east": 30.934978
+   },
+   "tris": {
+    "near": 608,
+    "mid": 363,
+    "far": 188
+   },
+   "collision": 328,
+   "tier": 2,
+   "category": "ruin",
+   "city": "Masvingo",
+   "country": "ZW",
+   "heightM": 11,
+   "fits1to1": true
+  },
+  {
+   "id": "gyeongbokgung",
+   "name": "Gyeongbokgung (Geunjeongjeon)",
+   "version": "219ef2c865",
+   "file": "gyeongbokgung.e64lm",
+   "bytes": 34009,
+   "lat": 37.578542,
+   "lon": 126.976989,
+   "bbox": {
+    "south": 37.577613,
+    "north": 37.579471,
+    "west": 126.975824,
+    "east": 126.978154
+   },
+   "tris": {
+    "near": 1648,
+    "mid": 638,
+    "far": 148
+   },
+   "collision": 84,
+   "tier": 2,
+   "category": "palace",
+   "city": "Seoul",
+   "country": "KR",
+   "heightM": 20,
+   "fits1to1": false
+  },
+  {
+   "id": "hagia_sophia",
+   "name": "Hagia Sophia",
+   "version": "0675d5b2d1",
+   "file": "hagia_sophia.e64lm",
+   "bytes": 71483,
+   "lat": 41.00848,
+   "lon": 28.979951,
+   "bbox": {
+    "south": 41.007755,
+    "north": 41.009205,
+    "west": 28.978996,
+    "east": 28.980906
+   },
+   "tris": {
+    "near": 3182,
+    "mid": 1490,
+    "far": 696
+   },
+   "collision": 208,
+   "tier": 1,
+   "category": "mosque",
+   "city": "Istanbul",
+   "country": "TR",
+   "heightM": 55.6,
+   "fits1to1": true
+  },
+  {
+   "id": "hallgrimskirkja",
+   "name": "Hallgrímskirkja",
+   "version": "a274c12aa5",
+   "file": "hallgrimskirkja.e64lm",
+   "bytes": 10538,
+   "lat": 64.141742,
+   "lon": -21.926638,
+   "bbox": {
+    "south": 64.141324,
+    "north": 64.14216,
+    "west": -21.92759,
+    "east": -21.925686
+   },
+   "tris": {
+    "near": 461,
+    "mid": 305,
+    "far": 211
+   },
+   "collision": 180,
+   "tier": 2,
+   "category": "church",
+   "city": "Reykjavík",
+   "country": "IS",
+   "heightM": 74.5,
+   "fits1to1": true
+  },
+  {
+   "id": "hassan_ii_mosque",
+   "name": "Hassan II Mosque",
+   "version": "815fa6c269",
+   "file": "hassan_ii_mosque.e64lm",
+   "bytes": 40607,
+   "lat": 33.60734,
+   "lon": -7.63256,
+   "bbox": {
+    "south": 33.605259,
+    "north": 33.609421,
+    "west": -7.635042,
+    "east": -7.630078
+   },
+   "tris": {
+    "near": 2018,
+    "mid": 1260,
+    "far": 246
+   },
+   "collision": 63,
+   "tier": 2,
+   "category": "mosque",
+   "city": "Casablanca",
+   "country": "MA",
+   "heightM": 210,
+   "fits1to1": true
+  },
+  {
+   "id": "himeji_castle",
+   "name": "Himeji Castle",
+   "version": "8a55f5b1eb",
+   "file": "himeji_castle.e64lm",
+   "bytes": 28794,
+   "lat": 34.839331,
+   "lon": 134.69402,
+   "bbox": {
+    "south": 34.839109,
+    "north": 34.839553,
+    "west": 134.693751,
+    "east": 134.694289
+   },
+   "tris": {
+    "near": 1174,
+    "mid": 480,
+    "far": 254
+   },
+   "collision": 38,
+   "tier": 2,
+   "category": "castle",
+   "city": "Himeji",
+   "country": "JP",
+   "heightM": 46.4,
+   "fits1to1": true
+  },
+  {
+   "id": "hollywood_sign",
+   "name": "Hollywood Sign",
+   "version": "aa10b819a4",
+   "file": "hollywood_sign.e64lm",
+   "bytes": 30099,
+   "lat": 34.1341,
+   "lon": -118.32169,
+   "bbox": {
+    "south": 34.133554,
+    "north": 34.134646,
+    "west": -118.322345,
+    "east": -118.321035
+   },
+   "tris": {
+    "near": 1160,
+    "mid": 968,
+    "far": 452
+   },
+   "collision": 90,
+   "tier": 2,
+   "category": "sign",
+   "city": "Los Angeles",
+   "country": "US",
+   "heightM": 13.7,
+   "fits1to1": true
+  },
+  {
+   "id": "india_gate",
+   "name": "India Gate",
+   "version": "93bd9fa911",
+   "file": "india_gate.e64lm",
+   "bytes": 8833,
+   "lat": 28.612932,
+   "lon": 77.229492,
+   "bbox": {
+    "south": 28.61272,
+    "north": 28.613144,
+    "west": 77.229253,
+    "east": 77.229731
+   },
+   "tris": {
+    "near": 398,
+    "mid": 206,
+    "far": 184
+   },
+   "collision": 30,
+   "tier": 3,
+   "category": "monument",
+   "city": "New Delhi",
+   "country": "IN",
+   "heightM": 42,
+   "fits1to1": true
+  },
+  {
+   "id": "itsukushima_torii",
+   "name": "Itsukushima Floating Torii",
+   "version": "bfc64e5c8a",
+   "file": "itsukushima_torii.e64lm",
+   "bytes": 11925,
+   "lat": 34.297295,
+   "lon": 132.318133,
+   "bbox": {
+    "south": 34.297126,
+    "north": 34.297464,
+    "west": 132.317929,
+    "east": 132.318337
+   },
+   "tris": {
+    "near": 540,
+    "mid": 388,
+    "far": 172
+   },
+   "collision": 30,
+   "tier": 2,
+   "category": "shrine",
+   "city": "Hatsukaichi (Miyajima)",
+   "country": "JP",
+   "heightM": 16.6,
+   "fits1to1": false
+  },
+  {
+   "id": "kicc_nairobi",
+   "name": "Kenyatta International Convention Centre",
+   "version": "8c140c9f3e",
+   "file": "kicc_nairobi.e64lm",
+   "bytes": 18439,
+   "lat": -1.288727,
+   "lon": 36.823051,
+   "bbox": {
+    "south": -1.289422,
+    "north": -1.288032,
+    "west": 36.822361,
+    "east": 36.823741
+   },
+   "tris": {
+    "near": 792,
+    "mid": 472,
+    "far": 230
+   },
+   "collision": 78,
+   "tier": 3,
+   "category": "government",
+   "city": "Nairobi",
+   "country": "KE",
+   "heightM": 105,
+   "fits1to1": true
+  },
+  {
+   "id": "kinkakuji",
+   "name": "Kinkaku-ji (Golden Pavilion)",
+   "version": "3a43522de6",
+   "file": "kinkakuji.e64lm",
+   "bytes": 9586,
+   "lat": 35.039518,
+   "lon": 135.728454,
+   "bbox": {
+    "south": 35.039377,
+    "north": 35.039659,
+    "west": 135.728283,
+    "east": 135.728625
+   },
+   "tris": {
+    "near": 356,
+    "mid": 202,
+    "far": 124
+   },
+   "collision": 30,
+   "tier": 2,
+   "category": "temple",
+   "city": "Kyoto",
+   "country": "JP",
+   "heightM": 12.5,
+   "fits1to1": true
+  },
+  {
+   "id": "kiyomizu_dera",
+   "name": "Kiyomizu-dera",
+   "version": "d8190b4a24",
+   "file": "kiyomizu_dera.e64lm",
+   "bytes": 26190,
+   "lat": 34.99483,
+   "lon": 135.785,
+   "bbox": {
+    "south": 34.993699,
+    "north": 34.995961,
+    "west": 135.783629,
+    "east": 135.786371
+   },
+   "tris": {
+    "near": 1302,
+    "mid": 626,
+    "far": 236
+   },
+   "collision": 250,
+   "tier": 2,
+   "category": "temple",
+   "city": "Kyoto (Higashiyama)",
+   "country": "JP",
+   "heightM": 31,
+   "fits1to1": true
+  },
+  {
+   "id": "koutoubia",
+   "name": "Koutoubia Mosque",
+   "version": "2b20dc9c5f",
+   "file": "koutoubia.e64lm",
+   "bytes": 20624,
+   "lat": 31.624087,
+   "lon": -7.993281,
+   "bbox": {
+    "south": 31.623961,
+    "north": 31.624213,
+    "west": -7.993428,
+    "east": -7.993134
+   },
+   "tris": {
+    "near": 916,
+    "mid": 494,
+    "far": 166
+   },
+   "collision": 20,
+   "tier": 2,
+   "category": "mosque",
+   "city": "Marrakech",
+   "country": "MA",
+   "heightM": 77,
+   "fits1to1": true
+  },
+  {
+   "id": "lalibela",
+   "name": "Church of St. George, Lalibela",
+   "version": "48de8507c0",
+   "file": "lalibela.e64lm",
+   "bytes": 7228,
+   "lat": 12.031626,
+   "lon": 39.041142,
+   "bbox": {
+    "south": 12.031357,
+    "north": 12.031895,
+    "west": 39.040869,
+    "east": 39.041415
+   },
+   "tris": {
+    "near": 264,
+    "mid": 240,
+    "far": 168
+   },
+   "collision": 50,
+   "tier": 3,
+   "category": "church",
+   "city": "Lalibela",
+   "country": "ET",
+   "heightM": 12,
+   "fits1to1": true
+  },
+  {
+   "id": "leaning_tower_pisa",
+   "name": "Leaning Tower of Pisa",
+   "version": "9821793bda",
+   "file": "leaning_tower_pisa.e64lm",
+   "bytes": 51090,
+   "lat": 43.723007,
+   "lon": 10.396633,
+   "bbox": {
+    "south": 43.722838,
+    "north": 43.723176,
+    "west": 10.396401,
+    "east": 10.396865
+   },
+   "tris": {
+    "near": 2170,
+    "mid": 1294,
+    "far": 342
+   },
+   "collision": 434,
+   "tier": 1,
+   "category": "tower",
+   "city": "Pisa",
+   "country": "IT",
+   "heightM": 56.7,
+   "fits1to1": true
+  },
+  {
+   "id": "lima_cathedral",
+   "name": "Cathedral of Lima",
+   "version": "0e0c3d6c93",
+   "file": "lima_cathedral.e64lm",
+   "bytes": 15021,
+   "lat": -12.04647,
+   "lon": -77.03004,
+   "bbox": {
+    "south": -12.047565,
+    "north": -12.045375,
+    "west": -77.031152,
+    "east": -77.028928
+   },
+   "tris": {
+    "near": 840,
+    "mid": 446,
+    "far": 227
+   },
+   "collision": 45,
+   "tier": 3,
+   "category": "church",
+   "city": "Lima",
+   "country": "PE",
+   "heightM": 50,
+   "fits1to1": true
+  },
+  {
+   "id": "lincoln_memorial",
+   "name": "Lincoln Memorial",
+   "version": "23a7caf5dc",
+   "file": "lincoln_memorial.e64lm",
+   "bytes": 46062,
+   "lat": 38.889272,
+   "lon": -77.050172,
+   "bbox": {
+    "south": 38.888883,
+    "north": 38.889661,
+    "west": -77.050668,
+    "east": -77.049676
+   },
+   "tris": {
+    "near": 2288,
+    "mid": 1468,
+    "far": 360
+   },
+   "collision": 328,
+   "tier": 2,
+   "category": "monument",
+   "city": "Washington, D.C.",
+   "country": "US",
+   "heightM": 30,
+   "fits1to1": true
+  },
+  {
+   "id": "london_eye",
+   "name": "London Eye",
+   "version": "244ec92a01",
+   "file": "london_eye.e64lm",
+   "bytes": 72526,
+   "lat": 51.503342,
+   "lon": -0.119677,
+   "bbox": {
+    "south": 51.502495,
+    "north": 51.504189,
+    "west": -0.121029,
+    "east": -0.118325
+   },
+   "tris": {
+    "near": 4010,
+    "mid": 1950,
+    "far": 674
+   },
+   "collision": 30,
+   "tier": 2,
+   "category": "wheel",
+   "city": "London",
+   "country": "GB",
+   "heightM": 135,
+   "fits1to1": true
+  },
+  {
+   "id": "lotte_world_tower",
+   "name": "Lotte World Tower",
+   "version": "7aec0b2e00",
+   "file": "lotte_world_tower.e64lm",
+   "bytes": 14383,
+   "lat": 37.512545,
+   "lon": 127.102659,
+   "bbox": {
+    "south": 37.511988,
+    "north": 37.513102,
+    "west": 127.101962,
+    "east": 127.103356
+   },
+   "tris": {
+    "near": 542,
+    "mid": 164,
+    "far": 140
+   },
+   "collision": 116,
+   "tier": 3,
+   "category": "skyscraper",
+   "city": "Seoul (Songpa)",
+   "country": "KR",
+   "heightM": 554.5,
+   "fits1to1": false
+  },
+  {
+   "id": "louvre_pyramid",
+   "name": "Louvre Pyramid",
+   "version": "c582ccca38",
+   "file": "louvre_pyramid.e64lm",
+   "bytes": 5253,
+   "lat": 48.861011,
+   "lon": 2.335853,
+   "bbox": {
+    "south": 48.860352,
+    "north": 48.86167,
+    "west": 2.334858,
+    "east": 2.336848
+   },
+   "tris": {
+    "near": 252,
+    "mid": 164,
+    "far": 30
+   },
+   "collision": 48,
+   "tier": 2,
+   "category": "museum",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 21.6,
+   "fits1to1": true
+  },
+  {
+   "id": "maracana",
+   "name": "Maracana",
+   "version": "b03e5f0e29",
+   "file": "maracana.e64lm",
+   "bytes": 58605,
+   "lat": -22.912167,
+   "lon": -43.230164,
+   "bbox": {
+    "south": -22.914169,
+    "north": -22.910165,
+    "west": -43.232323,
+    "east": -43.228005
+   },
+   "tris": {
+    "near": 3312,
+    "mid": 1278,
+    "far": 238
+   },
+   "collision": 350,
+   "tier": 2,
+   "category": "stadium",
+   "city": "Rio de Janeiro",
+   "country": "BR",
+   "heightM": 32,
+   "fits1to1": false
+  },
+  {
+   "id": "marina_bay_sands",
+   "name": "Marina Bay Sands",
+   "version": "9fdaed7b8e",
+   "file": "marina_bay_sands.e64lm",
+   "bytes": 27415,
+   "lat": 1.283589,
+   "lon": 103.860692,
+   "bbox": {
+    "south": 1.281878,
+    "north": 1.2853,
+    "west": 103.858992,
+    "east": 103.862392
+   },
+   "tris": {
+    "near": 1294,
+    "mid": 582,
+    "far": 181
+   },
+   "collision": 81,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "Singapore",
+   "country": "SG",
+   "heightM": 194,
+   "fits1to1": false
+  },
+  {
+   "id": "mcg",
+   "name": "Melbourne Cricket Ground",
+   "version": "e418e88d95",
+   "file": "mcg.e64lm",
+   "bytes": 55811,
+   "lat": -37.819967,
+   "lon": 144.983449,
+   "bbox": {
+    "south": -37.821936,
+    "north": -37.817998,
+    "west": 144.980974,
+    "east": 144.985924
+   },
+   "tris": {
+    "near": 2755,
+    "mid": 1355,
+    "far": 360
+   },
+   "collision": 418,
+   "tier": 3,
+   "category": "stadium",
+   "city": "Melbourne",
+   "country": "AU",
+   "heightM": 75,
+   "fits1to1": false
+  },
+  {
+   "id": "milan_cathedral",
+   "name": "Milan Cathedral (Duomo di Milano)",
+   "version": "aaa672197a",
+   "file": "milan_cathedral.e64lm",
+   "bytes": 72384,
+   "lat": 45.464133,
+   "lon": 9.19165,
+   "bbox": {
+    "south": 45.463312,
+    "north": 45.464954,
+    "west": 9.190487,
+    "east": 9.192813
+   },
+   "tris": {
+    "near": 3121,
+    "mid": 1625,
+    "far": 685
+   },
+   "collision": 284,
+   "tier": 2,
+   "category": "church",
+   "city": "Milan",
+   "country": "IT",
+   "heightM": 108.5,
+   "fits1to1": true
+  },
+  {
+   "id": "moai_tongariki",
+   "name": "Ahu Tongariki",
+   "version": "790e4f54f4",
+   "file": "moai_tongariki.e64lm",
+   "bytes": 67547,
+   "lat": -27.12583,
+   "lon": -109.27694,
+   "bbox": {
+    "south": -27.12635,
+    "north": -27.12531,
+    "west": -109.27752,
+    "east": -109.27636
+   },
+   "tris": {
+    "near": 4596,
+    "mid": 2308,
+    "far": 324
+   },
+   "collision": 162,
+   "tier": 2,
+   "category": "monument",
+   "city": "Easter Island (Rapa Nui)",
+   "country": "CL",
+   "heightM": 8.7,
+   "fits1to1": true
+  },
+  {
+   "id": "moscow_kremlin",
+   "name": "Moscow Kremlin",
+   "version": "3d192d8fd3",
+   "file": "moscow_kremlin.e64lm",
+   "bytes": 252355,
+   "lat": 55.752,
+   "lon": 37.6175,
+   "bbox": {
+    "south": 55.747406,
+    "north": 55.756594,
+    "west": 37.609394,
+    "east": 37.625606
+   },
+   "tris": {
+    "near": 9482,
+    "mid": 6336,
+    "far": 2500
+   },
+   "collision": 1167,
+   "tier": 1,
+   "category": "fortress",
+   "city": "Moscow",
+   "country": "RU",
+   "heightM": 81,
+   "fits1to1": false
+  },
+  {
+   "id": "mount_rushmore",
+   "name": "Mount Rushmore",
+   "version": "db8717e205",
+   "file": "mount_rushmore.e64lm",
+   "bytes": 32023,
+   "lat": 43.8791,
+   "lon": -103.4591,
+   "bbox": {
+    "south": 43.878499,
+    "north": 43.879701,
+    "west": -103.459928,
+    "east": -103.458272
+   },
+   "tris": {
+    "near": 1450,
+    "mid": 920,
+    "far": 310
+   },
+   "collision": 30,
+   "tier": 2,
+   "category": "monument",
+   "city": "Keystone, South Dakota",
+   "country": "US",
+   "heightM": 18,
+   "fits1to1": true
+  },
+  {
+   "id": "muhammad_ali_mosque",
+   "name": "Mosque of Muhammad Ali",
+   "version": "f7ab626ac6",
+   "file": "muhammad_ali_mosque.e64lm",
+   "bytes": 43381,
+   "lat": 30.02861,
+   "lon": 31.25972,
+   "bbox": {
+    "south": 30.027569,
+    "north": 30.029651,
+    "west": 31.258527,
+    "east": 31.260913
+   },
+   "tris": {
+    "near": 2370,
+    "mid": 1130,
+    "far": 404
+   },
+   "collision": 38,
+   "tier": 3,
+   "category": "mosque",
+   "city": "Cairo",
+   "country": "EG",
+   "heightM": 82,
+   "fits1to1": true
+  },
+  {
+   "id": "naqsh_e_jahan",
+   "name": "Shah Mosque (Naqsh-e Jahan Square)",
+   "version": "130327edd0",
+   "file": "naqsh_e_jahan.e64lm",
+   "bytes": 44009,
+   "lat": 32.65481,
+   "lon": 51.67778,
+   "bbox": {
+    "south": 32.653857,
+    "north": 32.655763,
+    "west": 51.676656,
+    "east": 51.678904
+   },
+   "tris": {
+    "near": 1853,
+    "mid": 871,
+    "far": 462
+   },
+   "collision": 156,
+   "tier": 2,
+   "category": "mosque",
+   "city": "Isfahan",
+   "country": "IR",
+   "heightM": 52,
+   "fits1to1": true
+  },
+  {
+   "id": "national_theatre_lagos",
+   "name": "National Theatre, Lagos",
+   "version": "afe75dd074",
+   "file": "national_theatre_lagos.e64lm",
+   "bytes": 25001,
+   "lat": 6.476466,
+   "lon": 3.369483,
+   "bbox": {
+    "south": 6.475534,
+    "north": 6.477398,
+    "west": 3.368552,
+    "east": 3.370414
+   },
+   "tris": {
+    "near": 1088,
+    "mid": 640,
+    "far": 336
+   },
+   "collision": 86,
+   "tier": 3,
+   "category": "theatre",
+   "city": "Lagos (Iganmu)",
+   "country": "NG",
+   "heightM": 31,
+   "fits1to1": true
+  },
+  {
+   "id": "neuschwanstein",
+   "name": "Neuschwanstein Castle",
+   "version": "2c62b9f335",
+   "file": "neuschwanstein.e64lm",
+   "bytes": 54537,
+   "lat": 47.5576,
+   "lon": 10.7498,
+   "bbox": {
+    "south": 47.556619,
+    "north": 47.558581,
+    "west": 10.748356,
+    "east": 10.751244
+   },
+   "tris": {
+    "near": 2652,
+    "mid": 1521,
+    "far": 392
+   },
+   "collision": 326,
+   "tier": 1,
+   "category": "castle",
+   "city": "Schwangau",
+   "country": "DE",
+   "heightM": 65,
+   "fits1to1": true
+  },
+  {
+   "id": "notre_dame_paris",
+   "name": "Notre-Dame de Paris",
+   "version": "b86ef5a9be",
+   "file": "notre_dame_paris.e64lm",
+   "bytes": 76621,
+   "lat": 48.852986,
+   "lon": 2.34995,
+   "bbox": {
+    "south": 48.852168,
+    "north": 48.853804,
+    "west": 2.348715,
+    "east": 2.351185
+   },
+   "tris": {
+    "near": 3626,
+    "mid": 1938,
+    "far": 451
+   },
+   "collision": 352,
+   "tier": 1,
+   "category": "church",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 96,
+   "fits1to1": true
+  },
+  {
+   "id": "obelisco_buenos_aires",
+   "name": "Obelisco de Buenos Aires",
+   "version": "bfbcf3d4bd",
+   "file": "obelisco_buenos_aires.e64lm",
+   "bytes": 4366,
+   "lat": -34.603709,
+   "lon": -58.381631,
+   "bbox": {
+    "south": -34.603985,
+    "north": -34.603433,
+    "west": -58.381964,
+    "east": -58.381298
+   },
+   "tris": {
+    "near": 137,
+    "mid": 93,
+    "far": 34
+   },
+   "collision": 32,
+   "tier": 2,
+   "category": "monument",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "heightM": 67.5,
+   "fits1to1": true
+  },
+  {
+   "id": "one_world_trade_center",
+   "name": "One World Trade Center",
+   "version": "99408dfd95",
+   "file": "one_world_trade_center.e64lm",
+   "bytes": 31535,
+   "lat": 40.713003,
+   "lon": -74.013191,
+   "bbox": {
+    "south": 40.712532,
+    "north": 40.713474,
+    "west": -74.013808,
+    "east": -74.012574
+   },
+   "tris": {
+    "near": 2276,
+    "mid": 1034,
+    "far": 102
+   },
+   "collision": 18,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "New York",
+   "country": "US",
+   "heightM": 541.3,
+   "fits1to1": false
+  },
+  {
+   "id": "oriental_pearl_tower",
+   "name": "Oriental Pearl Tower",
+   "version": "9f4a5f5e8b",
+   "file": "oriental_pearl_tower.e64lm",
+   "bytes": 75077,
+   "lat": 31.241887,
+   "lon": 121.495251,
+   "bbox": {
+    "south": 31.241138,
+    "north": 31.242636,
+    "west": 121.494381,
+    "east": 121.496121
+   },
+   "tris": {
+    "near": 3984,
+    "mid": 1930,
+    "far": 692
+   },
+   "collision": 166,
+   "tier": 2,
+   "category": "tower",
+   "city": "Shanghai (Lujiazui)",
+   "country": "CN",
+   "heightM": 468,
+   "fits1to1": false
+  },
+  {
+   "id": "osaka_castle",
+   "name": "Osaka Castle",
+   "version": "254871c764",
+   "file": "osaka_castle.e64lm",
+   "bytes": 30310,
+   "lat": 34.687373,
+   "lon": 135.525856,
+   "bbox": {
+    "south": 34.687075,
+    "north": 34.687671,
+    "west": 135.525497,
+    "east": 135.526215
+   },
+   "tris": {
+    "near": 1128,
+    "mid": 550,
+    "far": 286
+   },
+   "collision": 38,
+   "tier": 3,
+   "category": "castle",
+   "city": "Osaka",
+   "country": "JP",
+   "heightM": 55,
+   "fits1to1": true
+  },
+  {
+   "id": "palace_of_westminster",
+   "name": "Palace of Westminster",
+   "version": "514bec2d5c",
+   "file": "palace_of_westminster.e64lm",
+   "bytes": 72080,
+   "lat": 51.49929,
+   "lon": -0.12461,
+   "bbox": {
+    "south": 51.497821,
+    "north": 51.500759,
+    "west": -0.126953,
+    "east": -0.122267
+   },
+   "tris": {
+    "near": 3341,
+    "mid": 1142,
+    "far": 574
+   },
+   "collision": 342,
+   "tier": 1,
+   "category": "government",
+   "city": "London",
+   "country": "GB",
+   "heightM": 98.5,
+   "fits1to1": true
+  },
+  {
+   "id": "palacio_bellas_artes",
+   "name": "Palacio de Bellas Artes",
+   "version": "dbf6295a81",
+   "file": "palacio_bellas_artes.e64lm",
+   "bytes": 46393,
+   "lat": 19.43528,
+   "lon": -99.14139,
+   "bbox": {
+    "south": 19.434394,
+    "north": 19.436166,
+    "west": -99.142323,
+    "east": -99.140457
+   },
+   "tris": {
+    "near": 1908,
+    "mid": 1166,
+    "far": 669
+   },
+   "collision": 151,
+   "tier": 3,
+   "category": "theatre",
+   "city": "Mexico City",
+   "country": "MX",
+   "heightM": 53,
+   "fits1to1": true
+  },
+  {
+   "id": "palais_garnier",
+   "name": "Palais Garnier",
+   "version": "e9e5e5e238",
+   "file": "palais_garnier.e64lm",
+   "bytes": 70368,
+   "lat": 48.87203,
+   "lon": 2.33179,
+   "bbox": {
+    "south": 48.871107,
+    "north": 48.872953,
+    "west": 2.330396,
+    "east": 2.333184
+   },
+   "tris": {
+    "near": 4004,
+    "mid": 1492,
+    "far": 406
+   },
+   "collision": 144,
+   "tier": 2,
+   "category": "theatre",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 73,
+   "fits1to1": true
+  },
+  {
+   "id": "pantheon_rome",
+   "name": "Pantheon",
+   "version": "78807178a8",
+   "file": "pantheon_rome.e64lm",
+   "bytes": 35058,
+   "lat": 41.898629,
+   "lon": 12.476827,
+   "bbox": {
+    "south": 41.898124,
+    "north": 41.899134,
+    "west": 12.476153,
+    "east": 12.477501
+   },
+   "tris": {
+    "near": 1346,
+    "mid": 890,
+    "far": 457
+   },
+   "collision": 342,
+   "tier": 2,
+   "category": "church",
+   "city": "Rome",
+   "country": "IT",
+   "heightM": 43.3,
+   "fits1to1": true
+  },
+  {
+   "id": "parthenon",
+   "name": "Parthenon",
+   "version": "9c1be69720",
+   "file": "parthenon.e64lm",
+   "bytes": 81403,
+   "lat": 37.971503,
+   "lon": 23.726618,
+   "bbox": {
+    "south": 37.971065,
+    "north": 37.971941,
+    "west": 23.726067,
+    "east": 23.727169
+   },
+   "tris": {
+    "near": 4930,
+    "mid": 1400,
+    "far": 618
+   },
+   "collision": 638,
+   "tier": 1,
+   "category": "ruin",
+   "city": "Athens",
+   "country": "GR",
+   "heightM": 13.72,
+   "fits1to1": true
+  },
+  {
+   "id": "petra_treasury",
+   "name": "Al-Khazneh (Petra Treasury)",
+   "version": "638f4e8f56",
+   "file": "petra_treasury.e64lm",
+   "bytes": 38518,
+   "lat": 30.322075,
+   "lon": 35.451525,
+   "bbox": {
+    "south": 30.321473,
+    "north": 30.322677,
+    "west": 35.450832,
+    "east": 35.452218
+   },
+   "tris": {
+    "near": 1667,
+    "mid": 931,
+    "far": 317
+   },
+   "collision": 110,
+   "tier": 1,
+   "category": "monument",
+   "city": "Petra (Wadi Musa)",
+   "country": "JO",
+   "heightM": 39,
+   "fits1to1": true
+  },
+  {
+   "id": "petronas_towers",
+   "name": "Petronas Twin Towers",
+   "version": "b8215011a5",
+   "file": "petronas_towers.e64lm",
+   "bytes": 92983,
+   "lat": 3.157896,
+   "lon": 101.711804,
+   "bbox": {
+    "south": 3.156968,
+    "north": 3.158824,
+    "west": 101.710881,
+    "east": 101.712727
+   },
+   "tris": {
+    "near": 4220,
+    "mid": 1976,
+    "far": 830
+   },
+   "collision": 170,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "Kuala Lumpur",
+   "country": "MY",
+   "heightM": 451.9,
+   "fits1to1": false
+  },
+  {
+   "id": "potala_palace",
+   "name": "Potala Palace",
+   "version": "dcb4535e16",
+   "file": "potala_palace.e64lm",
+   "bytes": 47546,
+   "lat": 29.65789,
+   "lon": 91.11752,
+   "bbox": {
+    "south": 29.656003,
+    "north": 29.659777,
+    "west": 91.115364,
+    "east": 91.119676
+   },
+   "tris": {
+    "near": 2605,
+    "mid": 1344,
+    "far": 255
+   },
+   "collision": 255,
+   "tier": 2,
+   "category": "palace",
+   "city": "Lhasa",
+   "country": "CN",
+   "heightM": 117,
+   "fits1to1": false
+  },
+  {
+   "id": "pyramids_of_giza",
+   "name": "Pyramids of Giza",
+   "version": "6e74e26588",
+   "file": "pyramids_of_giza.e64lm",
+   "bytes": 65054,
+   "lat": 29.975847,
+   "lon": 31.132129,
+   "bbox": {
+    "south": 29.969929,
+    "north": 29.981765,
+    "west": 31.125345,
+    "east": 31.138913
+   },
+   "tris": {
+    "near": 4380,
+    "mid": 1920,
+    "far": 186
+   },
+   "collision": 140,
+   "tier": 1,
+   "category": "pyramid",
+   "city": "Giza",
+   "country": "EG",
+   "heightM": 138.5,
+   "fits1to1": true
+  },
+  {
+   "id": "qutub_minar",
+   "name": "Qutub Minar",
+   "version": "f8ad2da6f6",
+   "file": "qutub_minar.e64lm",
+   "bytes": 45442,
+   "lat": 28.524417,
+   "lon": 77.18545,
+   "bbox": {
+    "south": 28.524254,
+    "north": 28.52458,
+    "west": 77.185266,
+    "east": 77.185634
+   },
+   "tris": {
+    "near": 2064,
+    "mid": 760,
+    "far": 304
+   },
+   "collision": 92,
+   "tier": 2,
+   "category": "tower",
+   "city": "New Delhi (Mehrauli)",
+   "country": "IN",
+   "heightM": 72.5,
+   "fits1to1": true
+  },
+  {
+   "id": "registan",
+   "name": "Registan",
+   "version": "d78d671e72",
+   "file": "registan.e64lm",
+   "bytes": 55491,
+   "lat": 39.65472,
+   "lon": 66.97556,
+   "bbox": {
+    "south": 39.653117,
+    "north": 39.656323,
+    "west": 66.973492,
+    "east": 66.977628
+   },
+   "tris": {
+    "near": 2408,
+    "mid": 990,
+    "far": 478
+   },
+   "collision": 178,
+   "tier": 2,
+   "category": "district",
+   "city": "Samarkand",
+   "country": "UZ",
+   "heightM": 35,
+   "fits1to1": true
+  },
+  {
+   "id": "reichstag",
+   "name": "Reichstag Building",
+   "version": "9a7da776df",
+   "file": "reichstag.e64lm",
+   "bytes": 44522,
+   "lat": 52.518596,
+   "lon": 13.376102,
+   "bbox": {
+    "south": 52.517689,
+    "north": 52.519503,
+    "west": 13.374622,
+    "east": 13.377582
+   },
+   "tris": {
+    "near": 2128,
+    "mid": 1078,
+    "far": 513
+   },
+   "collision": 108,
+   "tier": 2,
+   "category": "government",
+   "city": "Berlin",
+   "country": "DE",
+   "heightM": 47,
+   "fits1to1": true
+  },
+  {
+   "id": "sacre_coeur",
+   "name": "Basilica of the Sacred Heart (Sacré-Cœur)",
+   "version": "ddb47ac524",
+   "file": "sacre_coeur.e64lm",
+   "bytes": 57127,
+   "lat": 48.886795,
+   "lon": 2.343017,
+   "bbox": {
+    "south": 48.88626,
+    "north": 48.88733,
+    "west": 2.342209,
+    "east": 2.343825
+   },
+   "tris": {
+    "near": 2478,
+    "mid": 1635,
+    "far": 757
+   },
+   "collision": 98,
+   "tier": 2,
+   "category": "church",
+   "city": "Paris",
+   "country": "FR",
+   "heightM": 83,
+   "fits1to1": true
+  },
+  {
+   "id": "sagrada_familia",
+   "name": "Sagrada Familia",
+   "version": "e01ad11e00",
+   "file": "sagrada_familia.e64lm",
+   "bytes": 129656,
+   "lat": 41.403588,
+   "lon": 2.17434,
+   "bbox": {
+    "south": 41.40288,
+    "north": 41.404296,
+    "west": 2.173403,
+    "east": 2.175277
+   },
+   "tris": {
+    "near": 5385,
+    "mid": 3094,
+    "far": 913
+   },
+   "collision": 375,
+   "tier": 1,
+   "category": "church",
+   "city": "Barcelona",
+   "country": "ES",
+   "heightM": 172.5,
+   "fits1to1": true
+  },
+  {
+   "id": "sensoji",
+   "name": "Sensō-ji",
+   "version": "3f04840113",
+   "file": "sensoji.e64lm",
+   "bytes": 41705,
+   "lat": 35.714732,
+   "lon": 139.79675,
+   "bbox": {
+    "south": 35.713592,
+    "north": 35.715872,
+    "west": 139.795356,
+    "east": 139.798144
+   },
+   "tris": {
+    "near": 1916,
+    "mid": 904,
+    "far": 234
+   },
+   "collision": 60,
+   "tier": 2,
+   "category": "temple",
+   "city": "Tokyo (Asakusa)",
+   "country": "JP",
+   "heightM": 53.3,
+   "fits1to1": false
+  },
+  {
+   "id": "shanghai_tower",
+   "name": "Shanghai Tower",
+   "version": "4914987e8c",
+   "file": "shanghai_tower.e64lm",
+   "bytes": 53445,
+   "lat": 31.235619,
+   "lon": 121.501267,
+   "bbox": {
+    "south": 31.234911,
+    "north": 31.236327,
+    "west": 121.500445,
+    "east": 121.502089
+   },
+   "tris": {
+    "near": 1843,
+    "mid": 623,
+    "far": 236
+   },
+   "collision": 92,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "Shanghai (Lujiazui)",
+   "country": "CN",
+   "heightM": 632,
+   "fits1to1": false
+  },
+  {
+   "id": "sheikh_zayed_mosque",
+   "name": "Sheikh Zayed Grand Mosque",
+   "version": "1001e297e3",
+   "file": "sheikh_zayed_mosque.e64lm",
+   "bytes": 83249,
+   "lat": 24.412456,
+   "lon": 54.475074,
+   "bbox": {
+    "south": 24.411036,
+    "north": 24.413876,
+    "west": 54.473525,
+    "east": 54.476623
+   },
+   "tris": {
+    "near": 4744,
+    "mid": 2226,
+    "far": 996
+   },
+   "collision": 126,
+   "tier": 2,
+   "category": "mosque",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "heightM": 107,
+   "fits1to1": false
+  },
+  {
+   "id": "shwedagon_pagoda",
+   "name": "Shwedagon Pagoda",
+   "version": "d64bd4c798",
+   "file": "shwedagon_pagoda.e64lm",
+   "bytes": 74396,
+   "lat": 16.79834,
+   "lon": 96.149606,
+   "bbox": {
+    "south": 16.797476,
+    "north": 16.799204,
+    "west": 96.14871,
+    "east": 96.150502
+   },
+   "tris": {
+    "near": 4052,
+    "mid": 1768,
+    "far": 456
+   },
+   "collision": 140,
+   "tier": 2,
+   "category": "pagoda",
+   "city": "Yangon",
+   "country": "MM",
+   "heightM": 99,
+   "fits1to1": true
+  },
+  {
+   "id": "sky_tower_auckland",
+   "name": "Sky Tower",
+   "version": "8b38928690",
+   "file": "sky_tower_auckland.e64lm",
+   "bytes": 24555,
+   "lat": -36.848466,
+   "lon": 174.762185,
+   "bbox": {
+    "south": -36.848761,
+    "north": -36.848171,
+    "west": 174.761819,
+    "east": 174.762551
+   },
+   "tris": {
+    "near": 1056,
+    "mid": 654,
+    "far": 348
+   },
+   "collision": 56,
+   "tier": 3,
+   "category": "tower",
+   "city": "Auckland",
+   "country": "NZ",
+   "heightM": 328,
+   "fits1to1": false
+  },
+  {
+   "id": "space_needle",
+   "name": "Space Needle",
+   "version": "a0431508e3",
+   "file": "space_needle.e64lm",
+   "bytes": 45574,
+   "lat": 47.620507,
+   "lon": -122.349304,
+   "bbox": {
+    "south": 47.620189,
+    "north": 47.620825,
+    "west": -122.349772,
+    "east": -122.348836
+   },
+   "tris": {
+    "near": 2038,
+    "mid": 1184,
+    "far": 508
+   },
+   "collision": 80,
+   "tier": 2,
+   "category": "tower",
+   "city": "Seattle",
+   "country": "US",
+   "heightM": 184,
+   "fits1to1": true
+  },
+  {
+   "id": "st_basils_cathedral",
+   "name": "Saint Basil's Cathedral",
+   "version": "8d5a66ee49",
+   "file": "st_basils_cathedral.e64lm",
+   "bytes": 87950,
+   "lat": 55.752487,
+   "lon": 37.623062,
+   "bbox": {
+    "south": 55.752139,
+    "north": 55.752835,
+    "west": 37.622449,
+    "east": 37.623675
+   },
+   "tris": {
+    "near": 4075,
+    "mid": 2090,
+    "far": 734
+   },
+   "collision": 462,
+   "tier": 1,
+   "category": "church",
+   "city": "Moscow",
+   "country": "RU",
+   "heightM": 65,
+   "fits1to1": true
+  },
+  {
+   "id": "st_marks_campanile",
+   "name": "St Mark's Campanile",
+   "version": "4c292d919b",
+   "file": "st_marks_campanile.e64lm",
+   "bytes": 7076,
+   "lat": 45.434039,
+   "lon": 12.339043,
+   "bbox": {
+    "south": 45.43388,
+    "north": 45.434198,
+    "west": 12.338817,
+    "east": 12.339269
+   },
+   "tris": {
+    "near": 358,
+    "mid": 244,
+    "far": 188
+   },
+   "collision": 20,
+   "tier": 2,
+   "category": "tower",
+   "city": "Venice",
+   "country": "IT",
+   "heightM": 98.6,
+   "fits1to1": true
+  },
+  {
+   "id": "st_pauls_cathedral",
+   "name": "St Paul's Cathedral",
+   "version": "0d288a9ad9",
+   "file": "st_pauls_cathedral.e64lm",
+   "bytes": 57646,
+   "lat": 51.513789,
+   "lon": -0.098441,
+   "bbox": {
+    "south": 51.512993,
+    "north": 51.514585,
+    "west": -0.099711,
+    "east": -0.097171
+   },
+   "tris": {
+    "near": 2166,
+    "mid": 1373,
+    "far": 961
+   },
+   "collision": 98,
+   "tier": 2,
+   "category": "church",
+   "city": "London",
+   "country": "GB",
+   "heightM": 111,
+   "fits1to1": true
+  },
+  {
+   "id": "st_peters_basilica",
+   "name": "St. Peter's Basilica",
+   "version": "50fcbc1da0",
+   "file": "st_peters_basilica.e64lm",
+   "bytes": 129973,
+   "lat": 41.902161,
+   "lon": 12.453373,
+   "bbox": {
+    "south": 41.900336,
+    "north": 41.903986,
+    "west": 12.450938,
+    "east": 12.455808
+   },
+   "tris": {
+    "near": 5595,
+    "mid": 3416,
+    "far": 1209
+   },
+   "collision": 479,
+   "tier": 1,
+   "category": "church",
+   "city": "Vatican City",
+   "country": "VA",
+   "heightM": 136.6,
+   "fits1to1": true
+  },
+  {
+   "id": "statue_of_liberty",
+   "name": "Statue of Liberty",
+   "version": "d148e2fe52",
+   "file": "statue_of_liberty.e64lm",
+   "bytes": 68400,
+   "lat": 40.689253,
+   "lon": -74.044532,
+   "bbox": {
+    "south": 40.688548,
+    "north": 40.689958,
+    "west": -74.045456,
+    "east": -74.043608
+   },
+   "tris": {
+    "near": 3001,
+    "mid": 1268,
+    "far": 450
+   },
+   "collision": 113,
+   "tier": 1,
+   "category": "statue",
+   "city": "New York",
+   "country": "US",
+   "heightM": 93,
+   "fits1to1": true
+  },
+  {
+   "id": "stephansdom",
+   "name": "Stephansdom",
+   "version": "480352583a",
+   "file": "stephansdom.e64lm",
+   "bytes": 40584,
+   "lat": 48.208462,
+   "lon": 16.373192,
+   "bbox": {
+    "south": 48.207813,
+    "north": 48.209111,
+    "west": 16.372224,
+    "east": 16.37416
+   },
+   "tris": {
+    "near": 1395,
+    "mid": 973,
+    "far": 470
+   },
+   "collision": 251,
+   "tier": 2,
+   "category": "church",
+   "city": "Vienna",
+   "country": "AT",
+   "heightM": 136.4,
+   "fits1to1": true
+  },
+  {
+   "id": "stonehenge",
+   "name": "Stonehenge",
+   "version": "15a0dcab84",
+   "file": "stonehenge.e64lm",
+   "bytes": 51616,
+   "lat": 51.17886,
+   "lon": -1.82619,
+   "bbox": {
+    "south": 51.17794,
+    "north": 51.17978,
+    "west": -1.827647,
+    "east": -1.824733
+   },
+   "tris": {
+    "near": 1510,
+    "mid": 860,
+    "far": 356
+   },
+   "collision": 654,
+   "tier": 1,
+   "category": "monument",
+   "city": "Amesbury, Wiltshire",
+   "country": "GB",
+   "heightM": 7.3,
+   "fits1to1": true
+  },
+  {
+   "id": "sydney_harbour_bridge",
+   "name": "Sydney Harbour Bridge",
+   "version": "eee78786ac",
+   "file": "sydney_harbour_bridge.e64lm",
+   "bytes": 93481,
+   "lat": -33.852282,
+   "lon": 151.210674,
+   "bbox": {
+    "south": -33.857464,
+    "north": -33.8471,
+    "west": 151.204478,
+    "east": 151.21687
+   },
+   "tris": {
+    "near": 5772,
+    "mid": 2762,
+    "far": 672
+   },
+   "collision": 304,
+   "tier": 1,
+   "category": "bridge",
+   "city": "Sydney",
+   "country": "AU",
+   "heightM": 134,
+   "fits1to1": false
+  },
+  {
+   "id": "sydney_opera_house",
+   "name": "Sydney Opera House",
+   "version": "faf74ee6e3",
+   "file": "sydney_opera_house.e64lm",
+   "bytes": 99500,
+   "lat": -33.8572,
+   "lon": 151.21512,
+   "bbox": {
+    "south": -33.858328,
+    "north": -33.856072,
+    "west": 151.213772,
+    "east": 151.216468
+   },
+   "tris": {
+    "near": 2998,
+    "mid": 1514,
+    "far": 721
+   },
+   "collision": 145,
+   "tier": 1,
+   "category": "theatre",
+   "city": "Sydney",
+   "country": "AU",
+   "heightM": 67,
+   "fits1to1": true
+  },
+  {
+   "id": "sydney_tower",
+   "name": "Sydney Tower",
+   "version": "4d13dee0a8",
+   "file": "sydney_tower.e64lm",
+   "bytes": 17779,
+   "lat": -33.870495,
+   "lon": 151.208947,
+   "bbox": {
+    "south": -33.870732,
+    "north": -33.870258,
+    "west": 151.208663,
+    "east": 151.209231
+   },
+   "tris": {
+    "near": 812,
+    "mid": 428,
+    "far": 198
+   },
+   "collision": 32,
+   "tier": 3,
+   "category": "tower",
+   "city": "Sydney",
+   "country": "AU",
+   "heightM": 309,
+   "fits1to1": false
+  },
+  {
+   "id": "taipei_101",
+   "name": "Taipei 101",
+   "version": "3ea61e6f25",
+   "file": "taipei_101.e64lm",
+   "bytes": 45645,
+   "lat": 25.033668,
+   "lon": 121.56481,
+   "bbox": {
+    "south": 25.032351,
+    "north": 25.034985,
+    "west": 121.563366,
+    "east": 121.566254
+   },
+   "tris": {
+    "near": 2093,
+    "mid": 1467,
+    "far": 273
+   },
+   "collision": 163,
+   "tier": 1,
+   "category": "skyscraper",
+   "city": "Taipei",
+   "country": "TW",
+   "heightM": 508,
+   "fits1to1": false
+  },
+  {
+   "id": "taj_mahal",
+   "name": "Taj Mahal",
+   "version": "05507d24be",
+   "file": "taj_mahal.e64lm",
+   "bytes": 99469,
+   "lat": 27.175009,
+   "lon": 78.042099,
+   "bbox": {
+    "south": 27.174243,
+    "north": 27.175775,
+    "west": 78.041244,
+    "east": 78.042954
+   },
+   "tris": {
+    "near": 4959,
+    "mid": 2178,
+    "far": 948
+   },
+   "collision": 600,
+   "tier": 1,
+   "category": "monument",
+   "city": "Agra",
+   "country": "IN",
+   "heightM": 73,
+   "fits1to1": true
+  },
+  {
+   "id": "taj_mahal_palace_hotel",
+   "name": "Taj Mahal Palace Hotel",
+   "version": "3d78f7b859",
+   "file": "taj_mahal_palace_hotel.e64lm",
+   "bytes": 25460,
+   "lat": 18.921903,
+   "lon": 72.833086,
+   "bbox": {
+    "south": 18.921072,
+    "north": 18.922734,
+    "west": 72.832214,
+    "east": 72.833958
+   },
+   "tris": {
+    "near": 1292,
+    "mid": 583,
+    "far": 390
+   },
+   "collision": 46,
+   "tier": 3,
+   "category": "palace",
+   "city": "Mumbai (Colaba)",
+   "country": "IN",
+   "heightM": 73,
+   "fits1to1": true
+  },
+  {
+   "id": "teatro_colon",
+   "name": "Teatro Colon",
+   "version": "245753ceb7",
+   "file": "teatro_colon.e64lm",
+   "bytes": 28288,
+   "lat": -34.601083,
+   "lon": -58.383083,
+   "bbox": {
+    "south": -34.601835,
+    "north": -34.600331,
+    "west": -58.38399,
+    "east": -58.382176
+   },
+   "tris": {
+    "near": 1425,
+    "mid": 985,
+    "far": 286
+   },
+   "collision": 56,
+   "tier": 3,
+   "category": "theatre",
+   "city": "Buenos Aires",
+   "country": "AR",
+   "heightM": 30,
+   "fits1to1": true
+  },
+  {
+   "id": "temple_of_heaven",
+   "name": "Temple of Heaven (Qiniandian)",
+   "version": "443bb7e0f7",
+   "file": "temple_of_heaven.e64lm",
+   "bytes": 58629,
+   "lat": 39.882251,
+   "lon": 116.406623,
+   "bbox": {
+    "south": 39.881589,
+    "north": 39.882913,
+    "west": 116.405766,
+    "east": 116.40748
+   },
+   "tris": {
+    "near": 2510,
+    "mid": 1318,
+    "far": 424
+   },
+   "collision": 196,
+   "tier": 2,
+   "category": "temple",
+   "city": "Beijing",
+   "country": "CN",
+   "heightM": 38,
+   "fits1to1": true
+  },
+  {
+   "id": "teotihuacan_sun",
+   "name": "Pyramid of the Sun",
+   "version": "511643a7a1",
+   "file": "teotihuacan_sun.e64lm",
+   "bytes": 31448,
+   "lat": 19.6925,
+   "lon": -98.8438,
+   "bbox": {
+    "south": 19.690819,
+    "north": 19.694181,
+    "west": -98.845573,
+    "east": -98.842027
+   },
+   "tris": {
+    "near": 2084,
+    "mid": 1144,
+    "far": 58
+   },
+   "collision": 52,
+   "tier": 3,
+   "category": "pyramid",
+   "city": "Teotihuacan",
+   "country": "MX",
+   "heightM": 65,
+   "fits1to1": true
+  },
+  {
+   "id": "the_shard",
+   "name": "The Shard",
+   "version": "b3aeea1953",
+   "file": "the_shard.e64lm",
+   "bytes": 27520,
+   "lat": 51.504398,
+   "lon": -0.086346,
+   "bbox": {
+    "south": 51.503896,
+    "north": 51.5049,
+    "west": -0.087147,
+    "east": -0.085545
+   },
+   "tris": {
+    "near": 1220,
+    "mid": 908,
+    "far": 74
+   },
+   "collision": 20,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "London",
+   "country": "GB",
+   "heightM": 310,
+   "fits1to1": false
+  },
+  {
+   "id": "tiananmen",
+   "name": "Tiananmen",
+   "version": "900f7c7860",
+   "file": "tiananmen.e64lm",
+   "bytes": 31019,
+   "lat": 39.907338,
+   "lon": 116.391265,
+   "bbox": {
+    "south": 39.90673,
+    "north": 39.907946,
+    "west": 116.390478,
+    "east": 116.392052
+   },
+   "tris": {
+    "near": 1762,
+    "mid": 586,
+    "far": 288
+   },
+   "collision": 80,
+   "tier": 2,
+   "category": "gate",
+   "city": "Beijing",
+   "country": "CN",
+   "heightM": 34.7,
+   "fits1to1": true
+  },
+  {
+   "id": "tokyo_metropolitan_govt",
+   "name": "Tokyo Metropolitan Government Building",
+   "version": "eff5176205",
+   "file": "tokyo_metropolitan_govt.e64lm",
+   "bytes": 13525,
+   "lat": 35.6895,
+   "lon": 139.691711,
+   "bbox": {
+    "south": 35.688916,
+    "north": 35.690084,
+    "west": 139.690997,
+    "east": 139.692425
+   },
+   "tris": {
+    "near": 623,
+    "mid": 277,
+    "far": 158
+   },
+   "collision": 102,
+   "tier": 3,
+   "category": "government",
+   "city": "Tokyo (Nishi-Shinjuku)",
+   "country": "JP",
+   "heightM": 243.4,
+   "fits1to1": true
+  },
+  {
+   "id": "tokyo_skytree",
+   "name": "Tokyo Skytree",
+   "version": "8c868cb166",
+   "file": "tokyo_skytree.e64lm",
+   "bytes": 47050,
+   "lat": 35.710051,
+   "lon": 139.810713,
+   "bbox": {
+    "south": 35.709553,
+    "north": 35.710549,
+    "west": 139.810104,
+    "east": 139.811322
+   },
+   "tris": {
+    "near": 1751,
+    "mid": 915,
+    "far": 415
+   },
+   "collision": 125,
+   "tier": 2,
+   "category": "tower",
+   "city": "Tokyo (Sumida)",
+   "country": "JP",
+   "heightM": 634,
+   "fits1to1": false
+  },
+  {
+   "id": "tokyo_tower",
+   "name": "Tokyo Tower",
+   "version": "7ca6ef2776",
+   "file": "tokyo_tower.e64lm",
+   "bytes": 75678,
+   "lat": 35.658587,
+   "lon": 139.745449,
+   "bbox": {
+    "south": 35.65796,
+    "north": 35.659214,
+    "west": 139.744682,
+    "east": 139.746216
+   },
+   "tris": {
+    "near": 2397,
+    "mid": 1515,
+    "far": 793
+   },
+   "collision": 61,
+   "tier": 1,
+   "category": "tower",
+   "city": "Tokyo (Minato)",
+   "country": "JP",
+   "heightM": 332.9,
+   "fits1to1": false
+  },
+  {
+   "id": "tower_bridge",
+   "name": "Tower Bridge",
+   "version": "366cb15972",
+   "file": "tower_bridge.e64lm",
+   "bytes": 53380,
+   "lat": 51.505515,
+   "lon": -0.075363,
+   "bbox": {
+    "south": 51.504012,
+    "north": 51.507018,
+    "west": -0.077761,
+    "east": -0.072965
+   },
+   "tris": {
+    "near": 2216,
+    "mid": 1564,
+    "far": 708
+   },
+   "collision": 186,
+   "tier": 1,
+   "category": "bridge",
+   "city": "London",
+   "country": "GB",
+   "heightM": 65,
+   "fits1to1": true
+  },
+  {
+   "id": "trevi_fountain",
+   "name": "Trevi Fountain",
+   "version": "97559a90c5",
+   "file": "trevi_fountain.e64lm",
+   "bytes": 24550,
+   "lat": 41.90093,
+   "lon": 12.48331,
+   "bbox": {
+    "south": 41.900585,
+    "north": 41.901275,
+    "west": 12.482849,
+    "east": 12.483771
+   },
+   "tris": {
+    "near": 956,
+    "mid": 686,
+    "far": 346
+   },
+   "collision": 34,
+   "tier": 2,
+   "category": "fountain",
+   "city": "Rome",
+   "country": "IT",
+   "heightM": 26.3,
+   "fits1to1": true
+  },
+  {
+   "id": "us_capitol",
+   "name": "United States Capitol",
+   "version": "222f3a58e3",
+   "file": "us_capitol.e64lm",
+   "bytes": 98849,
+   "lat": 38.88972,
+   "lon": -77.00917,
+   "bbox": {
+    "south": 38.888342,
+    "north": 38.891098,
+    "west": -77.010928,
+    "east": -77.007412
+   },
+   "tris": {
+    "near": 4612,
+    "mid": 2573,
+    "far": 863
+   },
+   "collision": 266,
+   "tier": 2,
+   "category": "government",
+   "city": "Washington, D.C.",
+   "country": "US",
+   "heightM": 88,
+   "fits1to1": true
+  },
+  {
+   "id": "washington_monument",
+   "name": "Washington Monument",
+   "version": "36bd0b8ae5",
+   "file": "washington_monument.e64lm",
+   "bytes": 13761,
+   "lat": 38.889475,
+   "lon": -77.035243,
+   "bbox": {
+    "south": 38.889148,
+    "north": 38.889802,
+    "west": -77.03566,
+    "east": -77.034826
+   },
+   "tris": {
+    "near": 735,
+    "mid": 340,
+    "far": 40
+   },
+   "collision": 32,
+   "tier": 2,
+   "category": "monument",
+   "city": "Washington, D.C.",
+   "country": "US",
+   "heightM": 169.05,
+   "fits1to1": true
+  },
+  {
+   "id": "wat_arun",
+   "name": "Wat Arun",
+   "version": "522af270d3",
+   "file": "wat_arun.e64lm",
+   "bytes": 45485,
+   "lat": 13.743698,
+   "lon": 100.488905,
+   "bbox": {
+    "south": 13.743243,
+    "north": 13.744153,
+    "west": 100.48844,
+    "east": 100.48937
+   },
+   "tris": {
+    "near": 1964,
+    "mid": 782,
+    "far": 348
+   },
+   "collision": 192,
+   "tier": 2,
+   "category": "temple",
+   "city": "Bangkok (Thonburi)",
+   "country": "TH",
+   "heightM": 70,
+   "fits1to1": true
+  },
+  {
+   "id": "wat_pho",
+   "name": "Wat Pho",
+   "version": "996c4bb546",
+   "file": "wat_pho.e64lm",
+   "bytes": 50729,
+   "lat": 13.74631,
+   "lon": 100.49206,
+   "bbox": {
+    "south": 13.745471,
+    "north": 13.747149,
+    "west": 100.491202,
+    "east": 100.492918
+   },
+   "tris": {
+    "near": 2628,
+    "mid": 1067,
+    "far": 248
+   },
+   "collision": 108,
+   "tier": 3,
+   "category": "temple",
+   "city": "Bangkok (Rattanakosin)",
+   "country": "TH",
+   "heightM": 42,
+   "fits1to1": false
+  },
+  {
+   "id": "white_house",
+   "name": "White House",
+   "version": "060bec4d0e",
+   "file": "white_house.e64lm",
+   "bytes": 45405,
+   "lat": 38.897676,
+   "lon": -77.036553,
+   "bbox": {
+    "south": 38.897288,
+    "north": 38.898064,
+    "west": -77.037048,
+    "east": -77.036058
+   },
+   "tris": {
+    "near": 2252,
+    "mid": 1465,
+    "far": 306
+   },
+   "collision": 65,
+   "tier": 1,
+   "category": "government",
+   "city": "Washington, D.C.",
+   "country": "US",
+   "heightM": 21.3,
+   "fits1to1": true
+  },
+  {
+   "id": "wiener_riesenrad",
+   "name": "Wiener Riesenrad",
+   "version": "eef6db9b43",
+   "file": "wiener_riesenrad.e64lm",
+   "bytes": 53284,
+   "lat": 48.216682,
+   "lon": 16.395897,
+   "bbox": {
+    "south": 48.216305,
+    "north": 48.217059,
+    "west": 16.395335,
+    "east": 16.396459
+   },
+   "tris": {
+    "near": 2354,
+    "mid": 1302,
+    "far": 566
+   },
+   "collision": 50,
+   "tier": 3,
+   "category": "wheel",
+   "city": "Vienna",
+   "country": "AT",
+   "heightM": 64.75,
+   "fits1to1": true
+  },
+  {
+   "id": "willis_tower",
+   "name": "Willis Tower",
+   "version": "9109599e05",
+   "file": "willis_tower.e64lm",
+   "bytes": 39932,
+   "lat": 41.87886,
+   "lon": -87.63592,
+   "bbox": {
+    "south": 41.878006,
+    "north": 41.879714,
+    "west": -87.637059,
+    "east": -87.634781
+   },
+   "tris": {
+    "near": 2725,
+    "mid": 1292,
+    "far": 178
+   },
+   "collision": 122,
+   "tier": 2,
+   "category": "skyscraper",
+   "city": "Chicago",
+   "country": "US",
+   "heightM": 527,
+   "fits1to1": false
+  },
+  {
+   "id": "yasaka_pagoda",
+   "name": "Yasaka Pagoda",
+   "version": "d99ec90af2",
+   "file": "yasaka_pagoda.e64lm",
+   "bytes": 13229,
+   "lat": 34.998559,
+   "lon": 135.779251,
+   "bbox": {
+    "south": 34.998436,
+    "north": 34.998682,
+    "west": 135.779102,
+    "east": 135.7794
+   },
+   "tris": {
+    "near": 690,
+    "mid": 406,
+    "far": 110
+   },
+   "collision": 20,
+   "tier": 3,
+   "category": "pagoda",
+   "city": "Kyoto (Higashiyama)",
+   "country": "JP",
+   "heightM": 46,
+   "fits1to1": true
+  }
+ ]
+}

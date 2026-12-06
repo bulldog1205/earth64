@@ -1,0 +1,23 @@
+diff --git a/src/game/memory.c b/src/game/memory.c
+index 0d08156..f75c9e5 100644
+--- a/src/game/memory.c
++++ b/src/game/memory.c
+@@ -79,6 +79,9 @@ void *segmented_to_virtual(const void *addr) {
+     size_t segment = (uintptr_t) addr >> 24;
+     size_t offset = (uintptr_t) addr & 0x00FFFFFF;
+ 
++    if (segment >= 0x80) { // Earth 64: already a RAM address (resident geo layouts, level scripts)
++        return (void *) addr;
++    }
+     return (void *) ((sSegmentTable[segment] + offset) | 0x80000000);
+ }
+ 
+@@ -248,7 +251,7 @@ u32 main_pool_pop_state(void) {
+  * Perform a DMA read from ROM. The transfer is split into 4KB blocks, and this
+  * function blocks until completion.
+  */
+-static void dma_read(u8 *dest, u8 *srcStart, u8 *srcEnd) {
++void dma_read(u8 *dest, u8 *srcStart, u8 *srcEnd) { // (Earth 64: also loads the level blob)
+     u32 size = ALIGN16(srcEnd - srcStart);
+ 
+     osInvalDCache(dest, size);

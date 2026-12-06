@@ -1,0 +1,13 @@
+diff --git a/src/engine/surface_load.h b/src/engine/surface_load.h
+index 4e04699..37649e3 100644
+--- a/src/engine/surface_load.h
++++ b/src/engine/surface_load.h
+@@ -29,7 +29,7 @@ extern SpatialPartitionCell gStaticSurfacePartition[NUM_CELLS][NUM_CELLS];
+ extern SpatialPartitionCell gDynamicSurfacePartition[NUM_CELLS][NUM_CELLS];
+ extern struct SurfaceNode *sSurfaceNodePool;
+ extern struct Surface *sSurfacePool;
+-extern s16 sSurfacePoolSize;
++extern s32 sSurfacePoolSize;
+ 
+ void alloc_surface_pools(void);
+ #ifdef NO_SEGMENTED_MEMORY

@@ -1,0 +1,32 @@
+diff --git a/src/engine/surface_collision.c b/src/engine/surface_collision.c
+index 741307b..022fbf9 100644
+--- a/src/engine/surface_collision.c
++++ b/src/engine/surface_collision.c
+@@ -289,9 +289,10 @@ static struct Surface *find_ceil_from_list(struct SurfaceNode *surfaceNode, s32
+                 continue;
+             }
+ 
+-            *pheight = height;
+-            ceil = surf;
+-            break;
++            if (ceil == NULL || height < *pheight) { // Earth 64: the lowest ceiling, not the first
++                *pheight = height;
++                ceil = surf;
++            }
+         }
+     }
+ 
+@@ -460,9 +461,10 @@ static struct Surface *find_floor_from_list(struct SurfaceNode *surfaceNode, s32
+             continue;
+         }
+ 
+-        *pheight = height;
+-        floor = surf;
+-        break;
++        if (floor == NULL || height > *pheight) { // Earth 64: the highest floor, not the first
++            *pheight = height;
++            floor = surf;
++        }
+     }
+ 
+     //! (Surface Cucking) Since only the first floor is returned and not the highest,

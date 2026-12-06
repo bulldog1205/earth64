@@ -1,0 +1,20 @@
+diff --git a/src/engine/surface_collision.h b/src/engine/surface_collision.h
+index 3f932d6..4c4c545 100644
+--- a/src/engine/surface_collision.h
++++ b/src/engine/surface_collision.h
+@@ -5,12 +5,12 @@
+ 
+ #include "types.h"
+ 
+-// Range level area is 16384x16384 (-8192 to +8192 in x and z)
+-#define LEVEL_BOUNDARY_MAX  0x2000 // 8192
++// Range level area is 32768x32768 (-16384 to +16384 in x and z) (Earth 64: twice vanilla's)
++#define LEVEL_BOUNDARY_MAX  0x4000 // 16384
+ 
+ #define CELL_SIZE           (1 << 10) // 0x400
+ 
+-#define CELL_HEIGHT_LIMIT           20000
++#define CELL_HEIGHT_LIMIT           32000 // (Earth 64: tall buildings)
+ #define FLOOR_LOWER_LIMIT           -11000
+ #define FLOOR_LOWER_LIMIT_MISC      (FLOOR_LOWER_LIMIT + 1000)
+ // same as FLOOR_LOWER_LIMIT_MISC, explicitly for shadow.c

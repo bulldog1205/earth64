@@ -1,0 +1,11 @@
+diff --git a/data/behavior_data.c b/data/behavior_data.c
+index 04f95a1..09d9266 100644
+--- a/data/behavior_data.c
++++ b/data/behavior_data.c
+@@ -6108,3 +6108,6 @@ const BehaviorScript bhvIntroScene[] = {
+ };
+ 
+ 
++
++// Earth 64: the map level's objects (cars, blue coins, the level manager)
++#include "earth64/data/e64_behaviors.inc.c"

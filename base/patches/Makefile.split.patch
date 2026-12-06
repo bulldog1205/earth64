@@ -1,0 +1,14 @@
+diff --git a/Makefile.split b/Makefile.split
+index 35ae029..3424757 100644
+--- a/Makefile.split
++++ b/Makefile.split
+@@ -155,7 +155,8 @@ $(BUILD_DIR)/levels/%/leveldata.elf: SEGMENT_ADDRESS := 0x07000000
+ define level_rules = 
+     $(1)_SEG7_FILES     := $$(patsubst %.png,%.inc.c,$$(wildcard levels/$(1)/*.png))
+     $$(BUILD_DIR)/levels/$(1)/leveldata.o: $$(addprefix $$(BUILD_DIR)/,$$($(1)_SEG7_FILES))
+-    $$(BUILD_DIR)/levels/$(1)/leveldata.elf: TEXTURE_BIN := $(2)
++    $(BUILD_DIR)/levels/$(1)/leveldata.elf: TEXTURE_BIN := $(2)
++    $(BUILD_DIR)/levels/$(1)/leveldata.elf: $(BUILD_DIR)/bin/$(2).elf
+ endef
+ 
+ ifneq ($(MAKECMDGOALS),clean)

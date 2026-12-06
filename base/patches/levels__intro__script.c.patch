@@ -1,0 +1,54 @@
+diff --git a/levels/intro/script.c b/levels/intro/script.c
+index 60fe93f..013e3a7 100644
+--- a/levels/intro/script.c
++++ b/levels/intro/script.c
+@@ -17,6 +17,7 @@
+ 
+ #include "make_const_nonconst.h"
+ #include "levels/intro/header.h"
++#include "earth64/e64.h"
+ 
+ const LevelScript level_intro_splash_screen[] = {
+     INIT_LEVEL(),
+@@ -24,26 +25,29 @@ const LevelScript level_intro_splash_screen[] = {
+     LOAD_RAW (/*seg*/ 0x13, _behaviorSegmentRomStart, _behaviorSegmentRomEnd),
+     LOAD_MIO0(/*seg*/ 0x07, _intro_segment_7SegmentRomStart, _intro_segment_7SegmentRomEnd),
+ 
+-    // Load "Super Mario 64" logo
++    // Load the "Earth 64" logo (Earth 64: src/earth64/e64_logo.c, the model in this segment 7)
++    CALL(/*arg*/ 0, /*func*/ e64_boot),
+     ALLOC_LEVEL_POOL(),
+-    AREA(/*index*/ 1, intro_geo_0002D0),
++    AREA(/*index*/ 1, e64_logo_geo),
+     END_AREA(),
+     FREE_LEVEL_POOL(),
+ 
+     // Start animation
+     LOAD_AREA(/*area*/ 1),
++    CALL(/*arg*/ 1, /*func*/ e64_logo_update),
+ 
+     CALL(/*arg*/ LVL_INTRO_PLAY_ITS_A_ME_MARIO, /*func*/ lvl_intro_update),
+-    SLEEP(/*frames*/ 75),
++    CALL_LOOP(/*arg*/ 0, /*func*/ e64_logo_update), // (START skips it)
+     TRANSITION(/*transType*/ WARP_TRANSITION_FADE_INTO_COLOR, /*time*/ 16, /*color*/ 0x00, 0x00, 0x00),
+     SLEEP(/*frames*/ 16),
+     CMD2A(/*unk2*/ 1),
+     CLEAR_LEVEL(),
+     SLEEP(/*frames*/ 2),
+-    EXIT_AND_EXECUTE(/*seg*/ 0x14, _introSegmentRomStart, _introSegmentRomEnd, level_intro_mario_head_regular),
++    JUMP(e64_start_game), // Earth 64: no Mario head, no file select: file A, straight into the map
+ };
+ 
+ const LevelScript level_intro_mario_head_regular[] = {
++    JUMP(level_intro_splash_screen), // Earth 64: game over, SAVE & QUIT -> the logo, then the map
+     INIT_LEVEL(),
+     BLACKOUT(/*active*/ TRUE),
+     FIXED_LOAD(/*loadAddr*/ _goddardSegmentStart, /*romStart*/ _goddardSegmentRomStart, /*romEnd*/ _goddardSegmentRomEnd),
+@@ -69,6 +73,7 @@ const LevelScript level_intro_mario_head_regular[] = {
+ };
+ 
+ const LevelScript level_intro_mario_head_dizzy[] = {
++    JUMP(level_intro_splash_screen), // Earth 64: game over, SAVE & QUIT -> the logo, then the map
+     INIT_LEVEL(),
+     BLACKOUT(/*active*/ TRUE),
+     FIXED_LOAD(/*loadAddr*/ _goddardSegmentStart, /*romStart*/ _goddardSegmentRomStart, /*romEnd*/ _goddardSegmentRomEnd),

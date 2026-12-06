@@ -1,0 +1,49 @@
+diff --git a/src/game/ingame_menu.c b/src/game/ingame_menu.c
+--- a/src/game/ingame_menu.c
++++ b/src/game/ingame_menu.c
+@@ -11,6 +11,7 @@
+ #include "game_init.h"
+ #include "gfx_dimensions.h"
+ #include "ingame_menu.h"
++#include "earth64/e64.h"
+ #include "level_update.h"
+ #include "levels/castle_grounds/header.h"
+ #include "memory.h"
+@@ -2984,13 +2985,28 @@
+             if (gCurrCourseNum >= COURSE_MIN && gCurrCourseNum <= COURSE_MAX) {
+                 change_dialog_camera_angle();
+                 gMenuState = MENU_STATE_PAUSE_SCREEN_COURSE;
++                e64_pause_open(); // Earth 64: the big map (e64_map.c)
+             } else {
+                 highlight_last_course_complete_stars();
+                 gMenuState = MENU_STATE_PAUSE_SCREEN_CASTLE;
+             }
+             break;
+ 
+-        case MENU_STATE_PAUSE_SCREEN_COURSE:
++        case MENU_STATE_PAUSE_SCREEN_COURSE: {
++            // Earth 64: the big map first (e64_map.c); Z shows the game's own panel over it, START resumes
++            s32 e64 = e64_pause_map();
++            if (e64 == E64_PAUSE_RESUME) {
++                level_set_transition(0, NULL);
++                play_sound(SOUND_MENU_PAUSE_2, gGlobalSoundSource);
++                gMenuState = MENU_STATE_DEFAULT;
++                gMenuMode = MENU_MODE_NONE;
++                e64_pause_close();
++                return MENU_OPT_DEFAULT;
++            }
++            if (e64 == E64_PAUSE_MAP) {
++                break;
++            }
++        }
+             shade_screen();
+             render_pause_my_score_coins();
+             render_pause_red_coins();
+@@ -3010,6 +3026,7 @@
+                 play_sound(SOUND_MENU_PAUSE_2, gGlobalSoundSource);
+                 gMenuState = MENU_STATE_DEFAULT;
+                 gMenuMode = MENU_MODE_NONE;
++                e64_pause_close(); // Earth 64
+ 
+                 if (gMenuLineNum == MENU_OPT_EXIT_COURSE) {
+                     index = gMenuLineNum;

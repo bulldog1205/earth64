@@ -1,0 +1,173 @@
+--- a/src/game/skybox.c
++++ b/src/game/skybox.c
+@@ -9,6 +9,7 @@
+ #include "save_file.h"
+ #include "segment2.h"
+ #include "sm64.h"
++#include "camera.h"
+ 
+ 
+ /**
+@@ -73,6 +74,9 @@
+ extern SkyboxTexture water_skybox_ptrlist;
+ extern SkyboxTexture wdw_skybox_ptrlist;
+ 
++/// Earth 64: when set, the sky's 80 tile textures (segmented addresses) come from here (the level blob)
++const u8 *const *gSkyboxOverride = NULL;
++
+ SkyboxTexture *sSkyboxTextures[10] = {
+     &water_skybox_ptrlist,
+     &bitfs_skybox_ptrlist,
+@@ -224,8 +228,8 @@
+     for (row = 0; row < 3; row++) {
+         for (col = 0; col < 3; col++) {
+             s32 tileIndex = sSkyBoxInfo[player].upperLeftTile + row * SKYBOX_COLS + col;
+-            const u8 *const texture =
+-                (*(SkyboxTexture *) segmented_to_virtual(sSkyboxTextures[background]))[tileIndex];
++            const u8 *const texture = gSkyboxOverride != NULL ? gSkyboxOverride[tileIndex]
++                : (*(SkyboxTexture *) segmented_to_virtual(sSkyboxTextures[background]))[tileIndex];
+             Vtx *vertices = make_skybox_rect(tileIndex, colorIndex);
+ 
+             gLoadBlockTexture((*dlist)++, 32, 32, G_IM_FMT_RGBA, texture);
+@@ -283,6 +287,131 @@
+     return skybox;
+ }
+ 
++
++/**
++ * Earth 64 "SKY2" sky (web/js/n64/sky.js, docs/FORMAT_NOTES.md G3): a panorama of cols x rows CI8 tiles with one
++ * TLUT, tile (c, r) covering compass c * 360 / cols .. (c + 1) * 360 / cols degrees (clockwise from north = -z) and
++ * elevation elTop - r * elRow .. elTop - (r + 1) * elRow, its edge texels on the borders (shared with the
++ * neighbours). Drawn as screen-aligned texture rectangles -- no vertices, no clipping, no matrix: the RSP only passes
++ * them on -- placed with the camera's real field of view: horizontally at f * cos(pitch) pixels per radian round
++ * the view's compass direction, vertically through tan() of the elevation in strips, so the panorama's horizon
++ * lies on the world's horizon whatever the pitch (SM64's own skybox moves at a fixed 90 degrees per screen).
++ */
++struct E64Sky2 {
++    u32 magic;                    // 'SKY2'
++    u8 cols, rows, tw, th;        // tiles; texels per tile
++    u8 fmt, elTop, elRow, strips; // fmt 1 = CI8 + RGBA16 TLUT; degrees; vertical strips per tile row
++    u32 tlut;                     // seg addr of 256 u16
++    u32 tiles[1];                 // [cols * rows] seg addrs, row-major from the top-left
++};
++#define E64_SKY2_MAGIC 0x534B5932
++extern struct CameraFOVStatus sFOVState; // (camera.c)
++
++static f32 sky_tan(s32 a) { // a in SM64 angle units, |a| < 0x4000
++    f32 c = coss((s16) a);
++    return sins((s16) a) / (c > 0.02f ? c : 0.02f);
++}
++
++static Gfx *e64_sky2_display_list(const struct E64Sky2 *sk, f32 posX, f32 posY, f32 posZ, f32 focX, f32 focY, f32 focZ) {
++    f32 dx = focX - posX, dy = focY - posY, dz = focZ - posZ;
++    f32 fov = sFOVState.fov > 1.0f ? sFOVState.fov : 45.0f;
++    s16 half = (s16) (fov * (65536.0f / 360.0f) * 0.5f);
++    f32 f = (SCREEN_HEIGHT / 2) * coss(half) / sins(half); // pixels per unit of tan at the centre
++    s32 yaw = (u16) atan2s(-dz, dx);                        // compass: 0 = north (-z), 0x4000 = east (+x)
++    s32 pitch = atan2s(sqrtf(dx * dx + dz * dz), dy);
++    f32 cp = coss((s16) pitch);
++    f32 kx = f * (cp > 0.35f ? cp : 0.35f) * (6.2831853f / 65536.0f); // pixels per angle unit across
++    s32 colW = 0x10000 / sk->cols, elTop = sk->elTop * 0x10000 / 360, elRow = sk->elRow * 0x10000 / 360;
++    s32 strips = sk->strips ? sk->strips : 3;
++    s32 c, r, k;
++    Gfx *dl = alloc_display_list(sizeof(Gfx) * (16 + sk->cols * sk->rows * (8 + 3 * strips)));
++    Gfx *g = dl;
++
++    if (dl == NULL) {
++        return NULL;
++    }
++    gDPPipeSync(g++);
++    gDPSetCycleType(g++, G_CYC_1CYCLE);
++    gDPSetRenderMode(g++, G_RM_OPA_SURF, G_RM_OPA_SURF2);
++    gDPSetCombineMode(g++, G_CC_DECALRGB, G_CC_DECALRGB);
++    gDPSetTexturePersp(g++, G_TP_NONE);
++    gDPSetTextureFilter(g++, G_TF_BILERP);
++    gDPSetTextureLUT(g++, G_TT_RGBA16);
++    gDPLoadTLUT_pal256(g++, segmented_to_virtual((void *) sk->tlut));
++    for (r = 0; r < sk->rows; r++) {
++        s32 e0 = elTop - r * elRow; // the row's top edge (angle units)
++        // the row on screen at all? (its span relative to the pitch, within +-80 degrees)
++        if (e0 - elRow - pitch > 0x3900 || e0 - pitch < -0x3900) {
++            continue;
++        }
++        for (c = 0; c < sk->cols; c++) {
++            s32 d0 = (s16) (c * colW - yaw); // the column's left edge from the view direction
++            f32 x0 = SCREEN_WIDTH / 2 + d0 * kx, x1 = x0 + colW * kx;
++            f32 ds;
++            s32 loaded = FALSE;
++            if (x1 <= 0.0f) { // (the column may lie one turn further round)
++                x0 += 0x10000 * kx;
++                x1 += 0x10000 * kx;
++            }
++            if (x1 <= 0.0f || x0 >= SCREEN_WIDTH) {
++                continue;
++            }
++            ds = (sk->tw - 1) / (x1 - x0); // texels per pixel
++            for (k = 0; k < strips; k++) {
++                s32 ra = e0 - (elRow * k) / strips - pitch, rb = e0 - (elRow * (k + 1)) / strips - pitch;
++                f32 y0, y1, t0, t1, dt, xs, ys, s0;
++                if (rb > 0x3900 || ra < -0x3900) {
++                    continue;
++                }
++                if (ra > 0x3900) {
++                    ra = 0x3900;
++                }
++                if (rb < -0x3900) {
++                    rb = -0x3900;
++                }
++                y0 = SCREEN_HEIGHT / 2 - f * sky_tan(ra);
++                y1 = SCREEN_HEIGHT / 2 - f * sky_tan(rb);
++                if (y1 <= 0.0f || y0 >= SCREEN_HEIGHT || y1 - y0 < 0.25f) {
++                    continue;
++                }
++                // texel rows of this (possibly clamped) strip
++                t0 = (f32) (e0 - (ra + pitch)) * (sk->th - 1) / elRow;
++                t1 = (f32) (e0 - (rb + pitch)) * (sk->th - 1) / elRow;
++                dt = (t1 - t0) / (y1 - y0);
++                // clip to the screen (texture rectangles take no negative corners)
++                xs = x0;
++                s0 = 0.0f;
++                ys = y0;
++                if (xs < 0.0f) {
++                    s0 = -xs * ds;
++                    xs = 0.0f;
++                }
++                if (ys < 0.0f) {
++                    t0 += -ys * dt;
++                    ys = 0.0f;
++                }
++                if (!loaded) {
++                    const void *tex = segmented_to_virtual((void *) sk->tiles[r * sk->cols + c]);
++                    gDPLoadTextureBlock(g++, tex, G_IM_FMT_CI, G_IM_SIZ_8b, 64, 32, 0, G_TX_CLAMP, G_TX_CLAMP, 6, 5,
++                                        G_TX_NOLOD, G_TX_NOLOD);
++                    loaded = TRUE;
++                }
++                gSPTextureRectangle(g++, (s32) (xs * 4.0f), (s32) (ys * 4.0f),
++                                    (s32) ((x1 < SCREEN_WIDTH + 4 ? x1 : SCREEN_WIDTH + 4) * 4.0f),
++                                    (s32) ((y1 < SCREEN_HEIGHT + 4 ? y1 : SCREEN_HEIGHT + 4) * 4.0f),
++                                    G_TX_RENDERTILE, (s32) (s0 * 32.0f), (s32) (t0 * 32.0f),
++                                    (s32) (ds * 1024.0f), (s32) (dt * 1024.0f));
++            }
++        }
++    }
++    gDPPipeSync(g++);
++    gDPSetTextureLUT(g++, G_TT_NONE);
++    gDPSetTexturePersp(g++, G_TP_PERSP);
++    gDPSetCombineMode(g++, G_CC_SHADE, G_CC_SHADE);
++    gSPEndDisplayList(g++);
++    return dl;
++}
++
+ /**
+  * Draw a skybox facing the direction from pos to foc.
+  *
+@@ -310,6 +439,9 @@
+ 
+     //! fov is always set to 90.0f. If this line is removed, then the game crashes because fov is 0 on
+     //! the first frame, which causes a floating point divide by 0
++    if (gSkyboxOverride != NULL && *(const u32 *) gSkyboxOverride == E64_SKY2_MAGIC) {
++        return e64_sky2_display_list((const struct E64Sky2 *) gSkyboxOverride, posX, posY, posZ, focX, focY, focZ);
++    }
+     fov = 90.0f;
+     sSkyBoxInfo[player].yaw = atan2s(cameraFaceZ, cameraFaceX);
+     sSkyBoxInfo[player].pitch = atan2s(sqrtf(cameraFaceX * cameraFaceX + cameraFaceZ * cameraFaceZ), cameraFaceY);

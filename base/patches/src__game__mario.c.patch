@@ -1,0 +1,29 @@
+diff --git a/src/game/mario.c b/src/game/mario.c
+index 32c63c9..5257c17 100644
+--- a/src/game/mario.c
++++ b/src/game/mario.c
+@@ -15,6 +15,7 @@
+ #include "level_update.h"
+ #include "main.h"
+ #include "mario.h"
++#include "earth64/e64.h"
+ #include "mario_actions_airborne.h"
+ #include "mario_actions_automatic.h"
+ #include "mario_actions_cutscene.h"
+@@ -1711,10 +1712,16 @@ s32 execute_mario_action(UNUSED struct Object *o) {
+             return 0;
+         }
+ 
++        e64_car_before_mario_step(gMarioState); // Earth 64: B at a car's door gets in
++
+         // The function can loop through many action shifts in one frame,
+         // which can lead to unexpected sub-frame behavior. Could potentially hang
+         // if a loop of actions were found, but there has not been a situation found.
+         while (inLoop) {
++            if (gMarioState->action == ACT_E64_DRIVE) { // Earth 64: driving a car
++                inLoop = e64_car_drive(gMarioState);
++                continue;
++            }
+             switch (gMarioState->action & ACT_GROUP_MASK) {
+                 case ACT_GROUP_STATIONARY:
+                     inLoop = mario_execute_stationary_action(gMarioState);

@@ -1,0 +1,44 @@
+diff --git a/Makefile b/Makefile
+index b267233..7f2faf6 100644
+--- a/Makefile
++++ b/Makefile
+@@ -136,6 +136,9 @@ endif
+ #   1 - verifies the SHA-1 hash of the selected version of the game
+ #   0 - does not verify the hash
+ COMPARE ?= 1
++
++# Earth 64: the Expansion Pak's 8 MB (the level blob and its collision live in the main pool)
++DEFINES += USE_EXT_RAM=1
+ $(eval $(call validate-option,COMPARE,0 1))
+ 
+ TARGET_STRING := sm64.$(VERSION).$(GRUCODE)
+@@ -233,7 +236,7 @@ ACTOR_DIR      := actors
+ LEVEL_DIRS     := $(patsubst levels/%,%,$(dir $(wildcard levels/*/header.h)))
+ 
+ # Directories containing source files
+-SRC_DIRS := src src/engine src/game src/audio src/menu src/buffers actors levels bin data assets asm lib sound
++SRC_DIRS := src src/engine src/game src/audio src/menu src/buffers src/earth64 actors levels bin data assets asm lib sound
+ BIN_DIRS := bin bin/$(VERSION)
+ 
+ ifeq ($(VERSION),cn)
+@@ -577,14 +580,15 @@ $(BUILD_DIR)/%.ci4: %.ci4.png
+ 
+ # Link segment file to resolve external labels
+ # TODO: ideally this would be `-Trodata-segment=0x07000000` but that doesn't set the address
++# Override for leveldata.elf, which otherwise matches the generic pattern below
++# (Earth 64: make 4.4 picks the first matching pattern rule, so this one comes first; its texture
++# dependency is in Makefile.split)
++$(BUILD_DIR)/levels/%/leveldata.elf: $(BUILD_DIR)/levels/%/leveldata.o
++	$(call print,Linking ELF file:,$<,$@)
++	$(V)$(LD) -e 0 -Ttext=$(SEGMENT_ADDRESS) -Map $@.map --just-symbols=$(BUILD_DIR)/bin/$(TEXTURE_BIN).elf -o $@ $<
+ $(BUILD_DIR)/%.elf: $(BUILD_DIR)/%.o
+ 	$(call print,Linking ELF file:,$<,$@)
+ 	$(V)$(LD) -e 0 -Ttext=$(SEGMENT_ADDRESS) -Map $@.map -o $@ $<
+-# Override for leveldata.elf, which otherwise matches the above pattern
+-.SECONDEXPANSION:
+-$(BUILD_DIR)/levels/%/leveldata.elf: $(BUILD_DIR)/levels/%/leveldata.o $(BUILD_DIR)/bin/$$(TEXTURE_BIN).elf
+-	$(call print,Linking ELF file:,$<,$@)
+-	$(V)$(LD) -e 0 -Ttext=$(SEGMENT_ADDRESS) -Map $@.map --just-symbols=$(BUILD_DIR)/bin/$(TEXTURE_BIN).elf -o $@ $<
+ 
+ $(BUILD_DIR)/%.bin: $(BUILD_DIR)/%.elf
+ 	$(call print,Extracting compressible data from:,$<,$@)

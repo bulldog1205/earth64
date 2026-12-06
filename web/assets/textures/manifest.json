@@ -1,0 +1,8178 @@
+{
+ "version": 1,
+ "textures": {
+  "haussmann_upper_a": {
+   "file": "facade/haussmann_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "haussmann_upper_b": {
+   "file": "facade/haussmann_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "haussmann_upper_c": {
+   "file": "facade/haussmann_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "haussmann_ground_a": {
+   "file": "facade/haussmann_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "haussmann_ground_b": {
+   "file": "facade/haussmann_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "haussmann_cornice": {
+   "file": "facade/haussmann_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    0.75
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "vienna_stucco_upper_a": {
+   "file": "facade/vienna_stucco_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "vienna_stucco_upper_b": {
+   "file": "facade/vienna_stucco_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "vienna_stucco_upper_c": {
+   "file": "facade/vienna_stucco_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "vienna_stucco_ground_a": {
+   "file": "facade/vienna_stucco_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    4.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "vienna_stucco_ground_b": {
+   "file": "facade/vienna_stucco_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    4.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "vienna_stucco_cornice": {
+   "file": "facade/vienna_stucco_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    0.75
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 544
+  },
+  "mediterranean_upper_a": {
+   "file": "facade/mediterranean_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mediterranean_upper_b": {
+   "file": "facade/mediterranean_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mediterranean_upper_c": {
+   "file": "facade/mediterranean_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mediterranean_ground_a": {
+   "file": "facade/mediterranean_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mediterranean_ground_b": {
+   "file": "facade/mediterranean_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mediterranean_cornice": {
+   "file": "facade/mediterranean_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    0.75
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 544
+  },
+  "brick_warehouse_upper_a": {
+   "file": "facade/brick_warehouse_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brick_warehouse_upper_b": {
+   "file": "facade/brick_warehouse_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brick_warehouse_upper_c": {
+   "file": "facade/brick_warehouse_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brick_warehouse_ground_a": {
+   "file": "facade/brick_warehouse_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brick_warehouse_ground_b": {
+   "file": "facade/brick_warehouse_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brick_warehouse_cornice": {
+   "file": "facade/brick_warehouse_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    0.75
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "brownstone_upper_a": {
+   "file": "facade/brownstone_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brownstone_upper_b": {
+   "file": "facade/brownstone_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brownstone_upper_c": {
+   "file": "facade/brownstone_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brownstone_ground_a": {
+   "file": "facade/brownstone_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brownstone_ground_b": {
+   "file": "facade/brownstone_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "brownstone_cornice": {
+   "file": "facade/brownstone_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    0.75
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "artdeco_stone_upper_a": {
+   "file": "facade/artdeco_stone_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "artdeco_stone_upper_b": {
+   "file": "facade/artdeco_stone_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "artdeco_stone_ground_a": {
+   "file": "facade/artdeco_stone_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "artdeco_stone_ground_b": {
+   "file": "facade/artdeco_stone_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "artdeco_stone_cornice": {
+   "file": "facade/artdeco_stone_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    0.75
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "glass_tower_upper_a": {
+   "file": "facade/glass_tower_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "glass_tower_upper_b": {
+   "file": "facade/glass_tower_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "glass_tower_upper_c": {
+   "file": "facade/glass_tower_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "glass_tower_ground_a": {
+   "file": "facade/glass_tower_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "glass_tower_ground_b": {
+   "file": "facade/glass_tower_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_office_upper_a": {
+   "file": "facade/modern_office_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_office_upper_b": {
+   "file": "facade/modern_office_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_office_ground_a": {
+   "file": "facade/modern_office_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_office_ground_b": {
+   "file": "facade/modern_office_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "concrete_residential_upper_a": {
+   "file": "facade/concrete_residential_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "concrete_residential_upper_b": {
+   "file": "facade/concrete_residential_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "concrete_residential_ground_a": {
+   "file": "facade/concrete_residential_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "concrete_residential_ground_b": {
+   "file": "facade/concrete_residential_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_upper_a": {
+   "file": "facade/plaster_generic_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_upper_b": {
+   "file": "facade/plaster_generic_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_upper_c": {
+   "file": "facade/plaster_generic_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_ground_a": {
+   "file": "facade/plaster_generic_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_ground_b": {
+   "file": "facade/plaster_generic_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "plaster_generic_cornice": {
+   "file": "facade/plaster_generic_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    0.75
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 544
+  },
+  "alpine_chalet_upper_a": {
+   "file": "facade/alpine_chalet_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "alpine_chalet_upper_b": {
+   "file": "facade/alpine_chalet_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "alpine_chalet_ground_a": {
+   "file": "facade/alpine_chalet_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "alpine_chalet_ground_b": {
+   "file": "facade/alpine_chalet_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "church_stone_upper_a": {
+   "file": "facade/church_stone_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "church_stone_upper_b": {
+   "file": "facade/church_stone_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "church_stone_ground_a": {
+   "file": "facade/church_stone_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "church_stone_ground_b": {
+   "file": "facade/church_stone_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "church_stone_cornice": {
+   "file": "facade/church_stone_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    0.75
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "industrial_upper_a": {
+   "file": "facade/industrial_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "industrial_upper_b": {
+   "file": "facade/industrial_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "industrial_ground_a": {
+   "file": "facade/industrial_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "industrial_ground_b": {
+   "file": "facade/industrial_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "suburban_house_upper_a": {
+   "file": "facade/suburban_house_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "suburban_house_upper_b": {
+   "file": "facade/suburban_house_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "suburban_house_ground_a": {
+   "file": "facade/suburban_house_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "suburban_house_ground_b": {
+   "file": "facade/suburban_house_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "suburban_house_ground_c": {
+   "file": "facade/suburban_house_ground_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_terracotta": {
+   "file": "roof/roof_terracotta.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_slate": {
+   "file": "roof/roof_slate.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_zinc": {
+   "file": "roof/roof_zinc.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_copper": {
+   "file": "roof/roof_copper.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_wood_shingle": {
+   "file": "roof/roof_wood_shingle.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_gravel_flat": {
+   "file": "roof/roof_gravel_flat.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_tar_flat": {
+   "file": "roof/roof_tar_flat.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_glass": {
+   "file": "roof/roof_glass.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_asphalt": {
+   "file": "ground/ground_asphalt.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4,
+    4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_asphalt_lane": {
+   "file": "ground/ground_asphalt_lane.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4,
+    4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_sidewalk": {
+   "file": "ground/ground_sidewalk.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    2.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_cobblestone": {
+   "file": "ground/ground_cobblestone.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2,
+    2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_plaza_stone": {
+   "file": "ground/ground_plaza_stone.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4,
+    4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_grass": {
+   "file": "ground/ground_grass.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3,
+    3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_park_lawn": {
+   "file": "ground/ground_park_lawn.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    8,
+    8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "ground_dirt": {
+   "file": "ground/ground_dirt.png",
+   "n64": {
+    "format": "ci8",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    2,
+    2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 1536
+  },
+  "ground_gravel": {
+   "file": "ground/ground_gravel.png",
+   "n64": {
+    "format": "ci8",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    1.5,
+    1.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 1536
+  },
+  "ground_sand": {
+   "file": "ground/ground_sand.png",
+   "n64": {
+    "format": "ci8",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    3,
+    3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 1536
+  },
+  "ground_water": {
+   "file": "ground/ground_water.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    6,
+    6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 544
+  },
+  "ground_rail": {
+   "file": "ground/ground_rail.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "detail_grain": {
+   "file": "ground/detail_grain.png",
+   "n64": {
+    "format": "i4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 512
+  },
+  "detail_grass": {
+   "file": "ground/detail_grass.png",
+   "n64": {
+    "format": "i4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 512
+  },
+  "detail_stone": {
+   "file": "ground/detail_stone.png",
+   "n64": {
+    "format": "i4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 512
+  },
+  "tree_deciduous": {
+   "file": "sprite/tree_deciduous.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 2080
+  },
+  "tree_plane": {
+   "file": "sprite/tree_plane.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 2080
+  },
+  "tree_conifer": {
+   "file": "sprite/tree_conifer.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 1056
+  },
+  "tree_palm": {
+   "file": "sprite/tree_palm.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 2080
+  },
+  "bush": {
+   "file": "sprite/bush.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 544
+  },
+  "hedge": {
+   "file": "sprite/hedge.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 32
+   },
+   "wrap": "clamp",
+   "meters": null,
+   "tint": false,
+   "alpha": true,
+   "bytes": 1056
+  },
+  "prop_lamp_classic": {
+   "file": "prop/prop_lamp_classic.png",
+   "n64": {
+    "format": "ci4",
+    "w": 16,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": [
+    0.9,
+    4.5
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 544
+  },
+  "prop_bench": {
+   "file": "prop/prop_bench.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 16
+   },
+   "wrap": "clamp",
+   "meters": [
+    1.8,
+    0.9
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 288
+  },
+  "prop_awning_red": {
+   "file": "prop/prop_awning_red.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 16
+   },
+   "wrap": "clamp",
+   "meters": [
+    3.0,
+    1.2
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 288
+  },
+  "prop_awning_green": {
+   "file": "prop/prop_awning_green.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 16
+   },
+   "wrap": "clamp",
+   "meters": [
+    3.0,
+    1.2
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 288
+  },
+  "prop_awning_blue": {
+   "file": "prop/prop_awning_blue.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 16
+   },
+   "wrap": "clamp",
+   "meters": [
+    3.0,
+    1.2
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 288
+  },
+  "prop_sign_pharmacy": {
+   "file": "prop/prop_sign_pharmacy.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "clamp",
+   "meters": [
+    1.0,
+    1.0
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 544
+  },
+  "prop_sign_hanging": {
+   "file": "prop/prop_sign_hanging.png",
+   "n64": {
+    "format": "ci4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "clamp",
+   "meters": [
+    1.1,
+    1.0
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 544
+  },
+  "prop_lamp_modern": {
+   "file": "prop/prop_lamp_modern.png",
+   "n64": {
+    "format": "ci4",
+    "w": 16,
+    "h": 64
+   },
+   "wrap": "clamp",
+   "meters": [
+    1.2,
+    8.0
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 544
+  },
+  "mark_crosswalk": {
+   "file": "marking/mark_crosswalk.png",
+   "n64": {
+    "format": "ia4",
+    "w": 32,
+    "h": 32
+   },
+   "wrap": "repeat",
+   "meters": [
+    1.0,
+    1.0
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 512
+  },
+  "mark_lane_dashed": {
+   "file": "marking/mark_lane_dashed.png",
+   "n64": {
+    "format": "ia4",
+    "w": 16,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    6.0
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 512
+  },
+  "mark_lane_solid": {
+   "file": "marking/mark_lane_solid.png",
+   "n64": {
+    "format": "ia4",
+    "w": 16,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 128
+  },
+  "mark_lane_double": {
+   "file": "marking/mark_lane_double.png",
+   "n64": {
+    "format": "ia4",
+    "w": 16,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 128
+  },
+  "mark_stop": {
+   "file": "marking/mark_stop.png",
+   "n64": {
+    "format": "ia4",
+    "w": 16,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    0.5,
+    0.5
+   ],
+   "tint": false,
+   "alpha": true,
+   "bytes": 128
+  },
+  "haussmann_upper_a_m": {
+   "file": "facade/haussmann_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "haussmann_upper_b_m": {
+   "file": "facade/haussmann_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "haussmann_upper_c_m": {
+   "file": "facade/haussmann_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "vienna_stucco_upper_a_m": {
+   "file": "facade/vienna_stucco_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "vienna_stucco_upper_b_m": {
+   "file": "facade/vienna_stucco_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "vienna_stucco_upper_c_m": {
+   "file": "facade/vienna_stucco_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "mediterranean_upper_a_m": {
+   "file": "facade/mediterranean_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "mediterranean_upper_b_m": {
+   "file": "facade/mediterranean_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "mediterranean_upper_c_m": {
+   "file": "facade/mediterranean_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brick_warehouse_upper_a_m": {
+   "file": "facade/brick_warehouse_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brick_warehouse_upper_b_m": {
+   "file": "facade/brick_warehouse_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brick_warehouse_upper_c_m": {
+   "file": "facade/brick_warehouse_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brownstone_upper_a_m": {
+   "file": "facade/brownstone_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brownstone_upper_b_m": {
+   "file": "facade/brownstone_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "brownstone_upper_c_m": {
+   "file": "facade/brownstone_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "artdeco_stone_upper_a_m": {
+   "file": "facade/artdeco_stone_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "artdeco_stone_upper_b_m": {
+   "file": "facade/artdeco_stone_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "glass_tower_upper_a_m": {
+   "file": "facade/glass_tower_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "glass_tower_upper_b_m": {
+   "file": "facade/glass_tower_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "glass_tower_upper_c_m": {
+   "file": "facade/glass_tower_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "modern_office_upper_a_m": {
+   "file": "facade/modern_office_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "modern_office_upper_b_m": {
+   "file": "facade/modern_office_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "concrete_residential_upper_a_m": {
+   "file": "facade/concrete_residential_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.8,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "concrete_residential_upper_b_m": {
+   "file": "facade/concrete_residential_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.8,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "plaster_generic_upper_a_m": {
+   "file": "facade/plaster_generic_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "plaster_generic_upper_b_m": {
+   "file": "facade/plaster_generic_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "plaster_generic_upper_c_m": {
+   "file": "facade/plaster_generic_upper_c_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "alpine_chalet_upper_a_m": {
+   "file": "facade/alpine_chalet_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "alpine_chalet_upper_b_m": {
+   "file": "facade/alpine_chalet_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "church_stone_upper_a_m": {
+   "file": "facade/church_stone_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "church_stone_upper_b_m": {
+   "file": "facade/church_stone_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "industrial_upper_a_m": {
+   "file": "facade/industrial_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "industrial_upper_b_m": {
+   "file": "facade/industrial_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "suburban_house_upper_a_m": {
+   "file": "facade/suburban_house_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "suburban_house_upper_b_m": {
+   "file": "facade/suburban_house_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "jp_machiya_upper_a": {
+   "file": "facade/jp_machiya_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.0,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_machiya_upper_b": {
+   "file": "facade/jp_machiya_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.0,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_machiya_ground_a": {
+   "file": "facade/jp_machiya_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_machiya_ground_b": {
+   "file": "facade/jp_machiya_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_house_upper_a": {
+   "file": "facade/jp_house_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_house_upper_b": {
+   "file": "facade/jp_house_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_house_ground_a": {
+   "file": "facade/jp_house_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_house_ground_b": {
+   "file": "facade/jp_house_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_mansion_upper_a": {
+   "file": "facade/jp_mansion_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.95
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_mansion_upper_b": {
+   "file": "facade/jp_mansion_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.95
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_mansion_upper_c": {
+   "file": "facade/jp_mansion_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.95
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_mansion_ground_a": {
+   "file": "facade/jp_mansion_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_mansion_ground_b": {
+   "file": "facade/jp_mansion_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_commercial_upper_a": {
+   "file": "facade/jp_commercial_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_commercial_upper_b": {
+   "file": "facade/jp_commercial_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_commercial_ground_a": {
+   "file": "facade/jp_commercial_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "jp_commercial_ground_b": {
+   "file": "facade/jp_commercial_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "cn_residential_upper_a": {
+   "file": "facade/cn_residential_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "cn_residential_upper_b": {
+   "file": "facade/cn_residential_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "cn_residential_upper_c": {
+   "file": "facade/cn_residential_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "cn_residential_ground_a": {
+   "file": "facade/cn_residential_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "cn_residential_ground_b": {
+   "file": "facade/cn_residential_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "kr_apartment_upper_a": {
+   "file": "facade/kr_apartment_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "kr_apartment_upper_b": {
+   "file": "facade/kr_apartment_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "kr_apartment_ground_a": {
+   "file": "facade/kr_apartment_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "kr_apartment_ground_b": {
+   "file": "facade/kr_apartment_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "hk_tenement_upper_a": {
+   "file": "facade/hk_tenement_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.9
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "hk_tenement_upper_b": {
+   "file": "facade/hk_tenement_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.9
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "hk_tenement_upper_c": {
+   "file": "facade/hk_tenement_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.9
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "hk_tenement_ground_a": {
+   "file": "facade/hk_tenement_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    4.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "hk_tenement_ground_b": {
+   "file": "facade/hk_tenement_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    4.2
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "sea_shophouse_upper_a": {
+   "file": "facade/sea_shophouse_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "sea_shophouse_upper_a_m": {
+   "file": "facade/sea_shophouse_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "sea_shophouse_upper_b": {
+   "file": "facade/sea_shophouse_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "sea_shophouse_ground_a": {
+   "file": "facade/sea_shophouse_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "sea_shophouse_ground_b": {
+   "file": "facade/sea_shophouse_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    4.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "tropical_concrete_upper_a": {
+   "file": "facade/tropical_concrete_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "tropical_concrete_upper_b": {
+   "file": "facade/tropical_concrete_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "tropical_concrete_upper_c": {
+   "file": "facade/tropical_concrete_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "tropical_concrete_ground_a": {
+   "file": "facade/tropical_concrete_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "tropical_concrete_ground_b": {
+   "file": "facade/tropical_concrete_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "south_asia_upper_a": {
+   "file": "facade/south_asia_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "south_asia_upper_b": {
+   "file": "facade/south_asia_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "south_asia_upper_c": {
+   "file": "facade/south_asia_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "south_asia_ground_a": {
+   "file": "facade/south_asia_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "south_asia_ground_b": {
+   "file": "facade/south_asia_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "colonial_arcade_upper_a": {
+   "file": "facade/colonial_arcade_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "colonial_arcade_upper_a_m": {
+   "file": "facade/colonial_arcade_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "colonial_arcade_upper_b": {
+   "file": "facade/colonial_arcade_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "colonial_arcade_ground_a": {
+   "file": "facade/colonial_arcade_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "colonial_arcade_ground_b": {
+   "file": "facade/colonial_arcade_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "colonial_arcade_cornice": {
+   "file": "facade/colonial_arcade_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    0.75
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 544
+  },
+  "arab_apartment_upper_a": {
+   "file": "facade/arab_apartment_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "arab_apartment_upper_b": {
+   "file": "facade/arab_apartment_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "arab_apartment_upper_c": {
+   "file": "facade/arab_apartment_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "arab_apartment_ground_a": {
+   "file": "facade/arab_apartment_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "arab_apartment_ground_b": {
+   "file": "facade/arab_apartment_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "adobe_riad_upper_a": {
+   "file": "facade/adobe_riad_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "adobe_riad_upper_b": {
+   "file": "facade/adobe_riad_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "adobe_riad_upper_c": {
+   "file": "facade/adobe_riad_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.2
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "adobe_riad_ground_a": {
+   "file": "facade/adobe_riad_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "adobe_riad_ground_b": {
+   "file": "facade/adobe_riad_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mudbrick_upper_a": {
+   "file": "facade/mudbrick_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mudbrick_upper_b": {
+   "file": "facade/mudbrick_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mudbrick_ground_a": {
+   "file": "facade/mudbrick_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mudbrick_ground_b": {
+   "file": "facade/mudbrick_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "gulf_modern_upper_a": {
+   "file": "facade/gulf_modern_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "gulf_modern_upper_b": {
+   "file": "facade/gulf_modern_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.4
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "gulf_modern_ground_a": {
+   "file": "facade/gulf_modern_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "gulf_modern_ground_b": {
+   "file": "facade/gulf_modern_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "africa_concrete_upper_a": {
+   "file": "facade/africa_concrete_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "africa_concrete_upper_b": {
+   "file": "facade/africa_concrete_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "africa_concrete_ground_a": {
+   "file": "facade/africa_concrete_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "africa_concrete_ground_b": {
+   "file": "facade/africa_concrete_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "informal_upper_a": {
+   "file": "facade/informal_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "informal_upper_b": {
+   "file": "facade/informal_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "informal_ground_a": {
+   "file": "facade/informal_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "informal_ground_b": {
+   "file": "facade/informal_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    2.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "favela_upper_a": {
+   "file": "facade/favela_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "favela_upper_b": {
+   "file": "facade/favela_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "favela_upper_c": {
+   "file": "facade/favela_upper_c.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "favela_ground_a": {
+   "file": "facade/favela_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.9
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "favela_ground_b": {
+   "file": "facade/favela_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    2.9
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "latin_colonial_upper_a": {
+   "file": "facade/latin_colonial_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "latin_colonial_upper_a_m": {
+   "file": "facade/latin_colonial_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "latin_colonial_upper_b": {
+   "file": "facade/latin_colonial_upper_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "latin_colonial_ground_a": {
+   "file": "facade/latin_colonial_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    4.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "latin_colonial_ground_b": {
+   "file": "facade/latin_colonial_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    4.4
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "latin_colonial_cornice": {
+   "file": "facade/latin_colonial_cornice.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 16
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.2,
+    0.75
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 544
+  },
+  "modern_white_upper_a": {
+   "file": "facade/modern_white_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_white_ground_a": {
+   "file": "facade/modern_white_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "modern_white_ground_b": {
+   "file": "facade/modern_white_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "soviet_panel_upper_a": {
+   "file": "facade/soviet_panel_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "soviet_panel_ground_a": {
+   "file": "facade/soviet_panel_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "soviet_panel_ground_b": {
+   "file": "facade/soviet_panel_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    2.9
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_wood_upper_a": {
+   "file": "facade/nordic_wood_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_wood_upper_a_m": {
+   "file": "facade/nordic_wood_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.3,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "nordic_wood_ground_a": {
+   "file": "facade/nordic_wood_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_wood_ground_b": {
+   "file": "facade/nordic_wood_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_tin_upper_a": {
+   "file": "facade/nordic_tin_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_tin_upper_a_m": {
+   "file": "facade/nordic_tin_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.3,
+    2.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "nordic_tin_ground_a": {
+   "file": "facade/nordic_tin_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "nordic_tin_ground_b": {
+   "file": "facade/nordic_tin_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.6,
+    3.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "dutch_canal_upper_a": {
+   "file": "facade/dutch_canal_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "dutch_canal_upper_a_m": {
+   "file": "facade/dutch_canal_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.2,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "dutch_canal_ground_a": {
+   "file": "facade/dutch_canal_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "dutch_canal_ground_b": {
+   "file": "facade/dutch_canal_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.4,
+    3.6
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "british_terrace_upper_a": {
+   "file": "facade/british_terrace_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "british_terrace_upper_a_m": {
+   "file": "facade/british_terrace_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.4,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "british_terrace_ground_a": {
+   "file": "facade/british_terrace_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "british_terrace_ground_b": {
+   "file": "facade/british_terrace_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    2.8,
+    3.3
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "us_commercial_upper_a": {
+   "file": "facade/us_commercial_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "us_commercial_upper_a_m": {
+   "file": "facade/us_commercial_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.8,
+    3.8
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "us_commercial_ground_a": {
+   "file": "facade/us_commercial_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "us_commercial_ground_b": {
+   "file": "facade/us_commercial_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.6,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "barn_upper_a": {
+   "file": "facade/barn_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "barn_ground_a": {
+   "file": "facade/barn_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "barn_ground_b": {
+   "file": "facade/barn_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mosque_stone_upper_a": {
+   "file": "facade/mosque_stone_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mosque_stone_upper_a_m": {
+   "file": "facade/mosque_stone_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    2.0,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "mosque_stone_ground_a": {
+   "file": "facade/mosque_stone_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "mosque_stone_ground_b": {
+   "file": "facade/mosque_stone_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "thai_temple_upper_a": {
+   "file": "facade/thai_temple_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "thai_temple_upper_a_m": {
+   "file": "facade/thai_temple_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    2.0,
+    5.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "thai_temple_ground_a": {
+   "file": "facade/thai_temple_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "thai_temple_ground_b": {
+   "file": "facade/thai_temple_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    4.0,
+    6.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "east_temple_upper_a": {
+   "file": "facade/east_temple_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "east_temple_upper_a_m": {
+   "file": "facade/east_temple_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    4.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "east_temple_ground_a": {
+   "file": "facade/east_temple_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "east_temple_ground_b": {
+   "file": "facade/east_temple_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    4.5
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "orthodox_upper_a": {
+   "file": "facade/orthodox_upper_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "orthodox_upper_a_m": {
+   "file": "facade/orthodox_upper_a_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    5.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "orthodox_ground_a": {
+   "file": "facade/orthodox_ground_a.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    6.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "orthodox_ground_b": {
+   "file": "facade/orthodox_ground_b.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.4,
+    6.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_kawara": {
+   "file": "roof/roof_kawara.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_tin_grey": {
+   "file": "roof/roof_tin_grey.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_tin_rust": {
+   "file": "roof/roof_tin_rust.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_tin_red": {
+   "file": "roof/roof_tin_red.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_tin_green": {
+   "file": "roof/roof_tin_green.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_thai_glazed": {
+   "file": "roof/roof_thai_glazed.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_lead": {
+   "file": "roof/roof_lead.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_asphalt_shingle": {
+   "file": "roof/roof_asphalt_shingle.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_concrete_flat": {
+   "file": "roof/roof_concrete_flat.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "roof_mud_flat": {
+   "file": "roof/roof_mud_flat.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "repeat",
+   "meters": [
+    3.0,
+    3.0
+   ],
+   "tint": false,
+   "alpha": false,
+   "bytes": 2080
+  },
+  "sea_shophouse_upper_b_m": {
+   "file": "facade/sea_shophouse_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.5,
+    3.6
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "colonial_arcade_upper_b_m": {
+   "file": "facade/colonial_arcade_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.7,
+    4.0
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  },
+  "latin_colonial_upper_b_m": {
+   "file": "facade/latin_colonial_upper_b_m.png",
+   "n64": {
+    "format": "ci4",
+    "w": 64,
+    "h": 64
+   },
+   "wrap": "mirror_s",
+   "meters": [
+    1.6,
+    3.8
+   ],
+   "tint": true,
+   "alpha": false,
+   "bytes": 2080,
+   "note": "left half of the bay, drawn with a mirrored S wrap"
+  }
+ },
+ "facades": {
+  "haussmann": {
+   "upper": [
+    "haussmann_upper_a",
+    "haussmann_upper_b",
+    "haussmann_upper_c"
+   ],
+   "ground": [
+    "haussmann_ground_a",
+    "haussmann_ground_b"
+   ],
+   "storey": 3.2,
+   "groundStorey": 4.4,
+   "bay": 3.0,
+   "cornice": "haussmann_cornice",
+   "roof": [
+    "zinc",
+    "slate"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     250,
+     244,
+     232
+    ],
+    [
+     242,
+     236,
+     226
+    ],
+    [
+     255,
+     250,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "paris",
+    "france",
+    "brussels",
+    "madrid",
+    "barcelona",
+    "buenos_aires"
+   ],
+   "kinds": [
+    "residential",
+    "apartments",
+    "commercial",
+    "retail",
+    "hotel",
+    "yes"
+   ],
+   "minH": 12,
+   "maxH": 40,
+   "mirror": {
+    "haussmann_upper_a": "haussmann_upper_a_m",
+    "haussmann_upper_b": "haussmann_upper_b_m",
+    "haussmann_upper_c": "haussmann_upper_c_m"
+   }
+  },
+  "vienna_stucco": {
+   "upper": [
+    "vienna_stucco_upper_a",
+    "vienna_stucco_upper_b",
+    "vienna_stucco_upper_c"
+   ],
+   "ground": [
+    "vienna_stucco_ground_a",
+    "vienna_stucco_ground_b"
+   ],
+   "storey": 3.6,
+   "groundStorey": 4.4,
+   "bay": 3.2,
+   "cornice": "vienna_stucco_cornice",
+   "roof": [
+    "terracotta",
+    "copper",
+    "slate"
+   ],
+   "colors": [
+    [
+     238,
+     214,
+     150
+    ],
+    [
+     236,
+     226,
+     206
+    ],
+    [
+     214,
+     222,
+     210
+    ],
+    [
+     240,
+     206,
+     180
+    ],
+    [
+     226,
+     222,
+     230
+    ],
+    [
+     244,
+     232,
+     196
+    ],
+    [
+     210,
+     218,
+     226
+    ],
+    [
+     236,
+     196,
+     170
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "vienna",
+    "austria",
+    "budapest",
+    "prague",
+    "munich",
+    "germany",
+    "czechia",
+    "hungary"
+   ],
+   "kinds": [
+    "residential",
+    "apartments",
+    "commercial",
+    "retail",
+    "hotel",
+    "yes",
+    "office"
+   ],
+   "minH": 9,
+   "maxH": 35,
+   "mirror": {
+    "vienna_stucco_upper_a": "vienna_stucco_upper_a_m",
+    "vienna_stucco_upper_b": "vienna_stucco_upper_b_m",
+    "vienna_stucco_upper_c": "vienna_stucco_upper_c_m"
+   }
+  },
+  "mediterranean": {
+   "upper": [
+    "mediterranean_upper_a",
+    "mediterranean_upper_b",
+    "mediterranean_upper_c"
+   ],
+   "ground": [
+    "mediterranean_ground_a",
+    "mediterranean_ground_b"
+   ],
+   "storey": 3.3,
+   "groundStorey": 4.0,
+   "bay": 3.0,
+   "cornice": "mediterranean_cornice",
+   "roof": [
+    "terracotta"
+   ],
+   "colors": [
+    [
+     226,
+     160,
+     98
+    ],
+    [
+     214,
+     120,
+     80
+    ],
+    [
+     236,
+     196,
+     130
+    ],
+    [
+     232,
+     212,
+     170
+    ],
+    [
+     200,
+     104,
+     72
+    ],
+    [
+     240,
+     220,
+     186
+    ],
+    [
+     218,
+     176,
+     120
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "rome",
+    "italy",
+    "spain",
+    "portugal",
+    "greece",
+    "south_france",
+    "lisbon",
+    "naples"
+   ],
+   "kinds": [
+    "residential",
+    "apartments",
+    "commercial",
+    "retail",
+    "yes",
+    "house"
+   ],
+   "minH": 0,
+   "maxH": 30,
+   "mirror": {
+    "mediterranean_upper_a": "mediterranean_upper_a_m",
+    "mediterranean_upper_b": "mediterranean_upper_b_m",
+    "mediterranean_upper_c": "mediterranean_upper_c_m"
+   }
+  },
+  "brick_warehouse": {
+   "upper": [
+    "brick_warehouse_upper_a",
+    "brick_warehouse_upper_b",
+    "brick_warehouse_upper_c"
+   ],
+   "ground": [
+    "brick_warehouse_ground_a",
+    "brick_warehouse_ground_b"
+   ],
+   "storey": 3.4,
+   "groundStorey": 4.2,
+   "bay": 3.4,
+   "cornice": "brick_warehouse_cornice",
+   "roof": [
+    "copper",
+    "slate",
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     236,
+     226,
+     222
+    ],
+    [
+     255,
+     240,
+     230
+    ],
+    [
+     220,
+     214,
+     210
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "hamburg",
+    "bremen",
+    "amsterdam",
+    "london",
+    "north_germany",
+    "netherlands",
+    "denmark",
+    "boston",
+    "chicago"
+   ],
+   "kinds": [
+    "warehouse",
+    "industrial",
+    "commercial",
+    "office",
+    "yes",
+    "residential"
+   ],
+   "minH": 6,
+   "maxH": 35,
+   "mirror": {
+    "brick_warehouse_upper_a": "brick_warehouse_upper_a_m",
+    "brick_warehouse_upper_b": "brick_warehouse_upper_b_m",
+    "brick_warehouse_upper_c": "brick_warehouse_upper_c_m"
+   }
+  },
+  "brownstone": {
+   "upper": [
+    "brownstone_upper_a",
+    "brownstone_upper_b",
+    "brownstone_upper_c"
+   ],
+   "ground": [
+    "brownstone_ground_a",
+    "brownstone_ground_b"
+   ],
+   "storey": 3.3,
+   "groundStorey": 3.8,
+   "bay": 3.0,
+   "cornice": "brownstone_cornice",
+   "roof": [
+    "tar_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     236,
+     228,
+     226
+    ],
+    [
+     255,
+     244,
+     236
+    ],
+    [
+     214,
+     208,
+     204
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "new_york",
+    "brooklyn",
+    "boston",
+    "philadelphia",
+    "usa_east"
+   ],
+   "kinds": [
+    "residential",
+    "apartments",
+    "house",
+    "yes",
+    "retail"
+   ],
+   "minH": 8,
+   "maxH": 24,
+   "mirror": {
+    "brownstone_upper_a": "brownstone_upper_a_m",
+    "brownstone_upper_b": "brownstone_upper_b_m",
+    "brownstone_upper_c": "brownstone_upper_c_m"
+   }
+  },
+  "artdeco_stone": {
+   "upper": [
+    "artdeco_stone_upper_a",
+    "artdeco_stone_upper_b"
+   ],
+   "ground": [
+    "artdeco_stone_ground_a",
+    "artdeco_stone_ground_b"
+   ],
+   "storey": 3.6,
+   "groundStorey": 5.0,
+   "bay": 3.2,
+   "cornice": "artdeco_stone_cornice",
+   "roof": [
+    "tar_flat",
+    "gravel_flat",
+    "copper"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     228
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     252,
+     244,
+     232
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "new_york",
+    "chicago",
+    "usa",
+    "los_angeles",
+    "miami",
+    "london"
+   ],
+   "kinds": [
+    "office",
+    "commercial",
+    "hotel",
+    "apartments",
+    "yes"
+   ],
+   "minH": 30,
+   "maxH": 320,
+   "mirror": {
+    "artdeco_stone_upper_a": "artdeco_stone_upper_a_m",
+    "artdeco_stone_upper_b": "artdeco_stone_upper_b_m"
+   }
+  },
+  "glass_tower": {
+   "upper": [
+    "glass_tower_upper_a",
+    "glass_tower_upper_b",
+    "glass_tower_upper_c"
+   ],
+   "ground": [
+    "glass_tower_ground_a",
+    "glass_tower_ground_b"
+   ],
+   "storey": 3.8,
+   "groundStorey": 6.0,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "glass"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     230,
+     240,
+     255
+    ],
+    [
+     240,
+     255,
+     250
+    ],
+    [
+     255,
+     248,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "any",
+    "new_york",
+    "frankfurt",
+    "london",
+    "tokyo",
+    "dubai",
+    "singapore",
+    "usa"
+   ],
+   "kinds": [
+    "office",
+    "commercial",
+    "yes",
+    "hotel"
+   ],
+   "minH": 40,
+   "maxH": 600,
+   "mirror": {
+    "glass_tower_upper_a": "glass_tower_upper_a_m",
+    "glass_tower_upper_b": "glass_tower_upper_b_m",
+    "glass_tower_upper_c": "glass_tower_upper_c_m"
+   }
+  },
+  "modern_office": {
+   "upper": [
+    "modern_office_upper_a",
+    "modern_office_upper_b"
+   ],
+   "ground": [
+    "modern_office_ground_a",
+    "modern_office_ground_b"
+   ],
+   "storey": 3.6,
+   "groundStorey": 4.5,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     240,
+     240,
+     236
+    ],
+    [
+     236,
+     232,
+     226
+    ],
+    [
+     226,
+     230,
+     236
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "any"
+   ],
+   "kinds": [
+    "office",
+    "commercial",
+    "retail",
+    "public",
+    "school",
+    "university",
+    "hospital",
+    "yes"
+   ],
+   "minH": 6,
+   "maxH": 80,
+   "mirror": {
+    "modern_office_upper_a": "modern_office_upper_a_m",
+    "modern_office_upper_b": "modern_office_upper_b_m"
+   }
+  },
+  "concrete_residential": {
+   "upper": [
+    "concrete_residential_upper_a",
+    "concrete_residential_upper_b"
+   ],
+   "ground": [
+    "concrete_residential_ground_a",
+    "concrete_residential_ground_b"
+   ],
+   "storey": 2.9,
+   "groundStorey": 3.2,
+   "bay": 3.6,
+   "cornice": null,
+   "roof": [
+    "tar_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     226,
+     224,
+     218
+    ],
+    [
+     232,
+     214,
+     180
+    ],
+    [
+     196,
+     214,
+     220
+    ],
+    [
+     228,
+     200,
+     190
+    ],
+    [
+     210,
+     222,
+     196
+    ],
+    [
+     240,
+     236,
+     226
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "any",
+    "east_europe",
+    "berlin",
+    "russia",
+    "china"
+   ],
+   "kinds": [
+    "residential",
+    "apartments",
+    "dormitory",
+    "yes"
+   ],
+   "minH": 9,
+   "maxH": 60,
+   "mirror": {
+    "concrete_residential_upper_a": "concrete_residential_upper_a_m",
+    "concrete_residential_upper_b": "concrete_residential_upper_b_m"
+   }
+  },
+  "plaster_generic": {
+   "upper": [
+    "plaster_generic_upper_a",
+    "plaster_generic_upper_b",
+    "plaster_generic_upper_c"
+   ],
+   "ground": [
+    "plaster_generic_ground_a",
+    "plaster_generic_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.4,
+   "bay": 3.0,
+   "cornice": "plaster_generic_cornice",
+   "roof": [
+    "terracotta",
+    "slate"
+   ],
+   "colors": [
+    [
+     240,
+     236,
+     226
+    ],
+    [
+     236,
+     220,
+     186
+    ],
+    [
+     226,
+     214,
+     200
+    ],
+    [
+     214,
+     220,
+     226
+    ],
+    [
+     236,
+     206,
+     190
+    ],
+    [
+     220,
+     226,
+     206
+    ],
+    [
+     244,
+     240,
+     232
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "any",
+    "europe"
+   ],
+   "kinds": [
+    "residential",
+    "house",
+    "apartments",
+    "yes",
+    "retail",
+    "commercial"
+   ],
+   "minH": 0,
+   "maxH": 30,
+   "mirror": {
+    "plaster_generic_upper_a": "plaster_generic_upper_a_m",
+    "plaster_generic_upper_b": "plaster_generic_upper_b_m",
+    "plaster_generic_upper_c": "plaster_generic_upper_c_m"
+   }
+  },
+  "alpine_chalet": {
+   "upper": [
+    "alpine_chalet_upper_a",
+    "alpine_chalet_upper_b"
+   ],
+   "ground": [
+    "alpine_chalet_ground_a",
+    "alpine_chalet_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.0,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "wood_shingle",
+    "slate"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     240,
+     230,
+     220
+    ],
+    [
+     255,
+     246,
+     236
+    ],
+    [
+     228,
+     220,
+     212
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "alps",
+    "austria_alps",
+    "switzerland",
+    "tyrol",
+    "bavaria",
+    "hallstatt"
+   ],
+   "kinds": [
+    "house",
+    "residential",
+    "hotel",
+    "yes",
+    "farm"
+   ],
+   "minH": 0,
+   "maxH": 14,
+   "mirror": {
+    "alpine_chalet_upper_a": "alpine_chalet_upper_a_m",
+    "alpine_chalet_upper_b": "alpine_chalet_upper_b_m"
+   }
+  },
+  "church_stone": {
+   "upper": [
+    "church_stone_upper_a",
+    "church_stone_upper_b"
+   ],
+   "ground": [
+    "church_stone_ground_a",
+    "church_stone_ground_b"
+   ],
+   "storey": 5.0,
+   "groundStorey": 6.0,
+   "bay": 3.2,
+   "cornice": "church_stone_cornice",
+   "roof": [
+    "slate",
+    "copper",
+    "terracotta"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     244,
+     236,
+     220
+    ],
+    [
+     230,
+     226,
+     220
+    ],
+    [
+     255,
+     246,
+     228
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "any"
+   ],
+   "kinds": [
+    "church",
+    "cathedral",
+    "chapel",
+    "religious",
+    "monastery"
+   ],
+   "minH": 0,
+   "maxH": 200,
+   "mirror": {
+    "church_stone_upper_a": "church_stone_upper_a_m",
+    "church_stone_upper_b": "church_stone_upper_b_m"
+   }
+  },
+  "industrial": {
+   "upper": [
+    "industrial_upper_a",
+    "industrial_upper_b"
+   ],
+   "ground": [
+    "industrial_ground_a",
+    "industrial_ground_b"
+   ],
+   "storey": 4.0,
+   "groundStorey": 5.0,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "tar_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     214,
+     216,
+     216
+    ],
+    [
+     190,
+     200,
+     210
+    ],
+    [
+     220,
+     210,
+     190
+    ],
+    [
+     180,
+     196,
+     180
+    ],
+    [
+     200,
+     190,
+     186
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "any"
+   ],
+   "kinds": [
+    "industrial",
+    "warehouse",
+    "garage",
+    "garages",
+    "shed",
+    "service",
+    "manufacture",
+    "hangar"
+   ],
+   "minH": 0,
+   "maxH": 30,
+   "mirror": {
+    "industrial_upper_a": "industrial_upper_a_m",
+    "industrial_upper_b": "industrial_upper_b_m"
+   }
+  },
+  "suburban_house": {
+   "upper": [
+    "suburban_house_upper_a",
+    "suburban_house_upper_b"
+   ],
+   "ground": [
+    "suburban_house_ground_a",
+    "suburban_house_ground_b",
+    "suburban_house_ground_c"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.0,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "wood_shingle",
+    "slate",
+    "terracotta"
+   ],
+   "colors": [
+    [
+     238,
+     236,
+     230
+    ],
+    [
+     214,
+     226,
+     236
+    ],
+    [
+     236,
+     226,
+     200
+    ],
+    [
+     206,
+     220,
+     206
+    ],
+    [
+     240,
+     220,
+     214
+    ],
+    [
+     226,
+     226,
+     226
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "usa",
+    "canada",
+    "australia",
+    "uk_suburb",
+    "any"
+   ],
+   "kinds": [
+    "house",
+    "detached",
+    "residential",
+    "semidetached_house",
+    "bungalow",
+    "yes"
+   ],
+   "minH": 0,
+   "maxH": 10,
+   "mirror": {
+    "suburban_house_upper_a": "suburban_house_upper_a_m",
+    "suburban_house_upper_b": "suburban_house_upper_b_m"
+   }
+  },
+  "jp_machiya": {
+   "upper": [
+    "jp_machiya_upper_a",
+    "jp_machiya_upper_b"
+   ],
+   "ground": [
+    "jp_machiya_ground_a",
+    "jp_machiya_ground_b"
+   ],
+   "storey": 2.6,
+   "groundStorey": 3.0,
+   "bay": 2.0,
+   "cornice": null,
+   "roof": [
+    "kawara"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "jp"
+   ],
+   "kinds": [
+    "house",
+    "yes",
+    "retail"
+   ],
+   "minH": 0,
+   "maxH": 10,
+   "world": true
+  },
+  "jp_house": {
+   "upper": [
+    "jp_house_upper_a",
+    "jp_house_upper_b"
+   ],
+   "ground": [
+    "jp_house_ground_a",
+    "jp_house_ground_b"
+   ],
+   "storey": 2.9,
+   "groundStorey": 3.0,
+   "bay": 2.8,
+   "cornice": null,
+   "roof": [
+    "kawara",
+    "tin_grey"
+   ],
+   "colors": [
+    [
+     230,
+     230,
+     226
+    ],
+    [
+     214,
+     216,
+     214
+    ],
+    [
+     236,
+     232,
+     222
+    ],
+    [
+     206,
+     214,
+     222
+    ],
+    [
+     226,
+     220,
+     210
+    ],
+    [
+     236,
+     226,
+     206
+    ],
+    [
+     222,
+     214,
+     206
+    ],
+    [
+     214,
+     206,
+     196
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "jp"
+   ],
+   "kinds": [
+    "house",
+    "yes",
+    "residential"
+   ],
+   "minH": 0,
+   "maxH": 14,
+   "world": true
+  },
+  "jp_mansion": {
+   "upper": [
+    "jp_mansion_upper_a",
+    "jp_mansion_upper_b",
+    "jp_mansion_upper_c"
+   ],
+   "ground": [
+    "jp_mansion_ground_a",
+    "jp_mansion_ground_b"
+   ],
+   "storey": 2.95,
+   "groundStorey": 3.4,
+   "bay": 3.4,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "jp"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 9,
+   "maxH": 60,
+   "world": true
+  },
+  "jp_commercial": {
+   "upper": [
+    "jp_commercial_upper_a",
+    "jp_commercial_upper_b"
+   ],
+   "ground": [
+    "jp_commercial_ground_a",
+    "jp_commercial_ground_b"
+   ],
+   "storey": 3.3,
+   "groundStorey": 3.8,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "jp"
+   ],
+   "kinds": [
+    "commercial",
+    "retail",
+    "yes"
+   ],
+   "minH": 8,
+   "maxH": 45,
+   "world": true
+  },
+  "cn_residential": {
+   "upper": [
+    "cn_residential_upper_a",
+    "cn_residential_upper_b",
+    "cn_residential_upper_c"
+   ],
+   "ground": [
+    "cn_residential_ground_a",
+    "cn_residential_ground_b"
+   ],
+   "storey": 2.9,
+   "groundStorey": 3.6,
+   "bay": 3.4,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     232,
+     226,
+     214
+    ],
+    [
+     240,
+     232,
+     210
+    ],
+    [
+     226,
+     214,
+     196
+    ],
+    [
+     214,
+     222,
+     226
+    ],
+    [
+     236,
+     222,
+     214
+    ],
+    [
+     224,
+     230,
+     210
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "cn"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 12,
+   "maxH": 120,
+   "world": true
+  },
+  "kr_apartment": {
+   "upper": [
+    "kr_apartment_upper_a",
+    "kr_apartment_upper_b"
+   ],
+   "ground": [
+    "kr_apartment_ground_a",
+    "kr_apartment_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.2,
+   "bay": 3.6,
+   "cornice": null,
+   "roof": [
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     230,
+     230,
+     226
+    ],
+    [
+     214,
+     216,
+     214
+    ],
+    [
+     236,
+     232,
+     222
+    ],
+    [
+     206,
+     214,
+     222
+    ],
+    [
+     226,
+     220,
+     210
+    ],
+    [
+     236,
+     230,
+     214
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "kr"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 15,
+   "maxH": 120,
+   "world": true
+  },
+  "hk_tenement": {
+   "upper": [
+    "hk_tenement_upper_a",
+    "hk_tenement_upper_b",
+    "hk_tenement_upper_c"
+   ],
+   "ground": [
+    "hk_tenement_ground_a",
+    "hk_tenement_ground_b"
+   ],
+   "storey": 2.9,
+   "groundStorey": 4.2,
+   "bay": 2.6,
+   "cornice": null,
+   "roof": [
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ],
+    [
+     236,
+     226,
+     214
+    ],
+    [
+     226,
+     236,
+     230
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "hk"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 12,
+   "maxH": 120,
+   "world": true
+  },
+  "sea_shophouse": {
+   "upper": [
+    "sea_shophouse_upper_a",
+    "sea_shophouse_upper_b"
+   ],
+   "ground": [
+    "sea_shophouse_ground_a",
+    "sea_shophouse_ground_b"
+   ],
+   "storey": 3.6,
+   "groundStorey": 4.2,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "terracotta"
+   ],
+   "colors": [
+    [
+     244,
+     222,
+     170
+    ],
+    [
+     236,
+     196,
+     178
+    ],
+    [
+     204,
+     222,
+     214
+    ],
+    [
+     222,
+     214,
+     236
+    ],
+    [
+     240,
+     236,
+     226
+    ],
+    [
+     214,
+     228,
+     240
+    ],
+    [
+     250,
+     214,
+     150
+    ],
+    [
+     226,
+     236,
+     196
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "sea"
+   ],
+   "kinds": [
+    "retail",
+    "commercial",
+    "yes",
+    "house"
+   ],
+   "minH": 6,
+   "maxH": 18,
+   "world": true,
+   "mirror": {
+    "sea_shophouse_upper_a": "sea_shophouse_upper_a_m",
+    "sea_shophouse_upper_b": "sea_shophouse_upper_b_m"
+   }
+  },
+  "tropical_concrete": {
+   "upper": [
+    "tropical_concrete_upper_a",
+    "tropical_concrete_upper_b",
+    "tropical_concrete_upper_c"
+   ],
+   "ground": [
+    "tropical_concrete_ground_a",
+    "tropical_concrete_ground_b"
+   ],
+   "storey": 2.9,
+   "groundStorey": 3.4,
+   "bay": 3.2,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "tin_grey"
+   ],
+   "colors": [
+    [
+     244,
+     222,
+     170
+    ],
+    [
+     236,
+     196,
+     178
+    ],
+    [
+     204,
+     222,
+     214
+    ],
+    [
+     222,
+     214,
+     236
+    ],
+    [
+     240,
+     236,
+     226
+    ],
+    [
+     214,
+     228,
+     240
+    ],
+    [
+     250,
+     214,
+     150
+    ],
+    [
+     226,
+     236,
+     196
+    ],
+    [
+     232,
+     226,
+     214
+    ],
+    [
+     240,
+     232,
+     210
+    ],
+    [
+     226,
+     214,
+     196
+    ],
+    [
+     214,
+     222,
+     226
+    ],
+    [
+     236,
+     222,
+     214
+    ],
+    [
+     224,
+     230,
+     210
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "sea"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 6,
+   "maxH": 80,
+   "world": true
+  },
+  "south_asia": {
+   "upper": [
+    "south_asia_upper_a",
+    "south_asia_upper_b",
+    "south_asia_upper_c"
+   ],
+   "ground": [
+    "south_asia_ground_a",
+    "south_asia_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.6,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "gravel_flat",
+    "tar_flat"
+   ],
+   "colors": [
+    [
+     244,
+     222,
+     170
+    ],
+    [
+     236,
+     196,
+     178
+    ],
+    [
+     204,
+     222,
+     214
+    ],
+    [
+     222,
+     214,
+     236
+    ],
+    [
+     240,
+     236,
+     226
+    ],
+    [
+     214,
+     228,
+     240
+    ],
+    [
+     250,
+     214,
+     150
+    ],
+    [
+     226,
+     236,
+     196
+    ],
+    [
+     236,
+     214,
+     150
+    ],
+    [
+     210,
+     226,
+     236
+    ],
+    [
+     236,
+     236,
+     230
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "sa"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes",
+    "retail"
+   ],
+   "minH": 6,
+   "maxH": 70,
+   "world": true
+  },
+  "colonial_arcade": {
+   "upper": [
+    "colonial_arcade_upper_a",
+    "colonial_arcade_upper_b"
+   ],
+   "ground": [
+    "colonial_arcade_ground_a",
+    "colonial_arcade_ground_b"
+   ],
+   "storey": 4.0,
+   "groundStorey": 5.0,
+   "bay": 3.4,
+   "cornice": "colonial_arcade_cornice",
+   "roof": [
+    "terracotta",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     236,
+     222,
+     190
+    ],
+    [
+     226,
+     210,
+     180
+    ],
+    [
+     240,
+     234,
+     218
+    ],
+    [
+     222,
+     200,
+     170
+    ],
+    [
+     236,
+     214,
+     200
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "sa",
+    "latam",
+    "sea",
+    "africa"
+   ],
+   "kinds": [
+    "yes",
+    "commercial",
+    "public"
+   ],
+   "minH": 8,
+   "maxH": 35,
+   "world": true,
+   "mirror": {
+    "colonial_arcade_upper_a": "colonial_arcade_upper_a_m",
+    "colonial_arcade_upper_b": "colonial_arcade_upper_b_m"
+   }
+  },
+  "arab_apartment": {
+   "upper": [
+    "arab_apartment_upper_a",
+    "arab_apartment_upper_b",
+    "arab_apartment_upper_c"
+   ],
+   "ground": [
+    "arab_apartment_ground_a",
+    "arab_apartment_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.8,
+   "bay": 3.2,
+   "cornice": null,
+   "roof": [
+    "concrete_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     236,
+     220,
+     186
+    ],
+    [
+     226,
+     206,
+     168
+    ],
+    [
+     240,
+     230,
+     208
+    ],
+    [
+     214,
+     196,
+     160
+    ],
+    [
+     232,
+     214,
+     190
+    ],
+    [
+     246,
+     238,
+     220
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "mena"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 6,
+   "maxH": 60,
+   "world": true
+  },
+  "adobe_riad": {
+   "upper": [
+    "adobe_riad_upper_a",
+    "adobe_riad_upper_b",
+    "adobe_riad_upper_c"
+   ],
+   "ground": [
+    "adobe_riad_ground_a",
+    "adobe_riad_ground_b"
+   ],
+   "storey": 3.2,
+   "groundStorey": 3.6,
+   "bay": 3.6,
+   "cornice": null,
+   "roof": [
+    "mud_flat",
+    "concrete_flat"
+   ],
+   "colors": [
+    [
+     214,
+     128,
+     96
+    ],
+    [
+     222,
+     150,
+     112
+    ],
+    [
+     200,
+     116,
+     86
+    ],
+    [
+     230,
+     168,
+     128
+    ],
+    [
+     210,
+     140,
+     104
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "maghreb"
+   ],
+   "kinds": [
+    "house",
+    "yes",
+    "residential"
+   ],
+   "minH": 0,
+   "maxH": 16,
+   "world": true
+  },
+  "mudbrick": {
+   "upper": [
+    "mudbrick_upper_a",
+    "mudbrick_upper_b"
+   ],
+   "ground": [
+    "mudbrick_ground_a",
+    "mudbrick_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.0,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "mud_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "sahara"
+   ],
+   "kinds": [
+    "house",
+    "yes"
+   ],
+   "minH": 0,
+   "maxH": 12,
+   "world": true
+  },
+  "gulf_modern": {
+   "upper": [
+    "gulf_modern_upper_a",
+    "gulf_modern_upper_b"
+   ],
+   "ground": [
+    "gulf_modern_ground_a",
+    "gulf_modern_ground_b"
+   ],
+   "storey": 3.4,
+   "groundStorey": 5.0,
+   "bay": 3.2,
+   "cornice": null,
+   "roof": [
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "gulf"
+   ],
+   "kinds": [
+    "apartments",
+    "yes",
+    "hotel",
+    "office"
+   ],
+   "minH": 20,
+   "maxH": 400,
+   "world": true
+  },
+  "africa_concrete": {
+   "upper": [
+    "africa_concrete_upper_a",
+    "africa_concrete_upper_b"
+   ],
+   "ground": [
+    "africa_concrete_ground_a",
+    "africa_concrete_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.6,
+   "bay": 3.2,
+   "cornice": null,
+   "roof": [
+    "tin_rust",
+    "tin_grey",
+    "concrete_flat"
+   ],
+   "colors": [
+    [
+     244,
+     222,
+     170
+    ],
+    [
+     236,
+     196,
+     178
+    ],
+    [
+     204,
+     222,
+     214
+    ],
+    [
+     222,
+     214,
+     236
+    ],
+    [
+     240,
+     236,
+     226
+    ],
+    [
+     214,
+     228,
+     240
+    ],
+    [
+     250,
+     214,
+     150
+    ],
+    [
+     226,
+     236,
+     196
+    ],
+    [
+     236,
+     120,
+     96
+    ],
+    [
+     250,
+     196,
+     84
+    ],
+    [
+     96,
+     170,
+     206
+    ],
+    [
+     130,
+     196,
+     140
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "africa"
+   ],
+   "kinds": [
+    "yes",
+    "residential",
+    "commercial"
+   ],
+   "minH": 0,
+   "maxH": 40,
+   "world": true
+  },
+  "informal": {
+   "upper": [
+    "informal_upper_a",
+    "informal_upper_b"
+   ],
+   "ground": [
+    "informal_ground_a",
+    "informal_ground_b"
+   ],
+   "storey": 2.6,
+   "groundStorey": 2.6,
+   "bay": 2.4,
+   "cornice": null,
+   "roof": [
+    "tin_rust"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "africa",
+    "sa"
+   ],
+   "kinds": [
+    "yes",
+    "house"
+   ],
+   "minH": 0,
+   "maxH": 7,
+   "world": true
+  },
+  "favela": {
+   "upper": [
+    "favela_upper_a",
+    "favela_upper_b",
+    "favela_upper_c"
+   ],
+   "ground": [
+    "favela_ground_a",
+    "favela_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 2.9,
+   "bay": 3.0,
+   "cornice": null,
+   "roof": [
+    "concrete_flat",
+    "tin_grey"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "latam"
+   ],
+   "kinds": [
+    "yes",
+    "house",
+    "residential"
+   ],
+   "minH": 0,
+   "maxH": 20,
+   "world": true
+  },
+  "latin_colonial": {
+   "upper": [
+    "latin_colonial_upper_a",
+    "latin_colonial_upper_b"
+   ],
+   "ground": [
+    "latin_colonial_ground_a",
+    "latin_colonial_ground_b"
+   ],
+   "storey": 3.8,
+   "groundStorey": 4.4,
+   "bay": 3.2,
+   "cornice": "latin_colonial_cornice",
+   "roof": [
+    "terracotta",
+    "concrete_flat"
+   ],
+   "colors": [
+    [
+     236,
+     120,
+     96
+    ],
+    [
+     250,
+     196,
+     84
+    ],
+    [
+     96,
+     170,
+     206
+    ],
+    [
+     130,
+     196,
+     140
+    ],
+    [
+     236,
+     150,
+     170
+    ],
+    [
+     250,
+     232,
+     160
+    ],
+    [
+     170,
+     140,
+     210
+    ],
+    [
+     244,
+     244,
+     236
+    ],
+    [
+     240,
+     160,
+     80
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "latam"
+   ],
+   "kinds": [
+    "yes",
+    "house",
+    "residential",
+    "retail"
+   ],
+   "minH": 0,
+   "maxH": 22,
+   "world": true,
+   "mirror": {
+    "latin_colonial_upper_a": "latin_colonial_upper_a_m",
+    "latin_colonial_upper_b": "latin_colonial_upper_b_m"
+   }
+  },
+  "modern_white": {
+   "upper": [
+    "modern_white_upper_a"
+   ],
+   "ground": [
+    "modern_white_ground_a",
+    "modern_white_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.6,
+   "bay": 3.4,
+   "cornice": null,
+   "roof": [
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     230,
+     230,
+     226
+    ],
+    [
+     214,
+     216,
+     214
+    ],
+    [
+     236,
+     232,
+     222
+    ],
+    [
+     206,
+     214,
+     222
+    ],
+    [
+     226,
+     220,
+     210
+    ],
+    [
+     244,
+     236,
+     220
+    ],
+    [
+     236,
+     240,
+     236
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "any"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 6,
+   "maxH": 60,
+   "world": true
+  },
+  "soviet_panel": {
+   "upper": [
+    "soviet_panel_upper_a"
+   ],
+   "ground": [
+    "soviet_panel_ground_a",
+    "soviet_panel_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 2.9,
+   "bay": 3.6,
+   "cornice": null,
+   "roof": [
+    "tar_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     230,
+     228,
+     220
+    ],
+    [
+     222,
+     216,
+     200
+    ],
+    [
+     214,
+     220,
+     226
+    ],
+    [
+     236,
+     224,
+     206
+    ],
+    [
+     210,
+     218,
+     210
+    ],
+    [
+     226,
+     214,
+     214
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "ru",
+    "cee"
+   ],
+   "kinds": [
+    "apartments",
+    "residential",
+    "yes"
+   ],
+   "minH": 9,
+   "maxH": 90,
+   "world": true
+  },
+  "nordic_wood": {
+   "upper": [
+    "nordic_wood_upper_a"
+   ],
+   "ground": [
+    "nordic_wood_ground_a",
+    "nordic_wood_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.0,
+   "bay": 2.6,
+   "cornice": null,
+   "roof": [
+    "tin_red",
+    "slate",
+    "tin_grey"
+   ],
+   "colors": [
+    [
+     176,
+     58,
+     46
+    ],
+    [
+     236,
+     190,
+     76
+    ],
+    [
+     244,
+     244,
+     238
+    ],
+    [
+     120,
+     150,
+     170
+    ],
+    [
+     92,
+     120,
+     86
+    ],
+    [
+     214,
+     120,
+     70
+    ],
+    [
+     196,
+     210,
+     214
+    ],
+    [
+     236,
+     214,
+     160
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "nordic"
+   ],
+   "kinds": [
+    "house",
+    "yes",
+    "residential"
+   ],
+   "minH": 0,
+   "maxH": 14,
+   "world": true,
+   "mirror": {
+    "nordic_wood_upper_a": "nordic_wood_upper_a_m"
+   }
+  },
+  "nordic_tin": {
+   "upper": [
+    "nordic_tin_upper_a"
+   ],
+   "ground": [
+    "nordic_tin_ground_a",
+    "nordic_tin_ground_b"
+   ],
+   "storey": 2.8,
+   "groundStorey": 3.0,
+   "bay": 2.6,
+   "cornice": null,
+   "roof": [
+    "tin_red",
+    "tin_grey"
+   ],
+   "colors": [
+    [
+     208,
+     66,
+     52
+    ],
+    [
+     244,
+     244,
+     238
+    ],
+    [
+     96,
+     140,
+     178
+    ],
+    [
+     238,
+     196,
+     70
+    ],
+    [
+     120,
+     160,
+     110
+    ],
+    [
+     70,
+     80,
+     96
+    ],
+    [
+     236,
+     140,
+     90
+    ],
+    [
+     176,
+     196,
+     214
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "nordic"
+   ],
+   "kinds": [
+    "house",
+    "yes",
+    "residential"
+   ],
+   "minH": 0,
+   "maxH": 14,
+   "world": true,
+   "mirror": {
+    "nordic_tin_upper_a": "nordic_tin_upper_a_m"
+   }
+  },
+  "dutch_canal": {
+   "upper": [
+    "dutch_canal_upper_a"
+   ],
+   "ground": [
+    "dutch_canal_ground_a",
+    "dutch_canal_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.6,
+   "bay": 2.4,
+   "cornice": null,
+   "roof": [
+    "slate",
+    "terracotta"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ],
+    [
+     226,
+     214,
+     200
+    ],
+    [
+     200,
+     196,
+     190
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "nl"
+   ],
+   "kinds": [
+    "yes",
+    "house",
+    "residential"
+   ],
+   "minH": 6,
+   "maxH": 26,
+   "world": true,
+   "mirror": {
+    "dutch_canal_upper_a": "dutch_canal_upper_a_m"
+   }
+  },
+  "british_terrace": {
+   "upper": [
+    "british_terrace_upper_a"
+   ],
+   "ground": [
+    "british_terrace_ground_a",
+    "british_terrace_ground_b"
+   ],
+   "storey": 3.0,
+   "groundStorey": 3.3,
+   "bay": 2.8,
+   "cornice": null,
+   "roof": [
+    "slate"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ],
+    [
+     230,
+     220,
+     206
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "uk"
+   ],
+   "kinds": [
+    "yes",
+    "house",
+    "residential"
+   ],
+   "minH": 5,
+   "maxH": 18,
+   "world": true,
+   "mirror": {
+    "british_terrace_upper_a": "british_terrace_upper_a_m"
+   }
+  },
+  "us_commercial": {
+   "upper": [
+    "us_commercial_upper_a"
+   ],
+   "ground": [
+    "us_commercial_ground_a",
+    "us_commercial_ground_b"
+   ],
+   "storey": 3.8,
+   "groundStorey": 5.0,
+   "bay": 3.6,
+   "cornice": null,
+   "roof": [
+    "tar_flat",
+    "gravel_flat"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "us"
+   ],
+   "kinds": [
+    "office",
+    "commercial",
+    "yes"
+   ],
+   "minH": 8,
+   "maxH": 80,
+   "world": true,
+   "mirror": {
+    "us_commercial_upper_a": "us_commercial_upper_a_m"
+   }
+  },
+  "barn": {
+   "upper": [
+    "barn_upper_a"
+   ],
+   "ground": [
+    "barn_ground_a",
+    "barn_ground_b"
+   ],
+   "storey": 4.0,
+   "groundStorey": 4.0,
+   "bay": 4.0,
+   "cornice": null,
+   "roof": [
+    "tin_grey",
+    "tin_red"
+   ],
+   "colors": [
+    [
+     178,
+     52,
+     40
+    ],
+    [
+     196,
+     70,
+     50
+    ],
+    [
+     236,
+     232,
+     220
+    ],
+    [
+     150,
+     110,
+     80
+    ],
+    [
+     120,
+     124,
+     120
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "rural"
+   ],
+   "kinds": [
+    "farm",
+    "barn",
+    "yes"
+   ],
+   "minH": 0,
+   "maxH": 16,
+   "world": true
+  },
+  "mosque_stone": {
+   "upper": [
+    "mosque_stone_upper_a"
+   ],
+   "ground": [
+    "mosque_stone_ground_a",
+    "mosque_stone_ground_b"
+   ],
+   "storey": 5.0,
+   "groundStorey": 6.0,
+   "bay": 4.0,
+   "cornice": null,
+   "roof": [
+    "lead"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "islam"
+   ],
+   "kinds": [
+    "mosque",
+    "religious"
+   ],
+   "minH": 0,
+   "maxH": 200,
+   "world": true,
+   "mirror": {
+    "mosque_stone_upper_a": "mosque_stone_upper_a_m"
+   }
+  },
+  "thai_temple": {
+   "upper": [
+    "thai_temple_upper_a"
+   ],
+   "ground": [
+    "thai_temple_ground_a",
+    "thai_temple_ground_b"
+   ],
+   "storey": 5.0,
+   "groundStorey": 6.0,
+   "bay": 4.0,
+   "cornice": null,
+   "roof": [
+    "thai_glazed"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "sea"
+   ],
+   "kinds": [
+    "temple",
+    "religious"
+   ],
+   "minH": 0,
+   "maxH": 50,
+   "world": true,
+   "mirror": {
+    "thai_temple_upper_a": "thai_temple_upper_a_m"
+   }
+  },
+  "east_temple": {
+   "upper": [
+    "east_temple_upper_a"
+   ],
+   "ground": [
+    "east_temple_ground_a",
+    "east_temple_ground_b"
+   ],
+   "storey": 4.0,
+   "groundStorey": 4.5,
+   "bay": 3.4,
+   "cornice": null,
+   "roof": [
+    "kawara"
+   ],
+   "colors": [
+    [
+     255,
+     255,
+     255
+    ],
+    [
+     246,
+     240,
+     232
+    ],
+    [
+     236,
+     236,
+     232
+    ],
+    [
+     255,
+     248,
+     238
+    ],
+    [
+     232,
+     236,
+     240
+    ]
+   ],
+   "tint": false,
+   "region": [
+    "jp",
+    "cn",
+    "kr",
+    "hk"
+   ],
+   "kinds": [
+    "temple",
+    "religious",
+    "shrine"
+   ],
+   "minH": 0,
+   "maxH": 40,
+   "world": true,
+   "mirror": {
+    "east_temple_upper_a": "east_temple_upper_a_m"
+   }
+  },
+  "orthodox": {
+   "upper": [
+    "orthodox_upper_a"
+   ],
+   "ground": [
+    "orthodox_ground_a",
+    "orthodox_ground_b"
+   ],
+   "storey": 5.0,
+   "groundStorey": 6.0,
+   "bay": 3.4,
+   "cornice": null,
+   "roof": [
+    "tin_green",
+    "zinc"
+   ],
+   "colors": [
+    [
+     244,
+     240,
+     230
+    ],
+    [
+     244,
+     226,
+     170
+    ],
+    [
+     236,
+     214,
+     214
+    ],
+    [
+     226,
+     232,
+     240
+    ]
+   ],
+   "tint": true,
+   "region": [
+    "ru",
+    "orthodox"
+   ],
+   "kinds": [
+    "church",
+    "religious",
+    "cathedral"
+   ],
+   "minH": 0,
+   "maxH": 120,
+   "world": true,
+   "mirror": {
+    "orthodox_upper_a": "orthodox_upper_a_m"
+   }
+  }
+ },
+ "roofs": {
+  "terracotta": {
+   "tex": "roof_terracotta",
+   "pitched": true,
+   "color": [
+    167,
+    84,
+    52
+   ]
+  },
+  "slate": {
+   "tex": "roof_slate",
+   "pitched": true,
+   "color": [
+    58,
+    68,
+    79
+   ]
+  },
+  "zinc": {
+   "tex": "roof_zinc",
+   "pitched": true,
+   "color": [
+    125,
+    140,
+    149
+   ]
+  },
+  "copper": {
+   "tex": "roof_copper",
+   "pitched": true,
+   "color": [
+    96,
+    150,
+    128
+   ]
+  },
+  "wood_shingle": {
+   "tex": "roof_wood_shingle",
+   "pitched": true,
+   "color": [
+    135,
+    118,
+    104
+   ]
+  },
+  "gravel_flat": {
+   "tex": "roof_gravel_flat",
+   "pitched": false,
+   "color": [
+    159,
+    156,
+    156
+   ]
+  },
+  "tar_flat": {
+   "tex": "roof_tar_flat",
+   "pitched": false,
+   "color": [
+    62,
+    62,
+    62
+   ]
+  },
+  "glass": {
+   "tex": "roof_glass",
+   "pitched": false,
+   "color": [
+    144,
+    170,
+    195
+   ]
+  },
+  "kawara": {
+   "tex": "roof_kawara",
+   "pitched": true,
+   "color": [
+    62,
+    71,
+    90
+   ],
+   "world": true
+  },
+  "tin_grey": {
+   "tex": "roof_tin_grey",
+   "pitched": true,
+   "color": [
+    162,
+    169,
+    173
+   ],
+   "world": true
+  },
+  "tin_rust": {
+   "tex": "roof_tin_rust",
+   "pitched": true,
+   "color": [
+    125,
+    106,
+    92
+   ],
+   "world": true
+  },
+  "tin_red": {
+   "tex": "roof_tin_red",
+   "pitched": true,
+   "color": [
+    165,
+    62,
+    55
+   ],
+   "world": true
+  },
+  "tin_green": {
+   "tex": "roof_tin_green",
+   "pitched": true,
+   "color": [
+    76,
+    116,
+    73
+   ],
+   "world": true
+  },
+  "thai_glazed": {
+   "tex": "roof_thai_glazed",
+   "pitched": true,
+   "color": [
+    197,
+    70,
+    19
+   ],
+   "world": true
+  },
+  "lead": {
+   "tex": "roof_lead",
+   "pitched": true,
+   "color": [
+    121,
+    121,
+    122
+   ],
+   "world": true
+  },
+  "asphalt_shingle": {
+   "tex": "roof_asphalt_shingle",
+   "pitched": true,
+   "color": [
+    69,
+    63,
+    58
+   ],
+   "world": true
+  },
+  "concrete_flat": {
+   "tex": "roof_concrete_flat",
+   "pitched": false,
+   "color": [
+    177,
+    172,
+    166
+   ],
+   "world": true
+  },
+  "mud_flat": {
+   "tex": "roof_mud_flat",
+   "pitched": false,
+   "color": [
+    219,
+    165,
+    105
+   ],
+   "world": true
+  }
+ },
+ "ground": {
+  "asphalt": {
+   "tex": "ground_asphalt",
+   "detail": "detail_grain"
+  },
+  "asphalt_lane": {
+   "tex": "ground_asphalt_lane",
+   "detail": "detail_grain"
+  },
+  "sidewalk": {
+   "tex": "ground_sidewalk",
+   "detail": "detail_grain"
+  },
+  "cobblestone": {
+   "tex": "ground_cobblestone",
+   "detail": "detail_stone"
+  },
+  "plaza_stone": {
+   "tex": "ground_plaza_stone",
+   "detail": "detail_stone"
+  },
+  "grass": {
+   "tex": "ground_grass",
+   "detail": "detail_grass"
+  },
+  "park_lawn": {
+   "tex": "ground_park_lawn",
+   "detail": "detail_grass"
+  },
+  "dirt": {
+   "tex": "ground_dirt",
+   "detail": "detail_grain"
+  },
+  "gravel": {
+   "tex": "ground_gravel",
+   "detail": "detail_grain"
+  },
+  "sand": {
+   "tex": "ground_sand",
+   "detail": "detail_grain"
+  },
+  "water": {
+   "tex": "ground_water",
+   "detail": null
+  },
+  "rail": {
+   "tex": "ground_rail",
+   "detail": "detail_stone"
+  }
+ },
+ "sprites": {
+  "deciduous": {
+   "tex": "tree_deciduous",
+   "heightM": 11,
+   "widthM": 11.0
+  },
+  "plane": {
+   "tex": "tree_plane",
+   "heightM": 16,
+   "widthM": 16.0
+  },
+  "conifer": {
+   "tex": "tree_conifer",
+   "heightM": 14,
+   "widthM": 7.0
+  },
+  "palm": {
+   "tex": "tree_palm",
+   "heightM": 10,
+   "widthM": 10.0
+  },
+  "bush": {
+   "tex": "bush",
+   "heightM": 1.6,
+   "widthM": 1.6
+  },
+  "hedge": {
+   "tex": "hedge",
+   "heightM": 1.4,
+   "widthM": 5.6
+  }
+ },
+ "sky": {
+  "clear_day": {
+   "file": "sky/clear_day.png",
+   "n64": {
+    "format": "ci8",
+    "w": 256,
+    "h": 64
+   },
+   "fog": [
+    180,
+    229,
+    248
+   ],
+   "horizon": [
+    194,
+    243,
+    255
+   ],
+   "zenith": [
+    14,
+    71,
+    163
+   ],
+   "sun": [
+    0.35,
+    0.8,
+    0.48
+   ],
+   "layout": "360-degree cylinder, u = azimuth (0 = north, increasing clockwise/east), v = 0 top (~+70 deg elevation) .. 1 bottom (horizon, ~-5 deg)"
+  },
+  "golden_hour": {
+   "file": "sky/golden_hour.png",
+   "n64": {
+    "format": "ci8",
+    "w": 256,
+    "h": 64
+   },
+   "fog": [
+    226,
+    150,
+    124
+   ],
+   "horizon": [
+    242,
+    155,
+    120
+   ],
+   "zenith": [
+    37,
+    88,
+    169
+   ],
+   "sun": [
+    -0.93,
+    0.25,
+    0.27
+   ],
+   "layout": "360-degree cylinder, u = azimuth (0 = north, increasing clockwise/east), v = 0 top (~+70 deg elevation) .. 1 bottom (horizon, ~-5 deg)"
+  }
+ },
+ "props": {
+  "prop_lamp_classic": {
+   "tex": "prop_lamp_classic",
+   "sizeM": [
+    0.9,
+    4.5
+   ]
+  },
+  "prop_bench": {
+   "tex": "prop_bench",
+   "sizeM": [
+    1.8,
+    0.9
+   ]
+  },
+  "prop_awning_red": {
+   "tex": "prop_awning_red",
+   "sizeM": [
+    3.0,
+    1.2
+   ]
+  },
+  "prop_awning_green": {
+   "tex": "prop_awning_green",
+   "sizeM": [
+    3.0,
+    1.2
+   ]
+  },
+  "prop_awning_blue": {
+   "tex": "prop_awning_blue",
+   "sizeM": [
+    3.0,
+    1.2
+   ]
+  },
+  "prop_sign_pharmacy": {
+   "tex": "prop_sign_pharmacy",
+   "sizeM": [
+    1.0,
+    1.0
+   ]
+  },
+  "prop_sign_hanging": {
+   "tex": "prop_sign_hanging",
+   "sizeM": [
+    1.1,
+    1.0
+   ]
+  },
+  "prop_lamp_modern": {
+   "tex": "prop_lamp_modern",
+   "sizeM": [
+    1.2,
+    8.0
+   ]
+  }
+ },
+ "markings": {
+  "mark_crosswalk": {
+   "tex": "mark_crosswalk",
+   "note": "zebra: stripe on u 0..0.5, repeat along the road"
+  },
+  "mark_lane_dashed": {
+   "tex": "mark_lane_dashed",
+   "note": "centre dash along v, 3 m dash / 3 m gap"
+  },
+  "mark_lane_solid": {
+   "tex": "mark_lane_solid",
+   "note": "solid line along v"
+  },
+  "mark_lane_double": {
+   "tex": "mark_lane_double",
+   "note": "double line along v (tint yellow for US)"
+  },
+  "mark_stop": {
+   "tex": "mark_stop",
+   "note": "full white (stop line / arrows)"
+  }
+ },
+ "notes": {
+  "formats": "PNGs are stored at exactly the n64 size and already reduced to the n64 format (CI4 = 16 colours, CI8 = 256, colours on the RGBA5551 grid, 1-bit alpha for sprites; IA4 markings = white + 1-bit alpha). The compiler can convert them 1:1 (no resampling).",
+  "facade_tiles": "one bay (u, `bay` metres) x one storey (v, `storey` / `groundStorey` metres), v=0 at the top of the storey. Upper tiles also tile vertically. Cornice strips: one bay x 0.75 m, put directly under the roof edge.",
+  "tint": "tint=true textures are near-neutral light (wall ~0.8 luminance): multiply by a colour from the style's `colors` (or the photo) in the vertex colour. tint=false textures are already coloured; their `colors` are near-white variations for per-building variety.",
+  "sprites": "trees/props: alpha=true (CI4 with one transparent palette entry, 1-bit alpha), clamp, bottom centre = ground point. sprites[*].heightM / widthM = world size.",
+  "budget_bytes": 224864
+ }
+}

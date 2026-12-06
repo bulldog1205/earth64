@@ -1,0 +1,9 @@
+out/
+node_modules/
+*.z64
+*.n64
+*.v64
+*.eep
+__pycache__/
+tests/n64/emu/nullvideo.so
+tests/harness/scriptinput.so

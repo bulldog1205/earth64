@@ -1,0 +1,14 @@
+diff --git a/src/game/save_file.c b/src/game/save_file.c
+index 85e5df1..a452f51 100644
+--- a/src/game/save_file.c
++++ b/src/game/save_file.c
+@@ -404,6 +404,9 @@ void save_file_collect_star_or_key(s16 coinScore, s16 starIndex) {
+             if (!(save_file_get_star_flags(fileIndex, courseIndex) & starFlag)) {
+                 save_file_set_star_flags(fileIndex, courseIndex, starFlag);
+             }
++            if (gCurrLevelNum == LEVEL_BOB) {
++                save_file_do_save(fileIndex); // Earth 64: there is no castle to save in
++            }
+             break;
+     }
+ }

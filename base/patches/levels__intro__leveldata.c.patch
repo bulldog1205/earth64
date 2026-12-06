@@ -1,0 +1,11 @@
+diff --git a/levels/intro/leveldata.c b/levels/intro/leveldata.c
+index cb68334..1e80591 100644
+--- a/levels/intro/leveldata.c
++++ b/levels/intro/leveldata.c
+@@ -8768,3 +8768,6 @@ const f32 intro_seg7_table_0700C880[] = {
+     0.048600f, 0.048600f, 0.012800f, 0.012800f,
+     0.012800f, 0.000000f, 0.000000f, 0.000000f,
+ };
++
++// Earth 64: the "EARTH 64" logo (base/tools/logo_model.mjs)
++#include "earth64/model/logo_model.inc.c"

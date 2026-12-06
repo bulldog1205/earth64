@@ -1,0 +1,367 @@
+{
+ "v": 1,
+ "license": "OFL.txt",
+ "note": "Noto fonts (SIL OFL 1.1), subset by tools/fonts/build_fonts.py",
+ "fonts": {
+  "latn": {
+   "file": "latn.ttf",
+   "scripts": [
+    "Latn",
+    "Grek",
+    "Cyrl",
+    "Zyyy"
+   ],
+   "bytes": 310252,
+   "glyphs": 3227,
+   "chars": 2283,
+   "source": "NotoSans-Bold.ttf"
+  },
+  "arab": {
+   "file": "arab.ttf",
+   "scripts": [
+    "Arab"
+   ],
+   "bytes": 117008,
+   "glyphs": 1384,
+   "chars": 1234,
+   "source": "NotoSansArabic-Bold.ttf"
+  },
+  "hebr": {
+   "file": "hebr.ttf",
+   "scripts": [
+    "Hebr"
+   ],
+   "bytes": 14556,
+   "glyphs": 145,
+   "chars": 141,
+   "source": "NotoSansHebrew-Bold.ttf"
+  },
+  "deva": {
+   "file": "deva.ttf",
+   "scripts": [
+    "Deva"
+   ],
+   "bytes": 162636,
+   "glyphs": 771,
+   "chars": 235,
+   "source": "NotoSansDevanagari-Bold.ttf"
+  },
+  "beng": {
+   "file": "beng.ttf",
+   "scripts": [
+    "Beng"
+   ],
+   "bytes": 85748,
+   "glyphs": 387,
+   "chars": 105,
+   "source": "NotoSansBengali-Bold.ttf"
+  },
+  "guru": {
+   "file": "guru.ttf",
+   "scripts": [
+    "Guru"
+   ],
+   "bytes": 24676,
+   "glyphs": 205,
+   "chars": 116,
+   "source": "NotoSansGurmukhi-Bold.ttf"
+  },
+  "gujr": {
+   "file": "gujr.ttf",
+   "scripts": [
+    "Gujr"
+   ],
+   "bytes": 122196,
+   "glyphs": 729,
+   "chars": 97,
+   "source": "NotoSansGujarati-Bold.ttf"
+  },
+  "orya": {
+   "file": "orya.ttf",
+   "scripts": [
+    "Orya"
+   ],
+   "bytes": 107928,
+   "glyphs": 537,
+   "chars": 127,
+   "source": "NotoSansOriya-Bold.ttf"
+  },
+  "taml": {
+   "file": "taml.ttf",
+   "scripts": [
+    "Taml"
+   ],
+   "bytes": 38164,
+   "glyphs": 209,
+   "chars": 108,
+   "source": "NotoSansTamil-Bold.ttf"
+  },
+  "telu": {
+   "file": "telu.ttf",
+   "scripts": [
+    "Telu"
+   ],
+   "bytes": 124620,
+   "glyphs": 761,
+   "chars": 136,
+   "source": "NotoSansTelugu-Bold.ttf"
+  },
+  "knda": {
+   "file": "knda.ttf",
+   "scripts": [
+    "Knda"
+   ],
+   "bytes": 104868,
+   "glyphs": 451,
+   "chars": 127,
+   "source": "NotoSansKannada-Bold.ttf"
+  },
+  "mlym": {
+   "file": "mlym.ttf",
+   "scripts": [
+    "Mlym"
+   ],
+   "bytes": 63836,
+   "glyphs": 305,
+   "chars": 154,
+   "source": "NotoSansMalayalam-Bold.ttf"
+  },
+  "sinh": {
+   "file": "sinh.ttf",
+   "scripts": [
+    "Sinh"
+   ],
+   "bytes": 76064,
+   "glyphs": 297,
+   "chars": 145,
+   "source": "NotoSansSinhala-Bold.ttf"
+  },
+  "thai": {
+   "file": "thai.ttf",
+   "scripts": [
+    "Thai"
+   ],
+   "bytes": 17884,
+   "glyphs": 126,
+   "chars": 94,
+   "source": "NotoSansThai-Bold.ttf"
+  },
+  "laoo": {
+   "file": "laoo.ttf",
+   "scripts": [
+    "Laoo"
+   ],
+   "bytes": 19304,
+   "glyphs": 130,
+   "chars": 89,
+   "source": "NotoSansLao-Bold.ttf"
+  },
+  "khmr": {
+   "file": "khmr.ttf",
+   "scripts": [
+    "Khmr"
+   ],
+   "bytes": 62548,
+   "glyphs": 352,
+   "chars": 164,
+   "source": "NotoSansKhmer-Bold.ttf"
+  },
+  "mymr": {
+   "file": "mymr.ttf",
+   "scripts": [
+    "Mymr"
+   ],
+   "bytes": 119416,
+   "glyphs": 548,
+   "chars": 230,
+   "source": "NotoSansMyanmar-Bold.ttf"
+  },
+  "geor": {
+   "file": "geor.ttf",
+   "scripts": [
+    "Geor"
+   ],
+   "bytes": 29872,
+   "glyphs": 178,
+   "chars": 177,
+   "source": "NotoSansGeorgian-Bold.ttf"
+  },
+  "armn": {
+   "file": "armn.ttf",
+   "scripts": [
+    "Armn"
+   ],
+   "bytes": 16264,
+   "glyphs": 102,
+   "chars": 99,
+   "source": "NotoSansArmenian-Bold.ttf"
+  },
+  "ethi": {
+   "file": "ethi.ttf",
+   "scripts": [
+    "Ethi"
+   ],
+   "bytes": 251680,
+   "glyphs": 559,
+   "chars": 498,
+   "source": "NotoSansEthiopic-Bold.ttf"
+  },
+  "thaa": {
+   "file": "thaa.ttf",
+   "scripts": [
+    "Thaa"
+   ],
+   "bytes": 10332,
+   "glyphs": 81,
+   "chars": 78,
+   "source": "NotoSansThaana-Bold.ttf"
+  },
+  "tfng": {
+   "file": "tfng.ttf",
+   "scripts": [
+    "Tfng"
+   ],
+   "bytes": 26224,
+   "glyphs": 145,
+   "chars": 61,
+   "source": "NotoSansTifinagh-Regular.ttf"
+  },
+  "mong": {
+   "file": "mong.ttf",
+   "scripts": [
+    "Mong"
+   ],
+   "bytes": 221180,
+   "glyphs": 1544,
+   "chars": 175,
+   "source": "NotoSansMongolian-Regular.ttf"
+  },
+  "tibt": {
+   "file": "tibt.ttf",
+   "scripts": [
+    "Tibt"
+   ],
+   "bytes": 582200,
+   "glyphs": 1887,
+   "chars": 215,
+   "source": "NotoSerifTibetan-Bold.ttf"
+  },
+  "cans": {
+   "file": "cans.ttf",
+   "scripts": [
+    "Cans"
+   ],
+   "bytes": 85672,
+   "glyphs": 745,
+   "chars": 728,
+   "source": "NotoSansCanadianAboriginal-Bold.ttf"
+  },
+  "cher": {
+   "file": "cher.ttf",
+   "scripts": [
+    "Cher"
+   ],
+   "bytes": 68804,
+   "glyphs": 261,
+   "chars": 174,
+   "source": "NotoSansCherokee-Bold.ttf"
+  },
+  "jpan": {
+   "file": "jpan.e64g",
+   "scripts": [
+    "Hira",
+    "Kana",
+    "Hani",
+    "Jpan"
+   ],
+   "bytes": 852772,
+   "glyphs": 7374,
+   "pack": true,
+   "source": "NotoSansCJK-Bold.ttc#0"
+  },
+  "hans": {
+   "file": "hans.e64g",
+   "scripts": [
+    "Hani",
+    "Hans"
+   ],
+   "bytes": 897143,
+   "glyphs": 7933,
+   "pack": true,
+   "source": "NotoSansCJK-Bold.ttc#2"
+  },
+  "hant": {
+   "file": "hant.e64g",
+   "scripts": [
+    "Hani",
+    "Hant"
+   ],
+   "bytes": 782214,
+   "glyphs": 6364,
+   "pack": true,
+   "source": "NotoSansCJK-Bold.ttc#3"
+  },
+  "kore": {
+   "file": "kore.e64g",
+   "scripts": [
+    "Hang",
+    "Kore"
+   ],
+   "bytes": 178190,
+   "glyphs": 3642,
+   "pack": true,
+   "source": "NotoSansCJK-Bold.ttc#1"
+  },
+  "nkoo": {
+   "file": "nkoo.ttf",
+   "scripts": [
+    "Nkoo"
+   ],
+   "bytes": 20936,
+   "glyphs": 178,
+   "chars": 73,
+   "source": "NotoSansNKo-Regular.ttf"
+  },
+  "mtei": {
+   "file": "mtei.ttf",
+   "scripts": [
+    "Mtei"
+   ],
+   "bytes": 15008,
+   "glyphs": 87,
+   "chars": 82,
+   "source": "NotoSansMeeteiMayek-Bold.ttf"
+  },
+  "bali": {
+   "file": "bali.ttf",
+   "scripts": [
+    "Bali"
+   ],
+   "bytes": 86900,
+   "glyphs": 351,
+   "chars": 130,
+   "source": "NotoSansBalinese-Bold.ttf"
+  },
+  "java": {
+   "file": "java.ttf",
+   "scripts": [
+    "Java"
+   ],
+   "bytes": 106620,
+   "glyphs": 397,
+   "chars": 96,
+   "source": "NotoSansJavanese-Bold.ttf"
+  },
+  "sund": {
+   "file": "sund.ttf",
+   "scripts": [
+    "Sund"
+   ],
+   "bytes": 9980,
+   "glyphs": 85,
+   "chars": 78,
+   "source": "NotoSansSundanese-Bold.ttf"
+  }
+ },
+ "totalBytes": 5813695
+}

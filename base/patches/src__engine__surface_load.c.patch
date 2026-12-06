@@ -1,0 +1,185 @@
+diff --git a/src/engine/surface_load.c b/src/engine/surface_load.c
+index 8437bf0..dfef0c3 100644
+--- a/src/engine/surface_load.c
++++ b/src/engine/surface_load.c
+@@ -31,7 +31,8 @@ struct Surface *sSurfacePool;
+ /**
+  * The size of the surface pool (2300).
+  */
+-s16 sSurfacePoolSize;
++s32 sSurfacePoolSize; // (Earth 64: s32, big levels)
++static s32 sSurfaceNodePoolSize;
+ 
+ u8 unused8038EEA8[0x30];
+ 
+@@ -39,7 +40,11 @@ u8 unused8038EEA8[0x30];
+  * Allocate the part of the surface node pool to contain a surface node.
+  */
+ static struct SurfaceNode *alloc_surface_node(void) {
+-    struct SurfaceNode *node = &sSurfaceNodePool[gSurfaceNodesAllocated];
++    struct SurfaceNode *node;
++    if (gSurfaceNodesAllocated >= sSurfaceNodePoolSize) {
++        return NULL; // Earth 64: full -- the surface goes into fewer cells instead of past the pool
++    }
++    node = &sSurfaceNodePool[gSurfaceNodesAllocated];
+     gSurfaceNodesAllocated++;
+ 
+     node->next = NULL;
+@@ -56,8 +61,11 @@ static struct SurfaceNode *alloc_surface_node(void) {
+  * initialize the surface.
+  */
+ static struct Surface *alloc_surface(void) {
+-
+-    struct Surface *surface = &sSurfacePool[gSurfacesAllocated];
++    struct Surface *surface;
++    if (gSurfacesAllocated >= sSurfacePoolSize) {
++        return NULL; // Earth 64: full -- the triangle is left out instead of overrunning the pool
++    }
++    surface = &sSurfacePool[gSurfacesAllocated];
+     gSurfacesAllocated++;
+ 
+     if (gSurfacesAllocated >= sSurfacePoolSize) {
+@@ -110,6 +118,10 @@ static void add_surface_to_cell(s16 dynamic, s16 cellX, s16 cellZ, struct Surfac
+     s16 sortDir;
+     s16 listIndex;
+ 
++    if (newNode == NULL) {
++        return;
++    }
++
+     if (surface->normal.y > 0.01) {
+         listIndex = SPATIAL_PARTITION_FLOORS;
+         sortDir = 1; // highest to lowest, then insertion order
+@@ -141,17 +153,10 @@ static void add_surface_to_cell(s16 dynamic, s16 cellX, s16 cellZ, struct Surfac
+         list = &gStaticSurfacePartition[cellZ][cellX][listIndex];
+     }
+ 
+-    // Loop until we find the appropriate place for the surface in the list.
+-    while (list->next != NULL) {
+-        priority = list->next->surface->vertex1[1] * sortDir;
+-
+-        if (surfacePriority > priority) {
+-            break;
+-        }
+-
+-        list = list->next;
+-    }
+-
++    // Earth 64: no sorting (find_floor/find_ceil look at every surface in the cell for the
++    // highest floor / lowest ceiling), so loading a big level stays fast
++    (void) priority;
++    (void) surfacePriority;
+     newNode->next = list->next;
+     list->next = newNode;
+ }
+@@ -191,7 +196,7 @@ static s16 max_3(TerrainData a0, TerrainData a1, TerrainData a2) {
+  * time). This function determines the lower cell for a given x/z position.
+  * @param coord The coordinate to test
+  */
+-static s16 lower_cell_index(TerrainData coord) {
++static s16 lower_cell_index(s32 coord) { // (Earth 64: s32, +-16384 overflows s16)
+     s16 index;
+ 
+     // Move from range [-0x2000, 0x2000) to [0, 0x4000)
+@@ -223,7 +228,7 @@ static s16 lower_cell_index(TerrainData coord) {
+  * time). This function determines the upper cell for a given x/z position.
+  * @param coord The coordinate to test
+  */
+-static s16 upper_cell_index(TerrainData coord) {
++static s16 upper_cell_index(s32 coord) {
+     s16 index;
+ 
+     // Move from range [-0x2000, 0x2000) to [0, 0x4000)
+@@ -301,7 +306,7 @@ static struct Surface *read_surface_data(TerrainData *vertexData, TerrainData **
+     s32 maxY, minY;
+     f32 nx, ny, nz;
+     f32 mag;
+-    TerrainData offset1, offset2, offset3;
++    s32 offset1, offset2, offset3; // (Earth 64: more than 10922 vertices in a list)
+ 
+     offset1 = 3 * (*vertexIndices)[0];
+     offset2 = 3 * (*vertexIndices)[1];
+@@ -352,6 +357,9 @@ static struct Surface *read_surface_data(TerrainData *vertexData, TerrainData **
+     nz *= mag;
+ 
+     surface = alloc_surface();
++    if (surface == NULL) {
++        return NULL;
++    }
+ 
+     surface->vertex1[0] = x1;
+     surface->vertex2[0] = x2;
+@@ -515,12 +523,70 @@ static void load_environmental_regions(TerrainData **data) {
+     }
+ }
+ 
++static s32 surface_has_force(TerrainData surfaceType);
++static s16 min_3(TerrainData a0, TerrainData a1, TerrainData a2);
++static s16 max_3(TerrainData a0, TerrainData a1, TerrainData a2);
++
++/**
++ * Earth 64: how many surfaces an area's collision makes, and how many cell nodes they take.
++ */
++static void count_area_terrain(TerrainData *data, s32 *surfaces, s32 *nodes) {
++    TerrainData *vertexData = NULL;
++    TerrainData type;
++    s32 i, n, hasForce;
++
++    while (TRUE) {
++        type = *data++;
++        if (type == TERRAIN_LOAD_VERTICES) {
++            n = *data++;
++            vertexData = data;
++            data += 3 * n;
++        } else if (type == TERRAIN_LOAD_CONTINUE) {
++            continue;
++        } else if (TERRAIN_LOAD_IS_SURFACE_TYPE_LOW(type) || TERRAIN_LOAD_IS_SURFACE_TYPE_HIGH(type)) {
++            n = *data++;
++            hasForce = surface_has_force(type);
++            for (i = 0; i < n; i++) {
++                TerrainData *a = vertexData + 3 * data[0];
++                TerrainData *b = vertexData + 3 * data[1];
++                TerrainData *c = vertexData + 3 * data[2];
++                *surfaces += 1;
++                *nodes += (upper_cell_index(max_3(a[0], b[0], c[0])) - lower_cell_index(min_3(a[0], b[0], c[0])) + 1)
++                          * (upper_cell_index(max_3(a[2], b[2], c[2])) - lower_cell_index(min_3(a[2], b[2], c[2])) + 1);
++                data += 3 + hasForce;
++            }
++        } else {
++            break; // (the end, special objects, environment boxes)
++        }
++    }
++}
++
+ /**
+- * Allocate some of the main pool for surfaces (2300 surf) and for surface nodes (7000 nodes).
++ * Allocate some of the main pool for surfaces and for surface nodes: as many as the level's
++ * collision needs (Earth 64; vanilla: 2300 surfaces, 7000 nodes), plus room for the objects'.
+  */
+ void alloc_surface_pools(void) {
+-    sSurfacePoolSize = 2300;
+-    sSurfaceNodePool = main_pool_alloc(7000 * sizeof(struct SurfaceNode), MEMORY_POOL_LEFT);
++    s32 i, surfaces, nodes, maxSurfaces = 0, maxNodes = 0, avail, need;
++
++    for (i = 0; i < 8; i++) {
++        if (gAreaData[i].terrainData != NULL) {
++            surfaces = nodes = 0;
++            count_area_terrain(gAreaData[i].terrainData, &surfaces, &nodes);
++            if (surfaces > maxSurfaces) maxSurfaces = surfaces;
++            if (nodes > maxNodes) maxNodes = nodes;
++        }
++    }
++    sSurfacePoolSize = maxSurfaces + 1000;
++    if (sSurfacePoolSize < 2300) sSurfacePoolSize = 2300;
++    sSurfaceNodePoolSize = maxNodes + 7000;
++    // (never more than the pool has left: a level too big loses triangles instead of crashing)
++    avail = (s32) main_pool_available() - 0x10000;
++    need = sSurfaceNodePoolSize * (s32) sizeof(struct SurfaceNode) + sSurfacePoolSize * (s32) sizeof(struct Surface);
++    if (need > avail && avail > 0) {
++        sSurfaceNodePoolSize = (s32) ((f32) sSurfaceNodePoolSize * avail / need);
++        sSurfacePoolSize = (s32) ((f32) sSurfacePoolSize * avail / need);
++    }
++    sSurfaceNodePool = main_pool_alloc(sSurfaceNodePoolSize * sizeof(struct SurfaceNode), MEMORY_POOL_LEFT);
+     sSurfacePool = main_pool_alloc(sSurfacePoolSize * sizeof(struct Surface), MEMORY_POOL_LEFT);
+ 
+     gCCMEnteredSlide = 0;

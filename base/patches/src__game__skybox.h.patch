@@ -1,0 +1,9 @@
+--- a/src/game/skybox.h
++++ b/src/game/skybox.h
+@@ -8,4 +8,6 @@
+                                  f32 posX, f32 posY, f32 posZ,
+                                  f32 focX, f32 focY, f32 focZ);
+ 
++extern const u8 *const *gSkyboxOverride; // Earth 64
++
+ #endif // SKYBOX_H

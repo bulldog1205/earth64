@@ -1,0 +1,44 @@
+diff --git a/src/game/level_update.c b/src/game/level_update.c
+index a6186c3..3e4e4b5 100644
+--- a/src/game/level_update.c
++++ b/src/game/level_update.c
+@@ -615,7 +615,8 @@ s16 music_changed_through_warp(s16 arg) {
+ void initiate_warp(s16 destLevel, s16 destArea, s16 destWarpNode, s32 arg3) {
+     if (destWarpNode >= WARP_NODE_CREDITS_MIN) {
+         sWarpDest.type = WARP_TYPE_CHANGE_LEVEL;
+-    } else if (destLevel != gCurrLevelNum) {
++    } else if (destLevel != gCurrLevelNum || destLevel == LEVEL_BOB) {
++        // (Earth 64: a star, a death or the pause menu's exit reload the map from the spawn)
+         sWarpDest.type = WARP_TYPE_CHANGE_LEVEL;
+     } else if (destArea != gCurrentArea->index) {
+         sWarpDest.type = WARP_TYPE_CHANGE_AREA;
+@@ -1019,7 +1020,7 @@ s32 play_mode_paused(void) {
+         if (gDebugLevelSelect) {
+             fade_into_special_warp(-9, 1);
+         } else {
+-            initiate_warp(LEVEL_CASTLE, 1, 0x1F, 0);
++            initiate_warp(LEVEL_BOB, 1, 0x0A, 0); // (Earth 64: back to the map's spawn)
+             fade_into_special_warp(0, 0);
+             gSavedCourseNum = COURSE_NONE;
+         }
+@@ -1182,8 +1183,8 @@ s32 init_level(void) {
+                 set_mario_action(gMarioState, ACT_IDLE, 0);
+             } else if (!gDebugLevelSelect) {
+                 if (gMarioState->action != ACT_UNINITIALIZED) {
+-                    if (save_file_exists(gCurrSaveFileNum - 1)) {
+-                        set_mario_action(gMarioState, ACT_IDLE, 0);
++                    if (save_file_exists(gCurrSaveFileNum - 1) || gCurrLevelNum == LEVEL_BOB) {
++                        set_mario_action(gMarioState, ACT_IDLE, 0); // (Earth 64: no intro)
+                     } else {
+                         set_mario_action(gMarioState, ACT_INTRO_CUTSCENE, 0);
+                         val4 = TRUE;
+@@ -1295,7 +1296,8 @@ s32 lvl_set_current_level(UNUSED s16 arg0, s32 levelNum) {
+         disable_warp_checkpoint();
+     }
+ 
+-    if (gCurrCourseNum > COURSE_STAGES_MAX || warpCheckpointActive) {
++    if (gCurrCourseNum > COURSE_STAGES_MAX || warpCheckpointActive || gCurrLevelNum == LEVEL_BOB) {
++        gCurrActNum = 1; // Earth 64: no act select for the map
+         return 0;
+     }
+ 

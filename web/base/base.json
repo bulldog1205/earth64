@@ -1,0 +1,86 @@
+{
+  "version": "fedb77bb2002",
+  "name": "Earth 64 base ROM",
+  "sourceRom": {
+    "name": "Super Mario 64 (USA)",
+    "size": 8388608,
+    "sha1": "9bef1128717f958171a4afac3ed78ee2bb4e86ce"
+  },
+  "baseRomSize": 16777216,
+  "baseRomSha1": "3d91402cc3075e3e041969db165a31a51948ae34",
+  "BLOB_ROM": 16777216,
+  "blobSegment": 14,
+  "blobVersion": 3,
+  "blobVersions": [
+    1,
+    2,
+    3
+  ],
+  "pageSegment": 13,
+  "ramBudget": 4650000,
+  "ramBudgetRule": "Blob version 2 streams: the chunks' display lists, vertices and own textures live in ROM pages that the base loads into its page cache when they are drawn. What must fit in RAM: totalSize (the blob's RAM part: header, tables, collision data, objects, shared textures, sky) + 48 * surfaceCount + 8 * cellNodes + minPageCache <= ramBudget (cellNodes: per collision triangle, the number of 1024-unit cells its x and z ranges touch, widened by 50 units, as surface_load.c counts them). Everything left of the main pool after the level has loaded becomes the page cache (gE64.cacheSize); a page must not be bigger than it.",
+  "maxSurfaces": 60000,
+  "maxCollisionVerticesPerList": 32767,
+  "maxObjects": 200,
+  "maxRedCoins": 8,
+  "maxWaterBoxes": 40,
+  "levelHalfExtentMax": 16000,
+  "frustum": {
+    "fovDeg": 45,
+    "near": 100,
+    "far": 32000
+  },
+  "chunkLayers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "carModelBytes": 21088,
+  "carPaintBytes": 14336,
+  "minPageCache": 1048576,
+  "maxRomSize": 67108864,
+  "maxPageSize": 262144,
+  "crcCic": 6102,
+  "crcRegion": [
+    4096,
+    1052672
+  ],
+  "patchSize": 3306429,
+  "patchCrc32": 558161692,
+  "toolchain": {
+    "gcc": {
+      "version": "mips64-elf-gcc (GCC) 16.2.0",
+      "sha256": "69b0982faffa31a1ec38a881048427cd9b011cd23f3356050a393d588419dfff"
+    },
+    "cc1": {
+      "version": "16.2.0",
+      "sha256": "0e484dd35a86b114f200eea1dd7eb73c3ec4f7c653938558516a82f416f10e1f"
+    },
+    "as": {
+      "version": "GNU assembler (GNU Binutils) 2.45",
+      "sha256": "bf7ac89bc4e865259a46b0ee9add7cc740f7953ceaf2b8cab8d22a5ab3e05369"
+    },
+    "ld": {
+      "version": "GNU ld (GNU Binutils) 2.45",
+      "sha256": "e6d0739b5b1356eb3894f0af9035b107dd7b04f66d6a1f39b6322b2f0b9b24ef"
+    },
+    "objcopy": {
+      "version": "GNU objcopy (GNU Binutils) 2.45",
+      "sha256": "b82320bd78b2d284a5fef623e2f5bfeb4e20e73fead5fedd22f0d23f40feb5ac"
+    },
+    "hostCpp": "cpp (GCC) 16.2.1 20260810",
+    "python": "Python 3.14.7"
+  },
+  "symbols": {
+    "gE64": 2149536528,
+    "gE64Car": 2149536200,
+    "gMarioStates": 2149379984,
+    "gCurrLevelNum": 2149292628,
+    "sSurfacePoolSize": 2149658136
+  }
+}

@@ -1,0 +1,1496 @@
+{
+ "note": "The world suite (docs/WORLD.md). size = side in metres around lat/lon; fixture = an existing scene (regression); quick = in the quick tier (tests/world/run.sh --tier quick). water = a place with rivers / canals / streams in it (the water sheets, out/look/water). landmarks = the landmark models (web/assets/landmarks) the place must contain (the landmarks step).",
+ "places": [
+  {
+   "id": "tokyo_shinjuku",
+   "quick": true,
+   "name": "Tokyo, Nishi-Shinjuku",
+   "lat": 35.6938,
+   "lon": 139.693,
+   "size": 300
+  },
+  {
+   "id": "kyoto_gion",
+   "name": "Kyoto, Gion",
+   "lat": 35.0037,
+   "lon": 135.7788,
+   "size": 300
+  },
+  {
+   "id": "shanghai_lujiazui",
+   "name": "Shanghai, Lujiazui",
+   "lat": 31.2397,
+   "lon": 121.4998,
+   "size": 300
+  },
+  {
+   "id": "hongkong_mongkok",
+   "name": "Hong Kong, Mong Kok",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "size": 300
+  },
+  {
+   "id": "seoul_apartments",
+   "name": "Seoul apartments",
+   "lat": 37.504,
+   "lon": 127.05,
+   "size": 300
+  },
+  {
+   "id": "singapore_tiongbahru",
+   "name": "Singapore, Tiong Bahru",
+   "lat": 1.2847,
+   "lon": 103.827,
+   "size": 300
+  },
+  {
+   "id": "bangkok_oldtown",
+   "name": "Bangkok, Rattanakosin",
+   "lat": 13.7563,
+   "lon": 100.5018,
+   "size": 300
+  },
+  {
+   "id": "mumbai_colaba",
+   "name": "Mumbai, Colaba",
+   "lat": 18.9212,
+   "lon": 72.8318,
+   "size": 300
+  },
+  {
+   "id": "dubai_marina",
+   "name": "Dubai Marina",
+   "lat": 25.0805,
+   "lon": 55.1403,
+   "size": 300
+  },
+  {
+   "id": "cairo_downtown",
+   "name": "Cairo downtown",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "size": 300
+  },
+  {
+   "id": "marrakech_medina",
+   "name": "Marrakech medina",
+   "lat": 31.6258,
+   "lon": -7.9891,
+   "size": 300
+  },
+  {
+   "id": "lagos_island",
+   "name": "Lagos Island",
+   "lat": 6.4541,
+   "lon": 3.3947,
+   "size": 300
+  },
+  {
+   "id": "nairobi_kibera",
+   "name": "Nairobi, Kibera",
+   "lat": -1.3133,
+   "lon": 36.7876,
+   "size": 300
+  },
+  {
+   "id": "capetown_bokaap",
+   "name": "Cape Town, Bo-Kaap",
+   "lat": -33.9208,
+   "lon": 18.4167,
+   "size": 300
+  },
+  {
+   "id": "moscow_microrayon",
+   "name": "Moscow microrayon",
+   "lat": 55.6566,
+   "lon": 37.49,
+   "size": 300
+  },
+  {
+   "id": "istanbul_sultanahmet",
+   "name": "Istanbul, Sultanahmet",
+   "lat": 41.0054,
+   "lon": 28.9768,
+   "size": 300,
+   "landmarks": [
+    "blue_mosque"
+   ]
+  },
+  {
+   "id": "telaviv_carmel",
+   "name": "Tel Aviv, Carmel Market",
+   "lat": 32.0683,
+   "lon": 34.7686,
+   "size": 300
+  },
+  {
+   "id": "reykjavik",
+   "name": "Reykjavik",
+   "lat": 64.1466,
+   "lon": -21.9426,
+   "size": 300
+  },
+  {
+   "id": "bergen_bryggen",
+   "name": "Bergen, Bryggen",
+   "lat": 60.3975,
+   "lon": 5.3244,
+   "size": 300,
+   "landmarks": [
+    "bryggen"
+   ]
+  },
+  {
+   "id": "amsterdam_canals",
+   "quick": true,
+   "name": "Amsterdam canals",
+   "lat": 52.3731,
+   "lon": 4.8922,
+   "size": 300
+  },
+  {
+   "id": "phoenix_suburb",
+   "name": "Phoenix suburb",
+   "lat": 33.49,
+   "lon": -112.07,
+   "size": 300
+  },
+  {
+   "id": "chicago_loop",
+   "name": "Chicago Loop",
+   "lat": 41.881,
+   "lon": -87.6297,
+   "size": 300
+  },
+  {
+   "id": "iowa_farm",
+   "quick": true,
+   "name": "Iowa farmland",
+   "lat": 42.03,
+   "lon": -93.62,
+   "size": 300
+  },
+  {
+   "id": "mexicocity_roma",
+   "name": "Mexico City, Roma",
+   "lat": 19.418,
+   "lon": -99.16,
+   "size": 300
+  },
+  {
+   "id": "rio_copacabana",
+   "name": "Rio, Copacabana",
+   "lat": -22.9711,
+   "lon": -43.1822,
+   "size": 300
+  },
+  {
+   "id": "rio_rocinha",
+   "quick": true,
+   "name": "Rio, Rocinha",
+   "lat": -22.9881,
+   "lon": -43.248,
+   "size": 300
+  },
+  {
+   "id": "buenosaires",
+   "name": "Buenos Aires",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "size": 300,
+   "landmarks": [
+    "obelisco_buenos_aires"
+   ]
+  },
+  {
+   "id": "lima_miraflores",
+   "name": "Lima, Miraflores",
+   "lat": -12.1211,
+   "lon": -77.03,
+   "size": 300
+  },
+  {
+   "id": "sydney_opera",
+   "quick": true,
+   "name": "Sydney Opera House",
+   "lat": -33.8568,
+   "lon": 151.2153,
+   "size": 300,
+   "landmarks": [
+    "sydney_opera_house"
+   ]
+  },
+  {
+   "id": "zermatt",
+   "quick": true,
+   "name": "Zermatt",
+   "lat": 46.0207,
+   "lon": 7.7491,
+   "size": 300
+  },
+  {
+   "id": "siwa_oasis",
+   "name": "Siwa oasis",
+   "lat": 29.2032,
+   "lon": 25.5195,
+   "size": 300
+  },
+  {
+   "id": "leticia_amazon",
+   "name": "Leticia",
+   "lat": -4.215,
+   "lon": -69.9406,
+   "size": 300
+  },
+  {
+   "id": "longyearbyen",
+   "name": "Longyearbyen",
+   "lat": 78.2232,
+   "lon": 15.6267,
+   "size": 300
+  },
+  {
+   "id": "male_maldives",
+   "name": "Male",
+   "lat": 4.1755,
+   "lon": 73.5093,
+   "size": 300
+  },
+  {
+   "id": "grand_canyon",
+   "quick": true,
+   "name": "Grand Canyon",
+   "lat": 36.057,
+   "lon": -112.14,
+   "size": 300
+  },
+  {
+   "id": "open_ocean",
+   "quick": true,
+   "name": "Pacific Ocean",
+   "lat": 0.0,
+   "lon": -150.0,
+   "size": 300
+  },
+  {
+   "id": "amsterdam_grachten",
+   "name": "Amsterdam, Herengracht",
+   "lat": 52.3668,
+   "lon": 4.8868,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "paris_seine",
+   "name": "Paris, Pont Neuf",
+   "lat": 48.8572,
+   "lon": 2.341,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "bangkok_river",
+   "name": "Bangkok, Chao Phraya",
+   "lat": 13.7458,
+   "lon": 100.4915,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "leticia_river",
+   "name": "Leticia, Amazon shore",
+   "lat": -4.219,
+   "lon": -69.9475,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "grand_canyon_river",
+   "name": "Grand Canyon, Phantom Ranch",
+   "lat": 36.1,
+   "lon": -112.0925,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "lauterbrunnen",
+   "name": "Lauterbrunnen, Staubbach",
+   "lat": 46.5933,
+   "lon": 7.9062,
+   "size": 300,
+   "water": true
+  },
+  {
+   "id": "stephansplatz",
+   "quick": true,
+   "fixture": true,
+   "scene": "out/scenes/stephansplatz",
+   "landmarks": [
+    "stephansdom"
+   ]
+  },
+  {
+   "id": "paris_opera",
+   "fixture": true,
+   "scene": "out/scenes/paris_opera",
+   "landmarks": [
+    "palais_garnier"
+   ]
+  },
+  {
+   "id": "manhattan_midtown",
+   "quick": true,
+   "fixture": true,
+   "scene": "out/scenes/manhattan_midtown"
+  },
+  {
+   "id": "hamburg_speicherstadt",
+   "fixture": true,
+   "scene": "out/scenes/hamburg_speicherstadt"
+  },
+  {
+   "id": "rome_tiles",
+   "fixture": true,
+   "scene": "out/scenes/rome_tiles"
+  },
+  {
+   "id": "hallstatt",
+   "quick": true,
+   "fixture": true,
+   "scene": "out/scenes/hallstatt"
+  },
+  {
+   "id": "mumbai_gateway",
+   "name": "Mumbai, Gateway of India",
+   "lat": 18.9218,
+   "lon": 72.8338,
+   "size": 300,
+   "landmarks": [
+    "gateway_of_india"
+   ]
+  },
+  {
+   "id": "istanbul_ayasofya",
+   "name": "Istanbul, Hagia Sophia",
+   "lat": 41.0083,
+   "lon": 28.9797,
+   "size": 300,
+   "landmarks": [
+    "hagia_sophia"
+   ]
+  },
+  {
+   "id": "paris_eiffel",
+   "name": "Paris, Eiffel Tower",
+   "lat": 48.8583,
+   "lon": 2.2945,
+   "size": 400,
+   "landmarks": [
+    "eiffel_tower"
+   ]
+  },
+  {
+   "id": "agra_taj",
+   "name": "Agra, Taj Mahal",
+   "lat": 27.1751,
+   "lon": 78.0421,
+   "size": 300,
+   "landmarks": [
+    "taj_mahal"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "kl_petronas",
+   "name": "Kuala Lumpur, Petronas Towers",
+   "lat": 3.1579,
+   "lon": 101.7118,
+   "size": 600,
+   "landmarks": [
+    "petronas_towers"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "tokyo_tower",
+   "name": "Tokyo, Tokyo Tower",
+   "lat": 35.65859,
+   "lon": 139.74545,
+   "size": 460,
+   "landmarks": [
+    "tokyo_tower"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "taipei_101",
+   "name": "Taipei, Taipei 101",
+   "lat": 25.0337,
+   "lon": 121.5648,
+   "size": 660,
+   "landmarks": [
+    "taipei_101"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "singapore_mbs",
+   "name": "Singapore, Marina Bay Sands",
+   "lat": 1.2834,
+   "lon": 103.8605,
+   "size": 420,
+   "landmarks": [
+    "marina_bay_sands"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "petra",
+   "name": "Petra, Al-Khazneh",
+   "lat": 30.32206,
+   "lon": 35.45145,
+   "size": 300,
+   "landmarks": [
+    "petra_treasury"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "jerusalem_dome",
+   "name": "Jerusalem, Dome of the Rock",
+   "lat": 31.778,
+   "lon": 35.2353,
+   "size": 300,
+   "landmarks": [
+    "dome_of_the_rock"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "beijing_taihedian",
+   "name": "Beijing, Forbidden City (Taihedian)",
+   "lat": 39.91626,
+   "lon": 116.3908,
+   "size": 360,
+   "landmarks": [
+    "forbidden_city"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "dubai_burj",
+   "name": "Dubai, Burj Khalifa",
+   "lat": 25.1972,
+   "lon": 55.2742,
+   "size": 800,
+   "landmarks": [
+    "burj_khalifa"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "bangkok_watphrakaew",
+   "name": "Bangkok, Wat Phra Kaew",
+   "lat": 13.7515,
+   "lon": 100.4927,
+   "size": 300,
+   "landmarks": [
+    "grand_palace_bangkok"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "angkor",
+   "name": "Angkor Wat",
+   "lat": 13.41245,
+   "lon": 103.8668,
+   "size": 420,
+   "landmarks": [
+    "angkor_wat"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "badaling",
+   "name": "Badaling Great Wall",
+   "lat": 40.355908,
+   "lon": 116.008611,
+   "size": 500,
+   "landmarks": [
+    "great_wall_badaling"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "delhi_qutub",
+   "name": "Delhi, Qutub Minar",
+   "lat": 28.52442,
+   "lon": 77.18545,
+   "size": 300,
+   "landmarks": [
+    "qutub_minar"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "amritsar_golden",
+   "name": "Amritsar, Golden Temple",
+   "lat": 31.62,
+   "lon": 74.8762,
+   "size": 300,
+   "landmarks": [
+    "golden_temple"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "himeji",
+   "name": "Himeji Castle",
+   "lat": 34.83933,
+   "lon": 134.69402,
+   "size": 300,
+   "landmarks": [
+    "himeji_castle"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "kyoto_kinkakuji",
+   "name": "Kyoto, Kinkaku-ji",
+   "lat": 35.03952,
+   "lon": 135.72845,
+   "size": 300,
+   "landmarks": [
+    "kinkakuji"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "miyajima_torii",
+   "name": "Miyajima, Itsukushima Torii",
+   "lat": 34.2973,
+   "lon": 132.3185,
+   "size": 300,
+   "landmarks": [
+    "itsukushima_torii"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "shanghai_pearl",
+   "name": "Shanghai, Oriental Pearl Tower",
+   "lat": 31.24189,
+   "lon": 121.49525,
+   "size": 600,
+   "landmarks": [
+    "oriental_pearl_tower"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "shanghai_tower",
+   "name": "Shanghai Tower",
+   "lat": 31.23562,
+   "lon": 121.50127,
+   "size": 800,
+   "landmarks": [
+    "shanghai_tower"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "tokyo_skytree",
+   "name": "Tokyo Skytree",
+   "lat": 35.71005,
+   "lon": 139.81071,
+   "size": 800,
+   "landmarks": [
+    "tokyo_skytree"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "beijing_temple_of_heaven",
+   "name": "Beijing, Temple of Heaven",
+   "lat": 39.88225,
+   "lon": 116.40662,
+   "size": 300,
+   "landmarks": [
+    "temple_of_heaven"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "beijing_tiananmen",
+   "name": "Beijing, Tiananmen",
+   "lat": 39.90734,
+   "lon": 116.39127,
+   "size": 300,
+   "landmarks": [
+    "tiananmen"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "bangkok_wat_arun",
+   "name": "Bangkok, Wat Arun",
+   "lat": 13.7437,
+   "lon": 100.4889,
+   "size": 300,
+   "landmarks": [
+    "wat_arun"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "yangon_shwedagon",
+   "name": "Yangon, Shwedagon Pagoda",
+   "lat": 16.79834,
+   "lon": 96.14961,
+   "size": 300,
+   "landmarks": [
+    "shwedagon_pagoda"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "borobudur",
+   "name": "Borobudur",
+   "lat": -7.60795,
+   "lon": 110.20382,
+   "size": 300,
+   "landmarks": [
+    "borobudur"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "dubai_burj_al_arab",
+   "name": "Dubai, Burj Al Arab",
+   "lat": 25.14144,
+   "lon": 55.18537,
+   "size": 420,
+   "landmarks": [
+    "burj_al_arab"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "mecca_clock",
+   "name": "Mecca, Abraj Al-Bait",
+   "lat": 21.4188,
+   "lon": 39.82549,
+   "size": 800,
+   "landmarks": [
+    "abraj_al_bait"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "beijing_birds_nest",
+   "name": "Beijing, Bird's Nest",
+   "lat": 39.99141,
+   "lon": 116.39029,
+   "size": 420,
+   "landmarks": [
+    "birds_nest"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "abudhabi_sheikh_zayed",
+   "name": "Abu Dhabi, Sheikh Zayed Mosque",
+   "lat": 24.41246,
+   "lon": 54.47507,
+   "size": 340,
+   "landmarks": [
+    "sheikh_zayed_mosque"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "samarkand_registan",
+   "name": "Samarkand, Registan",
+   "lat": 39.65472,
+   "lon": 66.97556,
+   "size": 300,
+   "landmarks": [
+    "registan"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "lhasa_potala",
+   "name": "Lhasa, Potala Palace",
+   "lat": 29.65789,
+   "lon": 91.11752,
+   "size": 440,
+   "landmarks": [
+    "potala_palace"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "seoul_gyeongbokgung",
+   "name": "Seoul, Gyeongbokgung",
+   "lat": 37.57854,
+   "lon": 126.97699,
+   "size": 300,
+   "landmarks": [
+    "gyeongbokgung"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "tokyo_sensoji",
+   "name": "Tokyo, Senso-ji",
+   "lat": 35.71473,
+   "lon": 139.79675,
+   "size": 300,
+   "landmarks": [
+    "sensoji"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "kyoto_kiyomizu",
+   "name": "Kyoto, Kiyomizu-dera",
+   "lat": 34.99483,
+   "lon": 135.785,
+   "size": 300,
+   "landmarks": [
+    "kiyomizu_dera"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "kyoto_fushimi_inari",
+   "name": "Kyoto, Fushimi Inari",
+   "lat": 34.96714,
+   "lon": 135.773,
+   "size": 300,
+   "landmarks": [
+    "fushimi_inari"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "isfahan_shah_mosque",
+   "name": "Isfahan, Shah Mosque",
+   "lat": 32.6555,
+   "lon": 51.6778,
+   "size": 360,
+   "landmarks": [
+    "naqsh_e_jahan"
+   ],
+   "set": "landmarks"
+  },
+  {
+   "id": "paris_arc",
+   "name": "Paris, Arc de Triomphe",
+   "lat": 48.87378,
+   "lon": 2.29504,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "arc_de_triomphe"
+   ]
+  },
+  {
+   "id": "london_westminster",
+   "name": "London, Westminster",
+   "lat": 51.4995,
+   "lon": -0.1246,
+   "size": 420,
+   "set": "landmarks",
+   "landmarks": [
+    "big_ben",
+    "palace_of_westminster"
+   ]
+  },
+  {
+   "id": "berlin_brandenburg",
+   "name": "Berlin, Brandenburg Gate",
+   "lat": 52.51628,
+   "lon": 13.3777,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "brandenburg_gate"
+   ]
+  },
+  {
+   "id": "cologne_dom",
+   "name": "Cologne, Cathedral",
+   "lat": 50.9413,
+   "lon": 6.9581,
+   "size": 350,
+   "set": "landmarks",
+   "landmarks": [
+    "cologne_cathedral"
+   ]
+  },
+  {
+   "id": "rome_colosseum",
+   "name": "Rome, Colosseum",
+   "lat": 41.89027,
+   "lon": 12.49239,
+   "size": 350,
+   "set": "landmarks",
+   "landmarks": [
+    "colosseum"
+   ]
+  },
+  {
+   "id": "florence_duomo",
+   "name": "Florence, Duomo",
+   "lat": 43.7731,
+   "lon": 11.256,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "florence_cathedral"
+   ]
+  },
+  {
+   "id": "pisa_miracoli",
+   "name": "Pisa, Piazza dei Miracoli",
+   "lat": 43.723,
+   "lon": 10.3966,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "leaning_tower_pisa"
+   ]
+  },
+  {
+   "id": "moscow_redsquare",
+   "name": "Moscow, Red Square",
+   "lat": 55.7527,
+   "lon": 37.62,
+   "size": 450,
+   "set": "landmarks",
+   "landmarks": [
+    "moscow_kremlin",
+    "st_basils_cathedral"
+   ]
+  },
+  {
+   "id": "neuschwanstein",
+   "name": "Neuschwanstein Castle",
+   "lat": 47.5576,
+   "lon": 10.7498,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "neuschwanstein"
+   ]
+  },
+  {
+   "id": "paris_notredame",
+   "name": "Paris, Notre-Dame",
+   "lat": 48.853,
+   "lon": 2.3499,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "notre_dame_paris"
+   ]
+  },
+  {
+   "id": "athens_acropolis",
+   "name": "Athens, Acropolis",
+   "lat": 37.9715,
+   "lon": 23.7267,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "parthenon"
+   ]
+  },
+  {
+   "id": "barcelona_sagrada",
+   "name": "Barcelona, Sagrada Familia",
+   "lat": 41.4036,
+   "lon": 2.1744,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "sagrada_familia"
+   ]
+  },
+  {
+   "id": "rome_stpeters",
+   "name": "Rome, St. Peter's Basilica",
+   "lat": 41.9022,
+   "lon": 12.4545,
+   "size": 480,
+   "set": "landmarks",
+   "landmarks": [
+    "st_peters_basilica"
+   ]
+  },
+  {
+   "id": "stonehenge",
+   "name": "Stonehenge",
+   "lat": 51.1789,
+   "lon": -1.8262,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "stonehenge"
+   ]
+  },
+  {
+   "id": "london_towerbridge",
+   "name": "London, Tower Bridge",
+   "lat": 51.5055,
+   "lon": -0.0754,
+   "size": 350,
+   "set": "landmarks",
+   "landmarks": [
+    "tower_bridge"
+   ]
+  },
+  {
+   "id": "nyc_liberty",
+   "name": "New York, Liberty Island",
+   "lat": 40.68925,
+   "lon": -74.04453,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "statue_of_liberty"
+   ]
+  },
+  {
+   "id": "manhattan_empire",
+   "name": "New York, Empire State Building",
+   "lat": 40.74844,
+   "lon": -73.98566,
+   "size": 540,
+   "set": "landmarks",
+   "landmarks": [
+    "empire_state_building"
+   ]
+  },
+  {
+   "id": "manhattan_chrysler",
+   "name": "New York, Chrysler Building",
+   "lat": 40.75162,
+   "lon": -73.97551,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "chrysler_building"
+   ]
+  },
+  {
+   "id": "toronto_cn_tower",
+   "name": "Toronto, CN Tower",
+   "lat": 43.64259,
+   "lon": -79.38709,
+   "size": 700,
+   "set": "landmarks",
+   "landmarks": [
+    "cn_tower"
+   ]
+  },
+  {
+   "id": "dc_white_house",
+   "name": "Washington, White House",
+   "lat": 38.89768,
+   "lon": -77.03655,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "white_house"
+   ]
+  },
+  {
+   "id": "yucatan_chichen_itza",
+   "name": "Chichen Itza, El Castillo",
+   "lat": 20.683,
+   "lon": -88.56864,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "chichen_itza"
+   ]
+  },
+  {
+   "id": "rio_corcovado",
+   "name": "Rio de Janeiro, Corcovado",
+   "lat": -22.95192,
+   "lon": -43.21046,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "christ_the_redeemer"
+   ]
+  },
+  {
+   "id": "sf_golden_gate",
+   "name": "San Francisco, Golden Gate Bridge (south tower)",
+   "lat": 37.8098,
+   "lon": -122.4769,
+   "size": 500,
+   "set": "landmarks",
+   "landmarks": [
+    "golden_gate_bridge"
+   ]
+  },
+  {
+   "id": "sydney_harbour_bridge",
+   "name": "Sydney Harbour Bridge",
+   "lat": -33.85228,
+   "lon": 151.21067,
+   "size": 500,
+   "set": "landmarks",
+   "landmarks": [
+    "sydney_harbour_bridge"
+   ]
+  },
+  {
+   "id": "giza_sphinx",
+   "name": "Giza, the Great Sphinx",
+   "lat": 29.975286,
+   "lon": 31.13759,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "great_sphinx"
+   ]
+  },
+  {
+   "id": "giza_pyramids",
+   "name": "Giza, Khufu and Khafre",
+   "lat": 29.977566,
+   "lon": 31.132751,
+   "size": 560,
+   "set": "landmarks",
+   "landmarks": [
+    "pyramids_of_giza"
+   ]
+  },
+  {
+   "id": "marrakech_koutoubia",
+   "name": "Marrakech, Koutoubia",
+   "lat": 31.62409,
+   "lon": -7.99328,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "koutoubia"
+   ]
+  },
+  {
+   "id": "dc_washington_monument",
+   "name": "Washington, Washington Monument",
+   "lat": 38.88948,
+   "lon": -77.03524,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "washington_monument"
+   ]
+  },
+  {
+   "id": "dc_lincoln_memorial",
+   "name": "Washington, Lincoln Memorial",
+   "lat": 38.88927,
+   "lon": -77.05017,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "lincoln_memorial"
+   ]
+  },
+  {
+   "id": "seattle_space_needle",
+   "name": "Seattle, Space Needle",
+   "lat": 47.62051,
+   "lon": -122.3493,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "space_needle"
+   ]
+  },
+  {
+   "id": "stlouis_gateway_arch",
+   "name": "St. Louis, Gateway Arch",
+   "lat": 38.62461,
+   "lon": -90.18497,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "gateway_arch"
+   ]
+  },
+  {
+   "id": "manhattan_flatiron",
+   "name": "New York, Flatiron Building",
+   "lat": 40.74111,
+   "lon": -73.98972,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "flatiron_building"
+   ]
+  },
+  {
+   "id": "chicago_willis",
+   "name": "Chicago, Willis Tower",
+   "lat": 41.87886,
+   "lon": -87.63592,
+   "size": 640,
+   "set": "landmarks",
+   "landmarks": [
+    "willis_tower"
+   ]
+  },
+  {
+   "id": "manhattan_wtc",
+   "name": "New York, One World Trade Center",
+   "lat": 40.713,
+   "lon": -74.0132,
+   "size": 650,
+   "set": "landmarks",
+   "landmarks": [
+    "one_world_trade_center"
+   ]
+  },
+  {
+   "id": "dc_us_capitol",
+   "name": "Washington, US Capitol",
+   "lat": 38.88972,
+   "lon": -77.00917,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "us_capitol"
+   ]
+  },
+  {
+   "id": "la_hollywood_sign",
+   "name": "Los Angeles, Hollywood Sign",
+   "lat": 34.1341,
+   "lon": -118.32169,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "hollywood_sign"
+   ]
+  },
+  {
+   "id": "nyc_brooklyn_bridge",
+   "name": "New York, Brooklyn Bridge",
+   "lat": 40.705686,
+   "lon": -73.996345,
+   "size": 600,
+   "set": "landmarks",
+   "landmarks": [
+    "brooklyn_bridge"
+   ]
+  },
+  {
+   "id": "djenne_mosque",
+   "name": "Djenne, Great Mosque",
+   "lat": 13.90546,
+   "lon": -4.55544,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "djenne_mosque"
+   ]
+  },
+  {
+   "id": "rapanui_tongariki",
+   "name": "Rapa Nui, Ahu Tongariki",
+   "lat": -27.12583,
+   "lon": -109.27694,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "moai_tongariki"
+   ]
+  },
+  {
+   "id": "egypt_abu_simbel",
+   "name": "Abu Simbel",
+   "lat": 22.33694,
+   "lon": 31.62556,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "abu_simbel"
+   ]
+  },
+  {
+   "id": "buenosaires_casa_rosada",
+   "name": "Buenos Aires, Casa Rosada",
+   "lat": -34.608056,
+   "lon": -58.370278,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "casa_rosada"
+   ]
+  },
+  {
+   "id": "casablanca_hassan_ii",
+   "name": "Casablanca, Hassan II Mosque",
+   "lat": 33.60684,
+   "lon": -7.6325,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "hassan_ii_mosque"
+   ]
+  },
+  {
+   "id": "zimbabwe_great_enclosure",
+   "name": "Great Zimbabwe, the Great Enclosure",
+   "lat": -20.272983,
+   "lon": 30.934349,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "great_zimbabwe"
+   ]
+  },
+  {
+   "id": "rio_maracana",
+   "name": "Rio de Janeiro, Maracana",
+   "lat": -22.912167,
+   "lon": -43.230164,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "maracana"
+   ]
+  },
+  {
+   "id": "sd_mount_rushmore",
+   "name": "Mount Rushmore",
+   "lat": 43.8791,
+   "lon": -103.4591,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "mount_rushmore"
+   ]
+  },
+  {
+   "id": "cairo_tower",
+   "name": "Cairo, Cairo Tower",
+   "lat": 30.04603,
+   "lon": 31.224313,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "cairo_tower"
+   ]
+  },
+  {
+   "id": "auckland_sky_tower",
+   "name": "Auckland, Sky Tower",
+   "lat": -36.848466,
+   "lon": 174.762185,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "sky_tower_auckland"
+   ]
+  },
+  {
+   "id": "sydney_tower",
+   "name": "Sydney Tower",
+   "lat": -33.870495,
+   "lon": 151.208947,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "sydney_tower"
+   ]
+  },
+  {
+   "id": "mexicocity_angel",
+   "name": "Mexico City, Angel of Independence",
+   "lat": 19.427002,
+   "lon": -99.167668,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "angel_of_independence"
+   ]
+  },
+  {
+   "id": "chicago_cloud_gate",
+   "name": "Chicago, Cloud Gate",
+   "lat": 41.8827,
+   "lon": -87.6233,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "cloud_gate"
+   ]
+  },
+  {
+   "id": "teotihuacan_sun",
+   "name": "Teotihuacan, Pyramid of the Sun",
+   "lat": 19.69242,
+   "lon": -98.84359,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "teotihuacan_sun"
+   ]
+  },
+  {
+   "id": "brasilia_cathedral",
+   "name": "Brasilia, Cathedral",
+   "lat": -15.798345,
+   "lon": -47.875547,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "brasilia_cathedral"
+   ]
+  },
+  {
+   "id": "nairobi_kicc",
+   "name": "Nairobi, KICC",
+   "lat": -1.288727,
+   "lon": 36.823051,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "kicc_nairobi"
+   ]
+  },
+  {
+   "id": "lagos_national_theatre",
+   "name": "Lagos, National Theatre",
+   "lat": 6.476466,
+   "lon": 3.369483,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "national_theatre_lagos"
+   ]
+  },
+  {
+   "id": "capetown_castle",
+   "name": "Cape Town, Castle of Good Hope",
+   "lat": -33.925908,
+   "lon": 18.427725,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "castle_of_good_hope"
+   ]
+  },
+  {
+   "id": "johannesburg_fnb",
+   "name": "Johannesburg, FNB Stadium",
+   "lat": -26.234806,
+   "lon": 27.982378,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "fnb_stadium"
+   ]
+  },
+  {
+   "id": "buenosaires_teatro_colon",
+   "name": "Buenos Aires, Teatro Colon",
+   "lat": -34.601083,
+   "lon": -58.383083,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "teatro_colon"
+   ]
+  },
+  {
+   "id": "quebec_frontenac",
+   "name": "Quebec City, Chateau Frontenac",
+   "lat": 46.81182,
+   "lon": -71.20538,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "chateau_frontenac"
+   ]
+  },
+  {
+   "id": "mexicocity_bellas_artes",
+   "name": "Mexico City, Palacio de Bellas Artes",
+   "lat": 19.43528,
+   "lon": -99.14139,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "palacio_bellas_artes"
+   ]
+  },
+  {
+   "id": "lima_plaza_mayor",
+   "name": "Lima, Plaza Mayor",
+   "lat": -12.0468,
+   "lon": -77.03,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "lima_cathedral"
+   ]
+  },
+  {
+   "id": "melbourne_mcg",
+   "name": "Melbourne, MCG",
+   "lat": -37.819967,
+   "lon": 144.983449,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "mcg"
+   ]
+  },
+  {
+   "id": "mexicocity_azteca",
+   "name": "Mexico City, Estadio Azteca",
+   "lat": 19.302861,
+   "lon": -99.150528,
+   "size": 400,
+   "set": "landmarks",
+   "landmarks": [
+    "estadio_azteca"
+   ]
+  },
+  {
+   "id": "ethiopia_lalibela",
+   "name": "Lalibela, Bete Giyorgis",
+   "lat": 12.031626,
+   "lon": 39.041142,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "lalibela"
+   ]
+  },
+  {
+   "id": "cairo_citadel",
+   "name": "Cairo, Muhammad Ali Mosque",
+   "lat": 30.0288,
+   "lon": 31.25965,
+   "size": 300,
+   "set": "landmarks",
+   "landmarks": [
+    "muhammad_ali_mosque"
+   ]
+  }
+ ]
+}

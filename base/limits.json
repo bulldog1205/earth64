@@ -1,0 +1,30 @@
+{
+  "ramBudget": 4650000,
+  "ramBudgetRule": "Blob version 2 streams: the chunks' display lists, vertices and own textures live in ROM pages that the base loads into its page cache when they are drawn. What must fit in RAM: totalSize (the blob's RAM part: header, tables, collision data, objects, shared textures, sky) + 48 * surfaceCount + 8 * cellNodes + minPageCache <= ramBudget (cellNodes: per collision triangle, the number of 1024-unit cells its x and z ranges touch, widened by 50 units, as surface_load.c counts them). Everything left of the main pool after the level has loaded becomes the page cache (gE64.cacheSize); a page must not be bigger than it.",
+  "maxSurfaces": 60000,
+  "maxCollisionVerticesPerList": 32767,
+  "maxObjects": 200,
+  "maxRedCoins": 8,
+  "maxWaterBoxes": 40,
+  "levelHalfExtentMax": 16000,
+  "frustum": {
+    "fovDeg": 45,
+    "near": 100,
+    "far": 32000
+  },
+  "chunkLayers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "carModelBytes": 21088,
+  "carPaintBytes": 14336,
+  "minPageCache": 1048576,
+  "maxRomSize": 67108864,
+  "maxPageSize": 262144
+}
