@@ -1222,6 +1222,21 @@ export function compileLevel(scene, { detail = detailFor(0), texBudget = 2.5e6, 
       const star={type:OBJ.STAR,x:site.x,y:site.y+120,z:site.z,yaw:0,param:index};
       objects.push(star); chosen.push(star);
     }
+    // Experimental: only enable after rebuilding the engine with enemy support.
+    if (detail.adventureEnemies === true) {
+      const enemySites = [];
+      const ordered = connected.slice().sort((a,b) =>
+        Math.hypot(a.x-spx,a.z-spz)-Math.hypot(b.x-spx,b.z-spz));
+      for (const site of ordered) {
+        if (enemySites.length >= 12 || objects.length >= 170) break;
+        if (Math.hypot(site.x-spx,site.z-spz)<1200) continue;
+        if (objects.some(o=>Math.hypot(o.x-site.x,o.z-site.z)<400)) continue;
+        if (enemySites.some(o=>Math.hypot(o.x-site.x,o.z-site.z)<1000)) continue;
+        const ob={type:enemySites.length%3===2?9:8,x:site.x,y:site.y+50,z:site.z,yaw:0,param:0};
+        enemySites.push(ob); objects.push(ob);
+      }
+      log('World Adventure: '+enemySites.length+' experimental enemies');
+    }
     // Add blue-coin caches on connected terrain to support the vanilla 100-coin objective.
     let value=objects.reduce((n,o)=>n+(o.type===OBJ.COIN?1:o.type===OBJ.RED_COIN?2:o.type===OBJ.BLUE_COIN?5:0),0);
     for(const s of connected){
