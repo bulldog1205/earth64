@@ -36,6 +36,7 @@
 #include "game/segment2.h"
 #include "game/skybox.h"
 #include "e64.h"
+#include "actors/common0.h"
 
 #define o gCurrentObject
 #define E64_ALIGN16(x) (((x) + 15) & ~15)
@@ -341,6 +342,12 @@ s32 e64_load_blob(UNUSED s16 arg, s32 reg) {
             case E64_OBJ_CAR:
                 add_spawn(MODEL_E64_CAR, bhvE64Car, ob->x, ob->y, ob->z, ob->yaw, (p & 0xFF) << 16);
                 gE64.cars++;
+                break;
+            case 8: // World Adventure: Goomba
+                add_spawn(MODEL_GOOMBA, bhvGoomba, ob->x, ob->y, ob->z, ob->yaw, 0);
+                break;
+            case 9: // World Adventure: Bob-omb
+                add_spawn(MODEL_BLACK_BOBOMB, bhvBobomb, ob->x, ob->y, ob->z, ob->yaw, 0);
                 break;
             case E64_OBJ_YELLOW_COIN:
                 add_spawn(MODEL_YELLOW_COIN, bhvYellowCoin, ob->x, ob->y, ob->z, ob->yaw, 0);
@@ -1359,9 +1366,13 @@ extern const GeoLayout e64_car_geo[];
 const LevelScript e64_level_entry[] = {
     INIT_LEVEL(),
     CALL(/*arg*/ 0, /*func*/ e64_load_blob),
+    LOAD_MIO0(0x08, _common0_mio0SegmentRomStart, _common0_mio0SegmentRomEnd),
+    LOAD_RAW(0x0F, _common0_geoSegmentRomStart, _common0_geoSegmentRomEnd),
     ALLOC_LEVEL_POOL(),
     MARIO(/*model*/ MODEL_MARIO, /*bhvParam*/ BPARAM4(0x01), /*bhv*/ bhvMario),
     LOAD_MODEL_FROM_GEO(MODEL_E64_CAR, e64_car_geo),
+    LOAD_MODEL_FROM_GEO(MODEL_GOOMBA, goomba_geo),
+    LOAD_MODEL_FROM_GEO(MODEL_BLACK_BOBOMB, black_bobomb_geo),
 
     AREA(/*index*/ 1, e64_area_geo),
         WARP_NODE(/*id*/ WARP_NODE_0A,      /*destLevel*/ LEVEL_BOB, /*destArea*/ 1, /*destNode*/ WARP_NODE_0A, /*flags*/ WARP_NO_CHECKPOINT),
