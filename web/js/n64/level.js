@@ -1161,6 +1161,15 @@ export function compileLevel(scene, { detail = detailFor(0), texBudget = 2.5e6, 
   for (const L of P.lakes.slice(0, 1)) { const c = lakeCentre(L); ones.push({ x: c[0] + 150, z: c[1], y: groundY(c[0] + 150, c[1]) + 60 }); }
   for (const o of ones.slice(0, 3)) objects.push({ type: OBJ.ONE_UP, x: o.x, y: o.y, z: o.z, yaw: 0, param: 0 });
 
+  // Compatibility mode: avoid the stock red-coin pickup path until the engine
+  // patch has been rebuilt and tested. Keep the second star as an exploration reward.
+  if (detail.redCoinQuest !== true) {
+    for (const ob of objects) {
+      if (ob.type === OBJ.RED_COIN) { ob.type = OBJ.COIN; ob.param = 0; }
+      else if (ob.type === OBJ.RED_COIN_STAR) { ob.type = OBJ.STAR; }
+    }
+  }
+
   // World Adventure: additional ground exploration stars and coin caches.
   // Uses existing blob object IDs, so the shipped base patch can run these.
   if (coins && detail.adventure !== false) {
