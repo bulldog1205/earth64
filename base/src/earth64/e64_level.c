@@ -34,6 +34,7 @@
 #include "game/rendering_graph_node.h"
 #include "game/save_file.h"
 #include "game/segment2.h"
+#include "game/print.h"
 #include "game/skybox.h"
 #include "e64.h"
 #include "actors/common0.h"
@@ -178,6 +179,8 @@ const struct E64Header *e64_header(void) {
 #define MAX_SPAWNS 512
 static struct SpawnInfo *sSpawns;
 static s32 sSpawnCount;
+static s32 sQuestEnemies, sQuestReds, sQuestRedTotal, sQuestCombatDone, sQuestRedDone;
+static s16 sQuestReward[3], sQuestRedReward[3];
 static s16 *sWater;
 
 /* reserve what the rest of the level needs after the blob (the level pool's models and graph
@@ -299,7 +302,7 @@ s32 e64_load_blob(UNUSED s16 arg, s32 reg) {
     const struct E64Header *rom = rom_header();
     struct E64Header *h;
     const struct E64Object *objs;
-    s32 i, redCoins = 0, redStar = -1, redStarIndex = -1;
+    s32 i, redCoins = 0, redStar = -1;
     u32 size = rom->totalSize;
 
     gE64.poolFreeBefore = main_pool_available();
@@ -327,6 +330,9 @@ s32 e64_load_blob(UNUSED s16 arg, s32 reg) {
     // the spawn list: the arrival point, the manager, then the blob's objects
     sSpawns = main_pool_alloc(sizeof(struct SpawnInfo) * MAX_SPAWNS, MEMORY_POOL_LEFT);
     sSpawnCount = 0;
+    sQuestEnemies = sQuestReds = sQuestRedTotal = sQuestCombatDone = sQuestRedDone = 0;
+    sQuestReward[0] = h->spawn[0]; sQuestReward[1] = h->spawn[1] + 150; sQuestReward[2] = h->spawn[2];
+    sQuestRedReward[0] = h->spawn[0]; sQuestRedReward[1] = h->spawn[1] + 150; sQuestRedReward[2] = h->spawn[2];
     add_spawn(MODEL_NONE, bhvSpinAirborneWarp, h->spawn[0], h->spawn[1] + 600, h->spawn[2], h->spawnYaw,
               WARP_NODE_0A << 16);
     // (after a death: Mario falls in from above, loses a life and gets his health back, as vanilla's
@@ -345,20 +351,20 @@ s32 e64_load_blob(UNUSED s16 arg, s32 reg) {
                 break;
             case 8: // World Adventure: Goomba
                 add_spawn(MODEL_GOOMBA, bhvGoomba, ob->x, ob->y, ob->z, ob->yaw, 0);
+                sQuestEnemies++;
                 break;
             case 9: // World Adventure: Bob-omb
                 add_spawn(MODEL_BLACK_BOBOMB, bhvBobomb, ob->x, ob->y, ob->z, ob->yaw, 0);
+                sQuestEnemies++;
                 break;
             case E64_OBJ_YELLOW_COIN:
                 add_spawn(MODEL_YELLOW_COIN, bhvYellowCoin, ob->x, ob->y, ob->z, ob->yaw, 0);
                 break;
             case E64_OBJ_RED_COIN:
                 if (redCoins < 8) {
-                    add_spawn(MODEL_RED_COIN, bhvRedCoin, ob->x, ob->y, ob->z, ob->yaw, 0);
+                    add_spawn(MODEL_RED_COIN, bhvE64QuestRedCoin, ob->x, ob->y, ob->z, ob->yaw, 0);
+                    sQuestRedTotal++;
                     redCoins++;
-                    if (redStarIndex < 0) {
-                        redStarIndex = p & 7;
-                    }
                 }
                 break;
             case E64_OBJ_STAR:
@@ -370,20 +376,18 @@ s32 e64_load_blob(UNUSED s16 arg, s32 reg) {
             case E64_OBJ_1UP:
                 add_spawn(MODEL_1UP, bhv1Up, ob->x, ob->y, ob->z, ob->yaw, 0);
                 break;
+            case 10: // combat reward location
+                sQuestReward[0] = ob->x; sQuestReward[1] = ob->y; sQuestReward[2] = ob->z;
+                break;
             case E64_OBJ_RED_COIN_STAR:
                 redStar = i;
                 break;
         }
     }
-    if (redCoins > 0) {
-        // where their star appears (above the spawn without a marker)
-        if (redStar >= 0) {
-            add_spawn(MODEL_NONE, bhvHiddenRedCoinStar, objs[redStar].x, objs[redStar].y, objs[redStar].z, 0,
-                      (objs[redStar].param & 0xFF) << 24);
-        } else {
-            add_spawn(MODEL_NONE, bhvHiddenRedCoinStar, h->spawn[0], h->spawn[1] + 400, h->spawn[2], 0,
-                      (redStarIndex & 0xFF) << 24);
-        }
+    if (redStar >= 0) {
+        sQuestRedReward[0] = objs[redStar].x;
+        sQuestRedReward[1] = objs[redStar].y;
+        sQuestRedReward[2] = objs[redStar].z;
     }
 
     // the water boxes, as the game keeps them (gEnvironmentRegions: count, then id x0 z0 x1 z1 y)
@@ -446,8 +450,26 @@ void bhv_e64_manager_init(void) {
     gE64.poolFreeAfter = main_pool_available();
 }
 
+static void quest_reward(s16 *pos, s32 index) {
+    struct Object *star = spawn_object_abs_with_rot(o, 0, MODEL_STAR, bhvStar,
+        pos[0], pos[1], pos[2], 0, 0, 0);
+    star->oBhvParams = (u32) index << 24;
+}
+
 void bhv_e64_manager_loop(void) {
     struct MarioState *m = gMarioState;
+
+    if (o->oTimer > 30) {
+        s32 remaining = count_objects_with_behavior(bhvGoomba) + count_objects_with_behavior(bhvBobomb);
+        if (sQuestEnemies && !sQuestCombatDone && remaining == 0) {
+            quest_reward(sQuestReward, 2); sQuestCombatDone = 1;
+        }
+        if (sQuestRedTotal == 8 && sQuestReds == 8 && !sQuestRedDone) {
+            quest_reward(sQuestRedReward, 1); sQuestRedDone = 1;
+        }
+        if (sQuestEnemies && !sQuestCombatDone) print_text_fmt_int(12, 55, "ENEMIES %d", remaining);
+        if (sQuestRedTotal && !sQuestRedDone) print_text_fmt_int(12, 35, "RED COINS %d", sQuestReds);
+    }
 
     e64_map_test_input(); // (tests only: e64.h gE64Map.testPress)
 
@@ -501,6 +523,21 @@ static struct ObjectHitbox sE64BlueCoinHitbox = {
     /* hurtboxRadius:     */ 0,
     /* hurtboxHeight:     */ 0,
 };
+
+void bhv_e64_quest_red_coin_init(void) {
+    obj_set_hitbox(o, &sE64BlueCoinHitbox);
+    o->oDamageOrCoinValue = 2;
+}
+
+void bhv_e64_quest_red_coin_loop(void) {
+    if (o->oInteractStatus & INT_STATUS_INTERACTED) {
+        sQuestReds++;
+        spawn_object(o, MODEL_SPARKLES, bhvCoinSparkles);
+        obj_mark_for_deletion(o);
+        return;
+    }
+    o->oAnimState++;
+}
 
 void bhv_e64_blue_coin_init(void) {
     obj_set_hitbox(o, &sE64BlueCoinHitbox);
