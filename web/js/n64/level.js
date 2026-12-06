@@ -1161,6 +1161,68 @@ export function compileLevel(scene, { detail = detailFor(0), texBudget = 2.5e6, 
   for (const L of P.lakes.slice(0, 1)) { const c = lakeCentre(L); ones.push({ x: c[0] + 150, z: c[1], y: groundY(c[0] + 150, c[1]) + 60 }); }
   for (const o of ones.slice(0, 3)) objects.push({ type: OBJ.ONE_UP, x: o.x, y: o.y, z: o.z, yaw: 0, param: 0 });
 
+  // World Adventure: additional ground exploration stars and coin caches.
+  // Uses existing blob object IDs, so the shipped base patch can run these.
+  if (coins && detail.adventure !== false) {
+    const sites = [];
+    const step = Math.max(300, Math.ceil(Math.max(hx, hz) / 24));
+    for (let x = -hx + step; x <= hx - step; x += step) {
+      for (let z = -hz + step; z <= hz - step; z += step) {
+        if (Math.hypot(x - spx, z - spz) < 700) continue;
+        if (inAnyBuilding(x, z, 250) || P.lakes.some(L => L.mask(x, z))) continue;
+        const y = groundY(x, z);
+        if (![x,y,z].every(v => Number.isFinite(v) && Math.abs(v) < 32000)) continue;
+        const offsets = [[150,0],[-150,0],[0,150],[0,-150]];
+        if (offsets.some(([dx,dz]) => inAnyBuilding(x+dx,z+dz,100) ||
+            P.lakes.some(L => L.mask(x+dx,z+dz)) ||
+            Math.abs(groundY(x+dx,z+dz)-y)>90)) continue;
+        sites.push({x,y,z});
+      }
+    }
+    // Flood-fill a conservative ground grid from the nearest safe spawn cell.
+    const key = (x,z) => x + ',' + z;
+    const cells = new Map(sites.map(s => [key(s.x,s.z),s]));
+    const near = sites.slice().sort((a,b)=>Math.hypot(a.x-spx,a.z-spz)-Math.hypot(b.x-spx,b.z-spz))[0];
+    const connected = [];
+    const clear = (a,b) => {
+      const n = Math.max(1, Math.ceil(Math.hypot(b.x-a.x,b.z-a.z)/75));
+      let prev = a.y;
+      for(let i=0;i<=n;i++){
+        const x=a.x+(b.x-a.x)*i/n, z=a.z+(b.z-a.z)*i/n, y=groundY(x,z);
+        if(inAnyBuilding(x,z,120)||P.lakes.some(L=>L.mask(x,z))||Math.abs(y-prev)>55) return false;
+        prev=y;
+      }
+      return true;
+    };
+    if (near && Math.hypot(near.x-spx,near.z-spz)<step*3+700 && clear(spawn,near)) {
+      const queue=[near], seen=new Set([key(near.x,near.z)]);
+      for(let i=0;i<queue.length;i++){
+        const a=queue[i]; connected.push(a);
+        for(const [dx,dz] of [[step,0],[-step,0],[0,step],[0,-step]]){
+          const k=key(a.x+dx,a.z+dz), b=cells.get(k);
+          if(b&&!seen.has(k)&&clear(a,b)){seen.add(k);queue.push(b);}
+        }
+      }
+    }
+    const chosen = objects.filter(o=>o.type===OBJ.STAR||o.type===OBJ.RED_COIN_STAR);
+    for(let index=2;index<6;index++){
+      const score = s => Math.min(Math.hypot(s.x-spx,s.z-spz), ...chosen.map(o=>Math.hypot(s.x-o.x,s.z-o.z)));
+      connected.sort((a,b)=>score(b)-score(a));
+      const site=connected.find(s=>score(s)>=600);
+      if(!site||objects.length>=190) break;
+      const star={type:OBJ.STAR,x:site.x,y:site.y+120,z:site.z,yaw:0,param:index};
+      objects.push(star); chosen.push(star);
+    }
+    // Add blue-coin caches on connected terrain to support the vanilla 100-coin objective.
+    let value=objects.reduce((n,o)=>n+(o.type===OBJ.COIN?1:o.type===OBJ.RED_COIN?2:o.type===OBJ.BLUE_COIN?5:0),0);
+    for(const s of connected){
+      if(value>=115||objects.length>=190) break;
+      if(objects.some(o=>Math.hypot(o.x-s.x,o.z-s.z)<200)) continue;
+      objects.push({type:OBJ.BLUE_COIN,x:s.x,y:s.y+50,z:s.z,yaw:0,param:0}); value+=5;
+    }
+    log('World Adventure: '+chosen.length+' star sites; '+value+' placed coin value (reachability heuristic)');
+  }
+
   if (!coins) for (let i = objects.length - 1; i >= 0; i--) if (objects[i].type !== OBJ.CAR) objects.splice(i, 1);
   if (!wantObjects) objects.length = 0;
   if (objectTypes) for (let i = objects.length - 1; i >= 0; i--) if (!objectTypes.includes(objects[i].type)) objects.splice(i, 1);
