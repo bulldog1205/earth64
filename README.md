@@ -7,6 +7,10 @@ original game (the movement code is untouched), and there are cars to drive.
 
 Everything runs in your browser. Nothing is installed and nothing is uploaded.
 
+[![Watch the trailer on YouTube](docs/img/trailer.jpg)](https://youtu.be/_BILyU660Hs)
+
+▶ **[Watch the trailer on YouTube](https://youtu.be/_BILyU660Hs)** · **[Try it in your browser](https://supermochi64.github.io/earth64/)**
+
 | | |
 |---|---|
 | ![Manhattan: the Empire State Building](docs/img/manhattan.jpg) | ![Mario at the Taj Mahal](docs/img/taj_mahal.jpg) |
