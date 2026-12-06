@@ -1233,10 +1233,15 @@ export function compileLevel(scene, { detail = detailFor(0), texBudget = 2.5e6, 
     if(detail.adventureEnemies===true){
       let count=0;
       for(const p of ordered){
-        if(count>=12||objects.length>=190) break;
+        if(count>=6||objects.length>=190) break;
         if(Math.hypot(p.x-spx,p.z-spz)<1200||objects.some(o=>Math.hypot(o.x-p.x,o.z-p.z)<400)) continue;
         objects.push({type:count%3===2?9:8,x:p.x,y:p.y+50,z:p.z,yaw:0,param:0});count++;
       }
+    }
+    if (detail.adventureEnemies === true && objects.some(o=>o.type===8||o.type===9)) {
+      const reward=objects.find(o=>o.type===OBJ.STAR&&o.param===2);
+      if(reward) reward.type=10;
+      else objects.push({type:10,x:spawn.x,y:spawn.y+150,z:spawn.z,yaw:0,param:2});
     }
     log('World Adventure: '+chosen.length+' star sites; '+cacheValue+' reachable cache coin value (heuristic)');
     if(chosen.length<6||cacheValue<100) log('warning: small or obstructed map; choose a larger open area for the full adventure.');
